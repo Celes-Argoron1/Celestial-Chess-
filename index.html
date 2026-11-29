@@ -2,7 +2,7 @@
 <html lang="vi"><head><meta charset="UTF-8">
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Celestial Chess BETA 5.3</title>
+<title>Celestial Chess BETA 5.4</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&display=swap">
 <style>
 :root{--bg:#101522;--pn:#182036;--gold:#D6B56D;--tx:#f2efe8;--mu:#9aa3b5;--b:min(94vw,max(300px,calc(100dvh - 270px)),620px);color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -121,6 +121,8 @@ aside details{width:100%;color:var(--tx)}aside summary{cursor:pointer;padding:8p
 .ttl .bt.tb1{border-color:#6fd08c;color:#bff0cd}.ttl .bt.tb2{border-color:#5aa9ff;color:#bcdcff;box-shadow:0 0 8px rgba(90,160,255,.35)}.ttl .bt.tb3{border-color:#b57bff;color:#e2ccff;box-shadow:0 0 12px rgba(181,123,255,.55)}
 .ttl .bt.tb4{border-color:#D6B56D;color:#ffe9a8;background:linear-gradient(135deg,#2a2210,#0f1526);box-shadow:0 0 16px rgba(214,181,109,.65)}
 .ttl .bt.tb5{border:1px solid transparent;color:#fff;background:linear-gradient(#0f1526,#0f1526) padding-box,linear-gradient(90deg,#ff7a7a,#ffd36b,#7affb2,#6bb4ff,#c79bff,#ff7a7a) border-box;background-size:auto,300% 100%;animation:rbb 4s linear infinite;box-shadow:0 0 18px rgba(199,155,255,.6)}
+.clk{margin-left:auto;font:700 18px "Segoe UI",Roboto,monospace;background:#0f1526;border:1px solid rgba(214,181,109,.4);border-radius:8px;padding:2px 10px;min-width:76px;text-align:center;color:var(--tx)}.clk.run{background:var(--gold);color:#1b1408}.clk.low{color:#ff6b6b}.clk.run.low{background:#ff6b6b;color:#fff;animation:blk 1s steps(2) infinite}@keyframes blk{50%{opacity:.65}}
+.ghost{position:fixed;transform:translate(-50%,-60%);pointer-events:none;z-index:85}.opn{font-size:13px;color:var(--mu);text-align:center;min-height:18px}.nocoord .sq i{display:none}.rch{width:100%;height:70px;background:#0f1526;border-radius:8px}
 @media (prefers-reduced-motion:reduce){.pc{transition:none}.ck{animation:none}}
 </style></head><body>
 <header><h1><svg viewBox="0 0 24 24"><path fill="#D6B56D" d="M12 0c.9 7 4 10.1 12 12-8 1.9-11.1 5-12 12-.9-7-4-10.1-12-12 8-1.9 11.1-5 12-12z"/></svg>CELESTIAL CHESS</h1><p>Created by Celes Argoron</p></header>
@@ -139,7 +141,7 @@ aside details{width:100%;color:var(--tx)}aside summary{cursor:pointer;padding:8p
 </aside></main>
 <div id="lb"><h2>CELESTIAL CHESS</h2><p>Created by Celes Argoron</p><button class="gold" data-m="ai">Chơi với máy</button><div class="row"><select id="l2"></select><select id="c2"></select></div><button class="gold" data-m="pvp">Hai người chơi</button><button class="gold" id="lfr">Chơi với bạn bè (online)</button><button class="bt" id="lsv">Ván đã lưu</button><div id="sl" hidden></div><button class="bt" id="lmu">♪ Nhạc: Tắt</button></div>
 <div id="an" hidden></div>
-<div id="ver">BETA 5.3</div>
+<div id="ver">BETA 5.4</div>
 <div id="pf" hidden></div>
 <div id="nt" hidden><h2>Chơi với bạn bè</h2><div id="nm">Chọn cách kết nối</div>
 <div class="row"><button class="gold" id="nc">Tạo phòng</button><input id="nr" placeholder="Mã phòng" maxlength="8"><button class="gold" id="nj">Vào phòng</button></div>
@@ -482,7 +484,7 @@ function copyPgn(){if(!names.length){$('st').textContent='Chưa có nước đi 
  $('mu').parentNode.insertAdjacentElement('afterend',mkSel(names2,P.style||0,'msel',setSty));
  const hb=el('button','bt','Gợi ý'),pb=el('button','bt','Sao chép PGN'),r=el('div','row');hb.onclick=hint;pb.onclick=copyPgn;r.append(hb,pb);$('bsv').parentNode.insertAdjacentElement('afterend',r);
  r.insertAdjacentElement('afterend',mkSel(th,P.thm||0,'tsel',setThm));
- $('lb').querySelector('p').textContent='Created by Celes Argoron · Phiên bản BETA 5.3';setThm(P.thm||0)}
+ $('lb').querySelector('p').textContent='Created by Celes Argoron · Phiên bản BETA 5.4';setThm(P.thm||0)}
 const _un=undo;undo=function(){_un();saveCur()};
 // ---- v8 (BETA 4.1): always-visible Elo, rank titles, captured pieces, achievements ----
 const RK=[[0,'Tân binh'],[400,'Đồng'],[800,'Bạc'],[1200,'Vàng'],[1600,'Bạch kim'],[2000,'Kim cương'],[2400,'Đại kiện tướng']],rank=e=>RK.filter(r=>e>=r[0]).pop()[1],START=[0,8,2,2,2,1],MV=[0,1,3,3,5,9];
@@ -893,7 +895,7 @@ function pzPlay(title,st0,n0,daily){const m=opEl;m.hidden=false;m.innerHTML='';l
  ctl.append(btn('Gợi ý',()=>{if(dn||cur.S!=us)return;const mv=withSt(cur,()=>lg()).find(x=>mateOk(cur,x,rem));if(mv){hn=[mv[0],mv[1]];sel=-1;draw()}}),btn('Làm lại',()=>pzPlay(title,st0,n0,daily)),btn('Câu mới',()=>pzNew(n0,Math.random()*2147483647|0,n0==1?'Dễ · chiếu hết 1 nước':'Vừa · chiếu hết 2 nước',false)),btn('Danh sách',pzList));
  ms.textContent=(us==1?'Trắng':'Đen')+' đi — chiếu hết trong '+n0+' nước';box.append(el('b','',title),bw,ms,ctl);m.appendChild(box);snd(440,.1,'sine',.1);draw()}
 function pzList(){if(busy||(mode=='net'&&NC)){toast('Không mở được lúc này');return}const m=opEl;m.hidden=false;m.innerHTML='';const box=el('div','pfb'),b=(t,f,c)=>{const x=el('button',c||'bt',t);x.onclick=f;return x},ds=P.pzday==dayKey(new Date());
- box.append(el('h2','','Giải đố cờ'),el('small','','Mỗi câu đố do bot tự tạo · đã giải: '+(P.pzc||0)),b((ds?'✅ ':'⭐ ')+'Câu đố hôm nay (chiếu hết 2 nước)',()=>pzNew(2,dayNo()*7+2,'Câu đố hôm nay',true),'gold'),b('Dễ: chiếu hết 1 nước',()=>pzNew(1,Math.random()*2147483647|0,'Dễ · chiếu hết 1 nước',false)),b('Vừa: chiếu hết 2 nước',()=>pzNew(2,Math.random()*2147483647|0,'Vừa · chiếu hết 2 nước',false)),b('Đóng',()=>{m.hidden=true}));m.appendChild(box)}
+ box.append(el('h2','','Giải đố cờ'),el('small','','Mỗi câu đố do bot tự tạo · đã giải: '+(P.pzc||0)),b((ds?'✅ ':'⭐ ')+'Câu đố hôm nay (chiếu hết 2 nước)',()=>pzNew(2,dayNo()*7+2,'Câu đố hôm nay',true),'gold'),b('Dễ: chiếu hết 1 nước',()=>pzNew(1,Math.random()*2147483647|0,'Dễ · chiếu hết 1 nước',false)),b('Vừa: chiếu hết 2 nước',()=>pzNew(2,Math.random()*2147483647|0,'Vừa · chiếu hết 2 nước',false)),b('⚡ Puzzle Rush 3 phút',()=>rushStart(180)),b('⚡ Puzzle Rush 5 phút',()=>rushStart(300)),b('⚡ Sinh tồn (3 lỗi)',()=>rushStart(0)),b('Đóng',()=>{m.hidden=true}));m.appendChild(box)}
 // rarity: the rarer the title, the more it stands out
 function fillCard(e,o){e.innerHTML='';const a=el('div','av');setAv(a,o);const i=el('div','pi'),sm=el('small'),s=o.s||'',mt=s.match(/^«(.+?)»\s*/);
  if(mt){const t=TTL.find(x=>x[1]==mt[1]);sm.append(el('span','ttag tt'+(t?tierOf(t[0]):0),mt[1]),el('span','',' '+s.slice(mt[0].length)))}else sm.textContent=s;
@@ -907,6 +909,66 @@ $('lpc').onclick=openPf;$('bpf').onclick=openPf;
 const _fs2=finishSave;finishSave=function(res){_fs2(res);if(mode=='net'&&OPP&&OPP.title=='Quản trị viên'&&((res=='1-0'&&me==1)||(res=='0-1'&&me==-1))){P.akill=1;sv();chkTitles()}};
 const _sw=switchTo;switchTo=function(n,adm){_sw(n,adm);if(adm===true&&(P.tt||[]).includes('adm')){P.title='adm';sv();refresh()}};
 fillHp();chkTitles();
+// ---- v20 (BETA 5.4): chess clocks, drag & drop, Puzzle Rush, opening names, extra settings, Elo chart ----
+const TCS=[['Không đồng hồ',0,0],['Bullet 1+0',60,0],['Bullet 2+1',120,1],['Blitz 3+0',180,0],['Blitz 3+2',180,2],['Blitz 5+0',300,0],['Rapid 10+0',600,0],['Rapid 15+10',900,10]];
+let CLK={on:false,t:[0,0],inc:0,run:false,last:0,side:0},NETTC=null,inMus=false;
+const fmt=ms=>{const s=Math.max(0,ms)/1000;return s<10?s.toFixed(1):Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0')};
+function clkDraw(){document.querySelectorAll('.clk').forEach(k=>{const i=(+k.dataset.c+1)>>1,t=CLK.t[i];k.textContent=fmt(t);k.classList.toggle('run',CLK.run&&!over&&CLK.side==i);k.classList.toggle('low',t<10000)})}
+function clkInit(i){const t=TCS[i==null?(P.tc||0):i]||TCS[0];CLK={on:t[1]>0,t:[t[1]*1000,t[1]*1000],inc:t[2],run:false,last:0,side:0}}
+function clkFlag(i){if(over)return;const lost=i==1?1:-1;if(mode=='net'&&lost!=me)return;over=true;CLK.run=false;const dr=insuf();if(mode=='net')netSend({t:'flag'});
+ if(mode=='ai'){RT.done=false;recordResult(dr?'stale':'mate')}
+ finishSave(dr?'1/2-1/2':(lost==1?'0-1':'1-0'));saveCur();snd(330,.5,'sine',.12);
+ resultBar('Hết giờ',dr?'Hòa — đối thủ không đủ lực chiếu hết':(lost==1?'Trắng':'Đen')+' hết giờ, '+(lost==1?'Đen':'Trắng')+' thắng'+(mode=='ai'&&RT.res?' · Elo '+(RT.res.dp>=0?'+':'')+RT.res.dp+' → '+P.elo:''));render();$('st').textContent='Hết giờ'}
+function clkTick(){if(!CLK.on||!CLK.run||over)return;const now=Date.now(),d=now-CLK.last;CLK.last=now;CLK.t[CLK.side]-=d;if(CLK.t[CLK.side]<=0){CLK.t[CLK.side]=0;clkFlag(CLK.side)}}
+function clkMove(){if(!CLK.on)return;if(over){CLK.run=false;return}const mover=(-S+1)>>1;if(!CLK.run){CLK.run=true;CLK.last=Date.now();CLK.side=(S+1)>>1;return}clkTick();if(over)return;CLK.t[mover]+=CLK.inc*1000;CLK.side=(S+1)>>1;CLK.last=Date.now()}
+setInterval(()=>{clkTick();clkDraw()},100);
+const _u6=updMood;updMood=function(st,cap){_u6(st,cap);clkMove();clkDraw()};
+const _ng6=newGame;newGame=function(){_ng6.apply(this,arguments);if(mode!='net'){clkInit();render()}};
+const _lg4=loadGame;loadGame=function(g){_lg4(g);CLK.on=false;render()};
+const _ns4=netStart;netStart=function(c){_ns4(c);clkInit(isHost?P.tc||0:0);if(isHost)netSend({t:'tc',tc:P.tc||0});render()};
+const _on2=onNet;onNet=function(d){if(d&&d.t=='flag'){if(!over){over=true;CLK.run=false;finishSave(me==1?'1-0':'0-1');saveCur();resultBar('Hết giờ','Đối thủ hết giờ — bạn thắng');render()}return}if(d&&d.t=='tc'){NETTC=d.tc;clkInit(d.tc);render();return}_on2(d)};
+const _best2=best;best=function(){if(CLK.on&&mode=='ai'){const L=LV[lvl],old=L.t;L.t=Math.max(80,Math.min(old,CLK.t[(S+1)>>1]/25+CLK.inc*400));try{return _best2()}finally{L.t=old}}return _best2()};
+const _co6=cardOf;cardOf=function(c){const o=_co6(c);o.ck=c;return o};
+function fillCard(e,o){e.innerHTML='';const a=el('div','av');setAv(a,o);const i=el('div','pi'),sm=el('small'),s=o.s||'',mt=s.match(/^«(.+?)»\s*/);
+ if(mt){const t=TTL.find(x=>x[1]==mt[1]);sm.append(el('span','ttag tt'+(t?tierOf(t[0]):0),mt[1]),el('span','',' '+s.slice(mt[0].length)))}else sm.textContent=s;
+ i.append(el('b','',o.n),sm);e.append(a,i);if(o.chips){const c=el('div','sk');o.chips.forEach(t=>c.appendChild(el('span','',t)));e.appendChild(c)}
+ if(CLK.on&&o.ck!=null){const k=el('span','clk');k.dataset.c=o.ck;e.appendChild(k)}e.classList.toggle('act',!!o.act);clkDraw()}
+// clock selector (lobby + settings)
+const tcSel=()=>mkSel(TCS.map(t=>t[0]),P.tc||0,'tcs',i=>{P.tc=i;sv();document.querySelectorAll('.tcs').forEach(s=>s.value=i)});
+{const a=tcSel();a.style.width='min(92vw,380px)';$('c2').parentNode.insertAdjacentElement('afterend',a);const d=document.querySelector('aside .dbody');if(d)d.insertBefore(tcSel(),d.firstChild)}
+// drag & drop (click-to-move keeps working)
+let dg=null;const ghost=el('div','ghost');ghost.hidden=true;document.body.appendChild(ghost);bdEl.style.touchAction='none';
+bdEl.addEventListener('pointerdown',e=>{if(e.button!==0||DRAW||over||busy)return;if(mode!='pvp'&&S!=me)return;const q=sqAt(e);if(q<0||B[q]*S<=0)return;dg={q,x:e.clientX,y:e.clientY,on:false}});
+bdEl.addEventListener('pointermove',e=>{if(!dg)return;if(!dg.on){if(Math.hypot(e.clientX-dg.x,e.clientY-dg.y)<6)return;dg.on=true;sel=dg.q;render();const pe=bdEl.querySelector('[data-i="'+dg.q+'"] .pc');if(pe)pe.style.opacity=.25;ghost.textContent=G[Math.abs(B[dg.q])];ghost.className='ghost pc '+(B[dg.q]>0?'w':'b');ghost.hidden=false}ghost.style.left=e.clientX+'px';ghost.style.top=e.clientY+'px'});
+addEventListener('pointerup',e=>{if(!dg)return;const d=dg;dg=null;ghost.hidden=true;if(!d.on)return;const q=sqAt(e);if(q>=0&&q!=d.q)click(q)});
+// opening name under the status line
+const GEN={'e4 e5':'Khai cuộc Tốt Vua (1.e4 e5)','e4 c5':'Phòng thủ Sicilian','e4 e6':'Phòng thủ Pháp','e4 c6':'Phòng thủ Caro-Kann','e4 d5':'Phòng thủ Scandinavian','d4 d5':'Khai cuộc Tốt Hậu (1.d4 d5)','d4 Nf6':'Phòng thủ Ấn Độ','c4':'Khai cuộc Anh (English)','Nf3':'Khai cuộc Réti / Zukertort','e4':'Khai cuộc Tốt Vua (1.e4)','d4':'Khai cuộc Tốt Hậu (1.d4)'};
+const opn=el('div','opn');$('st').insertAdjacentElement('afterend',opn);let lastOp='';
+function openingName(){const cur=names.map(x=>String(x).replace(/[+#]/g,''));if(cur.length<1){lastOp='';return''}let best=0,hit=[];for(const o of OP){const l=o[2].split(' ');let k=0;while(k<l.length&&k<cur.length&&l[k]==cur[k])k++;if(k>=2||(k>=1&&cur.length==1)){if(k>best){best=k;hit=[o]}else if(k==best)hit.push(o)}}
+ if(hit.length==1&&best>=3)lastOp=hit[0][0];else{const j=cur.slice(0,2).join(' '),j1=cur[0];const g=GEN[j]||GEN[j1];if(g&&best<=3)lastOp=g}return lastOp}
+const _rn4=render;render=function(a){_rn4(a);const n=openingName();opn.textContent=n?'📖 '+n:''};
+// Puzzle Rush (3 min, 5 min, survival with 3 strikes)
+function rushStart(secs){const m=opEl;m.hidden=false;m.innerHTML='';let score=0,strikes=0,cur=null,sel=-1,fin=false;const end=secs?Date.now()+secs*1000:0,box=el('div','pfb'),bw=el('div'),bd=el('div'),hd=el('div','bub');bw.id='o_bw';bd.id='o_b';bw.appendChild(bd);P.rush=P.rush||{};const key=String(secs);
+ const draw=()=>mini(bd,cur,{flip:cur.S==-1,sel,dots:sel<0?null:new Set(withSt(cur,()=>lg().filter(x=>x[0]==sel).map(x=>x[1]))),tap});
+ const upd=()=>{const left=end?Math.max(0,Math.ceil((end-Date.now())/1000)):null;hd.textContent=(left==null?'Sinh tồn':'⏱ '+Math.floor(left/60)+':'+String(left%60).padStart(2,'0'))+' · Điểm '+score+' · Lỗi '+'✖'.repeat(strikes)+'○'.repeat(3-strikes)+' · Kỷ lục '+(P.rush[key]||0)};
+ const stop=()=>{if(fin)return;fin=true;clearInterval(tm);if(score>(P.rush[key]||0))P.rush[key]=score;P.pzc=(P.pzc||0)+score;sv();chkTitles();chkMis();hd.textContent='Kết thúc! Điểm: '+score+' · Kỷ lục: '+P.rush[key];snd(523,.4,'sine',.15);snd(659,.4,'sine',.12,.12)};
+ const next=()=>{const g=genPuzzle(1,Math.random()*2147483647|0);cur=g?g.st:fenSt(PZ[0][1]);sel=-1;draw();upd()};
+ function tap(q){if(fin)return;if(sel<0||cur.B[q]*cur.S>0){sel=cur.B[q]*cur.S>0?q:-1;draw();return}const L=withSt(cur,()=>lg().filter(x=>x[0]==sel&&x[1]==q));if(!L.length){sel=-1;draw();return}const mv=L.find(x=>x[2]==5)||L[0];
+  if(mateOk(cur,mv,1)){score++;snd(523,.1);next()}else{strikes++;snd(120,.2,'square',.1);if(strikes>=3){upd();stop();return}sel=-1;draw();upd()}}
+ const tm=setInterval(()=>{upd();if(end&&Date.now()>=end)stop()},250),x=el('button','gold','Thoát');x.onclick=()=>{stop();m.hidden=true};box.append(el('b','','⚡ Puzzle Rush — chiếu hết 1 nước'),bw,hd,x);m.appendChild(box);next()}
+// extra settings: effect sounds, auto-queen, coordinates
+const _snd=snd;snd=function(...a){if(P.sfx===false&&!inMus)return;_snd(...a)};
+const _tk=tick;tick=function(){inMus=true;try{_tk()}finally{inMus=false}};
+const _pr=promo;promo=function(ms){if(P.aq){play(ms.find(x=>x[2]==5)||ms[0]);return}_pr(ms)};
+{const body=document.querySelector('aside .dbody'),mkT=(lab,get,set)=>{const b=el('button','bt');const sh=()=>{b.textContent=lab+': '+(get()?'Bật':'Tắt')};b.onclick=()=>{set(!get());sv();sh()};sh();return b};
+ if(body)body.append(mkT('🔊 Âm thanh hiệu ứng',()=>P.sfx!==false,v=>P.sfx=v),mkT('♛ Tự phong Hậu',()=>!!P.aq,v=>P.aq=v),mkT('Tọa độ trên bàn cờ',()=>P.nc!==true,v=>{P.nc=!v;bdEl.classList.toggle('nocoord',P.nc)}));bdEl.classList.toggle('nocoord',P.nc===true)}
+// Elo history chart in the profile
+const _rr6=recordResult;recordResult=function(st){_rr6(st);P.eh=P.eh||[];P.eh.push(P.elo);if(P.eh.length>60)P.eh.shift();sv()};
+const _op6=openPf;openPf=function(){_op6();const b=$('pf').querySelector('.pfb');if(!b)return;const h=(P.eh||[]).slice();if(h.length<2)h.unshift(P.elo);if(h.length<2)h.push(P.elo);
+ const mn=Math.min(...h),mx=Math.max(...h),sp=Math.max(1,mx-mn),pts=h.map((v,i)=>(i*300/(h.length-1)).toFixed(1)+','+(58-(v-mn)*52/sp).toFixed(1)).join(' '),s=document.createElementNS(NS,'svg');s.setAttribute('viewBox','0 0 300 64');s.setAttribute('class','rch');s.innerHTML='<polyline fill="none" stroke="#D6B56D" stroke-width="2" points="'+pts+'"/>';
+ b.insertBefore(el('small','','Biểu đồ Elo ('+Math.round(mn)+' – '+Math.round(mx)+')'),b.lastChild);b.insertBefore(s,b.lastChild)};
+$('lpc').onclick=openPf;$('bpf').onclick=openPf;
+clkInit();
 $('nw').onclick=newGame;$('un').onclick=undo;$('fp').onclick=()=>{flip=!flip;render()};
 ['mode','lvl','col'].forEach(id=>$(id).onchange=newGame);
 newGame();
