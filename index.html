@@ -2,7 +2,7 @@
 <html lang="vi"><head><meta charset="UTF-8">
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Celestial Chess BETA 5.4</title>
+<title>Celestial Chess BETA 5.5</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&display=swap">
 <style>
 :root{--bg:#101522;--pn:#182036;--gold:#D6B56D;--tx:#f2efe8;--mu:#9aa3b5;--b:min(94vw,max(300px,calc(100dvh - 270px)),620px);color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -141,7 +141,7 @@ aside details{width:100%;color:var(--tx)}aside summary{cursor:pointer;padding:8p
 </aside></main>
 <div id="lb"><h2>CELESTIAL CHESS</h2><p>Created by Celes Argoron</p><button class="gold" data-m="ai">Chơi với máy</button><div class="row"><select id="l2"></select><select id="c2"></select></div><button class="gold" data-m="pvp">Hai người chơi</button><button class="gold" id="lfr">Chơi với bạn bè (online)</button><button class="bt" id="lsv">Ván đã lưu</button><div id="sl" hidden></div><button class="bt" id="lmu">♪ Nhạc: Tắt</button></div>
 <div id="an" hidden></div>
-<div id="ver">BETA 5.4</div>
+<div id="ver">BETA 5.5</div>
 <div id="pf" hidden></div>
 <div id="nt" hidden><h2>Chơi với bạn bè</h2><div id="nm">Chọn cách kết nối</div>
 <div class="row"><button class="gold" id="nc">Tạo phòng</button><input id="nr" placeholder="Mã phòng" maxlength="8"><button class="gold" id="nj">Vào phòng</button></div>
@@ -484,7 +484,7 @@ function copyPgn(){if(!names.length){$('st').textContent='Chưa có nước đi 
  $('mu').parentNode.insertAdjacentElement('afterend',mkSel(names2,P.style||0,'msel',setSty));
  const hb=el('button','bt','Gợi ý'),pb=el('button','bt','Sao chép PGN'),r=el('div','row');hb.onclick=hint;pb.onclick=copyPgn;r.append(hb,pb);$('bsv').parentNode.insertAdjacentElement('afterend',r);
  r.insertAdjacentElement('afterend',mkSel(th,P.thm||0,'tsel',setThm));
- $('lb').querySelector('p').textContent='Created by Celes Argoron · Phiên bản BETA 5.4';setThm(P.thm||0)}
+ $('lb').querySelector('p').textContent='Created by Celes Argoron · Phiên bản BETA 5.5';setThm(P.thm||0)}
 const _un=undo;undo=function(){_un();saveCur()};
 // ---- v8 (BETA 4.1): always-visible Elo, rank titles, captured pieces, achievements ----
 const RK=[[0,'Tân binh'],[400,'Đồng'],[800,'Bạc'],[1200,'Vàng'],[1600,'Bạch kim'],[2000,'Kim cương'],[2400,'Đại kiện tướng']],rank=e=>RK.filter(r=>e>=r[0]).pop()[1],START=[0,8,2,2,2,1],MV=[0,1,3,3,5,9];
@@ -969,6 +969,44 @@ const _op6=openPf;openPf=function(){_op6();const b=$('pf').querySelector('.pfb')
  b.insertBefore(el('small','','Biểu đồ Elo ('+Math.round(mn)+' – '+Math.round(mx)+')'),b.lastChild);b.insertBefore(s,b.lastChild)};
 $('lpc').onclick=openPf;$('bpf').onclick=openPf;
 clkInit();
+// ---- v21 (BETA 5.5): many more built-in music styles (generated live, no audio files) ----
+const B1=[[48,52,55,58,64],[53,57,60,63,69],[48,52,55,58,64],[55,59,62,65,71]],
+MIN=[[[45,52,57,60,64],[41,48,53,57,60],[48,55,60,64,67],[43,50,55,59,62]],[[38,45,50,53,57],[34,41,46,50,53],[41,48,53,57,60],[36,43,48,52,55]],[[38,45,50,53,59],[34,41,46,50,56],[43,50,53,59,62],[45,52,57,61,64]]];
+const PG={maj:PR,jazz:PRJ,min:MIN,
+ pent:[[[48,55,62,67,74],[50,57,64,69,76],[45,52,59,64,71],[43,50,57,62,69]],[[45,52,59,64,71],[43,50,57,62,69],[48,55,62,67,74],[50,57,64,69,76]],[[38,45,52,57,64],[40,47,54,59,66],[43,50,57,62,69],[45,52,59,64,71]]],
+ bar:[[[45,52,57,60,64],[38,45,50,53,57],[43,50,55,59,62],[48,55,60,64,67]],MIN[1],MIN[2]],
+ blues:[B1,MIN[1],MIN[2]],
+ epic:[[[38,45,50,53,57],[34,41,46,50,53],[43,50,55,58,62],[45,52,57,61,64]],MIN[1],MIN[2]],
+ dark:[[[36,43,48,51,55],[44,51,56,60,63],[39,46,51,55,58],[34,41,46,50,53]],MIN[1],MIN[2]],
+ dor:[[[38,45,50,53,57],[36,43,48,52,55],[34,41,46,50,53],[36,43,48,52,55]],MIN[1],MIN[2]]};
+const SCL={pent:[0,2,4,7,9],mpent:[0,3,5,7,10],blues:[0,3,5,6,7,10],dor:[0,2,3,5,7,9,10],ara:[0,1,4,5,7,8,10],jp:[0,1,5,7,10]};
+// name, group, transpose, tempo factor, pad wave, arp wave, progression, scale, drums, bass, nature, density
+const ST=[['Thư giãn','Thư giãn',0,1,'sine','triangle','maj',0,0,0,0,1],['Ambient vũ trụ','Thư giãn',-5,1.7,'sine','sine','maj',0,0,0,0,1],['Lo-fi đêm mưa','Điện tử',2,.9,'triangle','triangle','jazz',0,0,0,'rain',1],['Jazz café','Thế giới',0,.8,'sine','triangle','jazz',0,0,2,0,1],['Orchestral hùng tráng','Kịch tính',-2,.85,'sawtooth','sawtooth','maj',0,0,0,0,1],['Chiptune 8-bit','Điện tử',7,.55,'square','square','maj',0,0,3,0,1],
+['Piano trữ tình','Thư giãn',0,1.1,'sine','triangle','maj',0,0,0,0,.8],['Piano đêm khuya','Thư giãn',-3,1.4,'sine','triangle','min','mpent',0,0,0,.6],['Thiền (Zen)','Thư giãn',0,1.8,'sine','sine','pent','jp',0,4,0,.6],['Spa chữa lành','Thư giãn',0,2,'sine','sine','maj','pent',0,4,'sea',.5],
+['Mưa rơi','Thiên nhiên',0,1.6,'sine','triangle','maj','pent',0,0,'rain',.5],['Gió và rừng','Thiên nhiên',-2,2,'sine','sine','pent','pent',0,4,'wind',.4],['Sóng biển','Thiên nhiên',0,2,'sine','sine','maj',0,0,4,'sea',.5],
+['Baroque harpsichord','Cổ điển',0,.7,'triangle','sawtooth','bar',0,0,1,0,2],['Dàn dây (Strings)','Cổ điển',-2,1.2,'sawtooth','sawtooth','maj',0,0,0,0,.8],['Hòa tấu hoàng gia','Cổ điển',0,.9,'sawtooth','triangle','maj',0,5,1,0,1],
+['Synthwave 80s','Điện tử',0,.75,'sawtooth','square','min',0,2,3,0,2],['Chill-hop','Điện tử',0,.9,'triangle','triangle','jazz',0,3,1,0,1],['Deep house','Điện tử',-2,.65,'sawtooth','square','min',0,2,3,0,1.5],['Ambient techno','Điện tử',0,1,'sine','sine','dark',0,1,4,0,1],['Cyberpunk','Điện tử',-4,.6,'sawtooth','sawtooth','dark',0,2,3,0,2],
+['Bossa nova','Thế giới',0,.85,'sine','triangle','jazz',0,4,2,0,1],['Blues đêm','Thế giới',0,.95,'sine','triangle','blues','blues',3,2,0,1],['Celtic phiêu lưu','Thế giới',0,.8,'triangle','triangle','dor','dor',1,1,0,1.2],['Nhạc cung đình Á Đông','Thế giới',0,1.3,'sine','sine','pent','pent',0,4,0,.8],['Arabian nights','Thế giới',0,1,'triangle','triangle','dark','ara',1,1,0,1.2],
+['Phim hành động (Epic)','Kịch tính',0,.7,'sawtooth','sawtooth','epic',0,5,1,0,1.8],['Hồi hộp (Thriller)','Kịch tính',-2,.9,'sine','triangle','dark',0,1,4,0,1],['Gothic organ','Kịch tính',-5,1.3,'sawtooth','sawtooth','min',0,0,4,0,.7],['Chiến trường (War drums)','Kịch tính',-2,.6,'sawtooth','sawtooth','epic',0,5,1,0,1.2]];
+STY.length=0;ST.forEach(a=>STY.push({n:a[0],g:a[1],tr:a[2],tm:a[3],pw:a[4],aw:a[5],k:a[6],sc:a[7]?SCL[a[7]]:null,dr:a[8],bs:a[9],nt:a[10],d:a[11]}));
+function nz(at,d,v,f,ty,md){try{const n=Math.max(1,ac.sampleRate*d|0),b=ac.createBuffer(1,n,ac.sampleRate),a=b.getChannelData(0);for(let i=0;i<n;i++)a[i]=Math.random()*2-1;const s=ac.createBufferSource(),g=ac.createGain(),fl=ac.createBiquadFilter(),t0=ac.currentTime+at;fl.type=ty||'highpass';fl.frequency.value=f;
+ g.gain.setValueAtTime(.0001,t0);if(md==1){g.gain.linearRampToValueAtTime(v,t0+.08);g.gain.setValueAtTime(v,t0+d-.1)}else if(md==2){g.gain.linearRampToValueAtTime(v,t0+d*.5)}else g.gain.setValueAtTime(v,t0+.002);g.gain.exponentialRampToValueAtTime(.0001,t0+d);s.buffer=b;s.connect(fl);fl.connect(g);g.connect(ac.destination);s.start(t0)}catch(e){}}
+const DRP={1:{k:[0],h:[4]},2:{k:[0,2,4,6],h:[1,3,5,7]},3:{k:[0,5],s:[4],h:[2,6]},4:{k:[0,3,6],h:[0,1,2,3,4,5,6,7],r:[2,5]},5:{k:[0,4]}};
+function drums(id,t,mv,mood){const p=DRP[id];if(!p)return;const st=t/8,v=mv*(mood?1.3:1);(p.k||[]).forEach(i=>snd(id==5?48:58,.28,'sine',.2*v,i*st));(p.s||[]).forEach(i=>nz(i*st,.12,.07*v,1500));(p.h||[]).forEach(i=>nz(i*st,.03,.035*v,7000));(p.r||[]).forEach(i=>nz(i*st,.05,.05*v,3000));if(id==5&&mood>1)for(let i=1;i<8;i+=2)snd(52,.12,'sine',.1*v,i*st)}
+function nature(k,d,mv){if(k=='rain'){nz(0,d,.03*mv,2200,'lowpass',1);for(let i=0;i<4;i++)snd(1800+Math.random()*2500,.05,'sine',.012*mv,Math.random()*d)}else if(k=='wind')nz(0,d,.05*mv,650,'bandpass',2);else if(k=='sea')nz(0,d,.06*mv,520,'lowpass',2)}
+let rstyle=0;
+tick=function(){if(!mus)return;inMus=true;try{let si=P.style==null?0:P.style;if(si<0||si>=STY.length){if(bar%16==0)rstyle=Math.random()*STY.length|0;si=rstyle}
+ const s=STY[si]||STY[0],mv=P.mv==null?1:P.mv,c=PG[s.k][mood][bar++%4].map(m=>m+s.tr),t=TM[mood]*s.tm,n=Math.max(1,Math.round([2,3,5][mood]*s.d));
+ c.forEach(m=>pad(m,t*2.6,.026*mv,s.pw));
+ for(let k=0;k<n;k++){const note=s.sc?c[0]+12+(Math.random()<.4?12:0)+s.sc[Math.random()*s.sc.length|0]:c[Math.random()*5|0]+(mood?12:Math.random()<.4?24:12);snd(fq(note),mood?.5:1.8,s.aw,(mood>1?.03:.045)*mv,k*t/n)}
+ const r=c[0]-12;if(s.bs==1)[0,.5].forEach(x=>snd(fq(r),t*.35,'sine',.09*mv,x*t));else if(s.bs==2)[r,c[2]-12,c[1]-12,c[2]-12].forEach((x,i)=>snd(fq(x),t*.22,'sine',.09*mv,i*t/4));else if(s.bs==3){for(let i=0;i<8;i++)snd(fq(r+(i%4==3?12:0)),t*.1,'square',.045*mv,i*t/8)}else if(s.bs==4)pad(r-12,t*2.6,.04*mv,'sine');else if(mood)snd(fq(r),t*.9,'sine',.09*mv);
+ if(s.dr)drums(s.dr,t,mv,mood);if(s.nt)nature(s.nt,t*2.3,mv);mt=setTimeout(tick,t*1000)}finally{inMus=false}};
+// grouped picker with a random option; choosing a style starts playing it
+function buildMsel(){const s=el('select','msel'),grp={},ro=el('option','','🎲 Ngẫu nhiên (đổi liên tục)');ro.value=-1;s.appendChild(ro);
+ STY.forEach((x,i)=>{let og=grp[x.g];if(!og){og=document.createElement('optgroup');og.label=x.g;grp[x.g]=og;s.appendChild(og)}const o=el('option','',x.n);o.value=i;og.appendChild(o)});
+ s.value=P.style==null?0:P.style;s.onchange=()=>{setSty(+s.value);if(!mus)tog()};return s}
+document.querySelectorAll('.msel').forEach(old=>{const n=buildMsel();n.hidden=old.hidden;old.replaceWith(n)});
+{const body=document.querySelector('aside .dbody');if(body){const lab=el('label','','Âm lượng nhạc nền'),r=el('input');r.type='range';r.min=0;r.max=1;r.step=.05;r.value=P.mv==null?1:P.mv;r.oninput=()=>{P.mv=+r.value;sv()};lab.appendChild(r);body.appendChild(lab)}}
 $('nw').onclick=newGame;$('un').onclick=undo;$('fp').onclick=()=>{flip=!flip;render()};
 ['mode','lvl','col'].forEach(id=>$(id).onchange=newGame);
 newGame();
