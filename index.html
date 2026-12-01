@@ -2,7 +2,7 @@
 <html lang="vi"><head><meta charset="UTF-8">
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Celestial Chess BETA 5.5</title>
+<title>Celestial Chess BETA 5.6</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&display=swap">
 <style>
 :root{--bg:#101522;--pn:#182036;--gold:#D6B56D;--tx:#f2efe8;--mu:#9aa3b5;--b:min(94vw,max(300px,calc(100dvh - 270px)),620px);color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -141,7 +141,7 @@ aside details{width:100%;color:var(--tx)}aside summary{cursor:pointer;padding:8p
 </aside></main>
 <div id="lb"><h2>CELESTIAL CHESS</h2><p>Created by Celes Argoron</p><button class="gold" data-m="ai">Chơi với máy</button><div class="row"><select id="l2"></select><select id="c2"></select></div><button class="gold" data-m="pvp">Hai người chơi</button><button class="gold" id="lfr">Chơi với bạn bè (online)</button><button class="bt" id="lsv">Ván đã lưu</button><div id="sl" hidden></div><button class="bt" id="lmu">♪ Nhạc: Tắt</button></div>
 <div id="an" hidden></div>
-<div id="ver">BETA 5.5</div>
+<div id="ver">BETA 5.6</div>
 <div id="pf" hidden></div>
 <div id="nt" hidden><h2>Chơi với bạn bè</h2><div id="nm">Chọn cách kết nối</div>
 <div class="row"><button class="gold" id="nc">Tạo phòng</button><input id="nr" placeholder="Mã phòng" maxlength="8"><button class="gold" id="nj">Vào phòng</button></div>
@@ -484,7 +484,7 @@ function copyPgn(){if(!names.length){$('st').textContent='Chưa có nước đi 
  $('mu').parentNode.insertAdjacentElement('afterend',mkSel(names2,P.style||0,'msel',setSty));
  const hb=el('button','bt','Gợi ý'),pb=el('button','bt','Sao chép PGN'),r=el('div','row');hb.onclick=hint;pb.onclick=copyPgn;r.append(hb,pb);$('bsv').parentNode.insertAdjacentElement('afterend',r);
  r.insertAdjacentElement('afterend',mkSel(th,P.thm||0,'tsel',setThm));
- $('lb').querySelector('p').textContent='Created by Celes Argoron · Phiên bản BETA 5.5';setThm(P.thm||0)}
+ $('lb').querySelector('p').textContent='Created by Celes Argoron · Phiên bản BETA 5.6';setThm(P.thm||0)}
 const _un=undo;undo=function(){_un();saveCur()};
 // ---- v8 (BETA 4.1): always-visible Elo, rank titles, captured pieces, achievements ----
 const RK=[[0,'Tân binh'],[400,'Đồng'],[800,'Bạc'],[1200,'Vàng'],[1600,'Bạch kim'],[2000,'Kim cương'],[2400,'Đại kiện tướng']],rank=e=>RK.filter(r=>e>=r[0]).pop()[1],START=[0,8,2,2,2,1],MV=[0,1,3,3,5,9];
@@ -1007,6 +1007,28 @@ function buildMsel(){const s=el('select','msel'),grp={},ro=el('option','','🎲 
  s.value=P.style==null?0:P.style;s.onchange=()=>{setSty(+s.value);if(!mus)tog()};return s}
 document.querySelectorAll('.msel').forEach(old=>{const n=buildMsel();n.hidden=old.hidden;old.replaceWith(n)});
 {const body=document.querySelector('aside .dbody');if(body){const lab=el('label','','Âm lượng nhạc nền'),r=el('input');r.type='range';r.min=0;r.max=1;r.step=.05;r.value=P.mv==null?1:P.mv;r.oninput=()=>{P.mv=+r.value;sv()};lab.appendChild(r);body.appendChild(lab)}}
+// ---- v22 (BETA 5.6): online fixes, new game only after the game ends (admin exempt), Hard-bot guidance for admin ----
+// 1) more reliable PeerJS loading (three CDNs) and clear error messages
+const PEERS=['https://cdn.jsdelivr.net/npm/peerjs@1.5.4/dist/peerjs.min.js','https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js','https://cdnjs.cloudflare.com/ajax/libs/peerjs/1.5.4/peerjs.min.js'];
+function loadPeer(cb){if(window.Peer)return cb();let i=0;const next=()=>{if(i>=PEERS.length){nmsg('Không tải được thư viện PeerJS (mạng hoặc trình chặn quảng cáo có thể đang chặn). Hãy dùng kết nối thủ công bên dưới.');return}const s=document.createElement('script');s.src=PEERS[i++];s.onload=()=>window.Peer?cb():next();s.onerror=()=>{try{s.remove()}catch(e){}next()};document.head.appendChild(s)};next()}
+const peerMsg=e=>{const t=(e&&e.type)||'?',M={'peer-unavailable':'Không tìm thấy phòng này. Hãy kiểm tra lại mã phòng.','unavailable-id':'Mã phòng bị trùng, hãy bấm Tạo phòng lại.','invalid-id':'Mã phòng không hợp lệ.','webrtc':'Trình duyệt này không hỗ trợ kết nối trực tiếp (WebRTC).','browser-incompatible':'Trình duyệt này không hỗ trợ kết nối trực tiếp (WebRTC).'};return(M[t]||'Không kết nối được máy chủ ghép phòng (mạng chặn hoặc không ổn định). Hãy thử mạng khác hoặc dùng kết nối thủ công.')+' ['+t+']'};
+function attach(c){c.on('open',()=>{NC=c;opened()});c.on('data',x=>{try{onNet(typeof x=='string'?JSON.parse(x):x)}catch(e){}});c.on('close',lost);c.on('error',()=>{})}
+function mkRoom(){loadPeer(()=>{netClose();isHost=true;const code=Math.random().toString(36).slice(2,7).toUpperCase();peer=new Peer('celestial-'+code);
+ peer.on('open',()=>nmsg('Mã phòng: '+code+'. Gửi cho bạn bè và chờ họ vào.'));peer.on('connection',attach);peer.on('disconnected',()=>{try{peer.reconnect()}catch(e){}});peer.on('error',e=>nmsg(peerMsg(e)))})}
+function joinRoom(){const code=$('nr').value.trim().toUpperCase();if(!code){nmsg('Hãy nhập mã phòng.');return}loadPeer(()=>{netClose();isHost=false;peer=new Peer();nmsg('Đang vào phòng '+code+'…');
+ peer.on('open',()=>{attach(peer.connect('celestial-'+code,{reliable:true}));setTimeout(()=>{if(!NC)nmsg('Hết thời gian chờ. Chủ phòng chưa mở phòng, hoặc mạng đang chặn kết nối trực tiếp. Hãy thử kết nối thủ công.')},15000)});peer.on('error',e=>nmsg(peerMsg(e)))})}
+function netDiag(){nmsg('Đang kiểm tra…');const out=[];loadPeer(()=>{out.push('Thư viện PeerJS: đã tải');let done=false,pp;const fin=m=>{if(done)return;done=true;nmsg(out.concat(m).join(' · '));try{pp.destroy()}catch(e){}};pp=new Peer();pp.on('open',()=>fin('Máy chủ ghép phòng: hoạt động'));pp.on('error',e=>fin('Máy chủ ghép phòng: LỖI ['+((e&&e.type)||'?')+']'));setTimeout(()=>fin('Máy chủ ghép phòng: không phản hồi sau 8 giây'),8000)})}
+{const b=el('button','bt','Kiểm tra kết nối');b.onclick=netDiag;$('nj').parentNode.insertAdjacentElement('afterend',b)}
+// 2) online: a new game starts only after the current game has ended (admin may reset any time)
+function netRematch(){if(!NC)return;const adm=ACT.admin===true;if(!over&&!adm){toast('Ván đang diễn ra. Chỉ chơi ván mới được sau khi kết thúc (hãy Bỏ cuộc hoặc Xin hòa nếu muốn dừng).');return}
+ if(isHost){const hc=-me;netSend({t:'start',c:-hc});netStart(hc)}else netSend({t:'again',adm})}
+const _on3=onNet;onNet=function(d){if(d&&d.t=='again'&&isHost){if(over||d.adm===true){const hc=-me;netSend({t:'start',c:-hc});netStart(hc)}return}_on3(d)};
+// 3) admin in online play: the Hard bot gives guidance (best move, arrow and evaluation) on the admin's own turn
+function hint(){if(over||busy||(mode=='ai'&&S!=me)||(mode=='net'&&(!ACT.admin||S!=me)))return;busy=true;$('st').textContent='Bot Hard đang phân tích…';
+ setTimeout(()=>{const sl=lvl;lvl=3;let v=0;try{v=sscore(300)[0]}catch(e){}const m=best();lvl=sl;busy=false;if(!m){render();return}sel=m[0];render();const q=$('bd').querySelector('[data-i="'+m[1]+'"]');if(q)q.classList.add('hnt');ARR.length=0;ARR.push({a:m[0],b:m[1],c:'g'});drawArrows();
+  $('st').textContent='Gợi ý (Hard): '+sanOf(m)+' · đánh giá '+(Math.abs(v)>20000?'chiếu hết':(v>0?'+':'')+(v/100).toFixed(1))},50)}
+const _u7=updMood;updMood=function(st,cap){_u7(st,cap);if(mode=='net'&&ACT.admin&&P.ah&&!over&&S==me)setTimeout(hint,400)};
+const _lgo=lgOpen;lgOpen=function(tab){_lgo(tab);if(tab=='adm'&&ACT.admin){const box=lgEl.firstChild,b=el('button','bt','Hard bot tự gợi ý khi chơi online: '+(P.ah?'Bật':'Tắt'));b.onclick=()=>{P.ah=!P.ah;sv();lgOpen('adm')};box.insertBefore(b,box.lastChild)}};
 $('nw').onclick=newGame;$('un').onclick=undo;$('fp').onclick=()=>{flip=!flip;render()};
 ['mode','lvl','col'].forEach(id=>$(id).onchange=newGame);
 newGame();
