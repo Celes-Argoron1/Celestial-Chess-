@@ -2,7 +2,7 @@
 <html lang="vi"><head><meta charset="UTF-8">
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Celestial Chess BETA 5.7</title>
+<title>Celestial Chess vr 1.0.2026 - beta 1.0</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&display=swap">
 <style>
 :root{--bg:#101522;--pn:#182036;--gold:#D6B56D;--tx:#f2efe8;--mu:#9aa3b5;--b:min(94vw,max(300px,calc(100dvh - 270px)),620px);color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -122,7 +122,7 @@ aside details{width:100%;color:var(--tx)}aside summary{cursor:pointer;padding:8p
 .ttl .bt.tb4{border-color:#D6B56D;color:#ffe9a8;background:linear-gradient(135deg,#2a2210,#0f1526);box-shadow:0 0 16px rgba(214,181,109,.65)}
 .ttl .bt.tb5{border:1px solid transparent;color:#fff;background:linear-gradient(#0f1526,#0f1526) padding-box,linear-gradient(90deg,#ff7a7a,#ffd36b,#7affb2,#6bb4ff,#c79bff,#ff7a7a) border-box;background-size:auto,300% 100%;animation:rbb 4s linear infinite;box-shadow:0 0 18px rgba(199,155,255,.6)}
 .clk{margin-left:auto;font:700 18px "Segoe UI",Roboto,monospace;background:#0f1526;border:1px solid rgba(214,181,109,.4);border-radius:8px;padding:2px 10px;min-width:76px;text-align:center;color:var(--tx)}.clk.run{background:var(--gold);color:#1b1408}.clk.low{color:#ff6b6b}.clk.run.low{background:#ff6b6b;color:#fff;animation:blk 1s steps(2) infinite}@keyframes blk{50%{opacity:.65}}
-.ghost{position:fixed;transform:translate(-50%,-60%);pointer-events:none;z-index:85}.opn{font-size:13px;color:var(--mu);text-align:center;min-height:18px}.nocoord .sq i{display:none}.rch{width:100%;height:70px;background:#0f1526;border-radius:8px}
+.opn{font-size:13px;color:var(--mu);text-align:center;min-height:18px}.nocoord .sq i{display:none}.rch{width:100%;height:70px;background:#0f1526;border-radius:8px}
 .pc svg{display:block;width:calc(var(--b)/8*.9);height:calc(var(--b)/8*.9);filter:drop-shadow(0 2px 2px rgba(0,0,0,.4))}
 .pc.w,.pc.b{-webkit-text-stroke:0;text-shadow:none}#pm button svg{width:80%;height:80%}
 #sum{display:none}.sfs{font-size:11px;color:var(--mu);text-align:center;min-height:14px}
@@ -136,7 +136,102 @@ aside .row>.bt{white-space:nowrap;padding:8px 4px;font-size:13px;min-width:0}
 #bw{border:9px solid #3a2616;border-image:linear-gradient(135deg,#6b4423,#3a2616 45%,#6b4423) 1;box-shadow:0 0 0 1px var(--gold),0 22px 55px rgba(0,0,0,.6),inset 0 0 0 1px rgba(0,0,0,.4)}
 .cf{position:fixed;top:-14px;width:9px;height:14px;z-index:95;pointer-events:none;border-radius:2px;animation:cfall 2.8s ease-in forwards}@keyframes cfall{to{transform:translateY(105vh) rotate(720deg);opacity:.9}}
 @media (prefers-reduced-motion:reduce){.pc{transition:none}.ck{animation:none}}
+
+/* ===== Celestial Chess design system — dark luxury × celestial ===== */
+:root{--bg:#070b16;--navy:#0a1020;--obs:#05070d;--pn:#0f1629;--glass:rgba(16,24,44,.72);--glass2:rgba(24,34,60,.78);--gold:#d9bf85;--gold2:#b69a5e;--tx:#e8ecf4;--mu:#8d9bb8;--blue:#5f7fb8;--line:rgba(217,191,133,.2);--line2:rgba(217,191,133,.42);--ok:#6fcf97;--bad:#e06c75;
+ --r1:8px;--r2:12px;--r3:18px;--sh1:0 2px 10px rgba(0,0,0,.35);--sh2:0 14px 40px rgba(0,0,0,.5);--t1:.15s;--t2:.28s;--b:min(94vw,max(300px,calc(100dvh - 250px)),640px);
+ --serif:"Cormorant Garamond","Times New Roman",Georgia,serif;--sans:Inter,"Segoe UI",Roboto,"Noto Sans",Tahoma,Arial,sans-serif;color-scheme:dark}
+html,body{background:var(--bg)}body{font-family:var(--sans);color:var(--tx);margin:0}
+#legacy{display:none}
+#sky{position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(1200px 700px at 78% -10%,rgba(95,127,184,.16),transparent 60%),radial-gradient(900px 600px at -5% 105%,rgba(217,191,133,.08),transparent 60%),linear-gradient(180deg,#080d1b,#05070d)}
+#sky::before{content:"";position:absolute;inset:0;background-image:radial-gradient(1.2px 1.2px at 12% 18%,#fff8 50%,transparent 51%),radial-gradient(1px 1px at 33% 62%,#fff6 50%,transparent 51%),radial-gradient(1.4px 1.4px at 58% 28%,#fff9 50%,transparent 51%),radial-gradient(1px 1px at 81% 71%,#fff6 50%,transparent 51%),radial-gradient(1.2px 1.2px at 91% 14%,#fff7 50%,transparent 51%),radial-gradient(1px 1px at 22% 88%,#fff5 50%,transparent 51%),radial-gradient(1px 1px at 68% 92%,#fff5 50%,transparent 51%),radial-gradient(1.2px 1.2px at 46% 8%,#fff7 50%,transparent 51%);opacity:.7}
+.bt,.gold,.btn{font:600 14px/1.1 var(--sans);min-height:42px;padding:10px 16px;border-radius:var(--r2);border:1px solid var(--line2);background:rgba(18,27,48,.85);color:var(--tx);cursor:pointer;transition:transform var(--t1),border-color var(--t1),background var(--t1),box-shadow var(--t1);display:inline-flex;align-items:center;justify-content:center;gap:8px;text-transform:none;letter-spacing:0;clip-path:none;box-shadow:none}
+.bt:hover,.btn:hover{border-color:var(--gold);background:rgba(30,42,72,.95);transform:translateY(-1px)}
+.gold,.btn.pri{background:linear-gradient(180deg,#e6cf9b,#c9ab6c);color:#17120a;border-color:#e6cf9b;font-weight:700}
+.gold:hover,.btn.pri:hover{filter:brightness(1.06);transform:translateY(-1px);box-shadow:0 8px 22px rgba(217,191,133,.22)}
+.bt:active,.gold:active,.btn:active{transform:translateY(0) scale(.98)}
+.bt:disabled,.gold:disabled,.btn:disabled{opacity:.42;cursor:not-allowed;transform:none;filter:none}
+.bt:focus-visible,.gold:focus-visible,.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.btn.ghost{background:transparent;border-color:var(--line)}.btn.ghost:hover{background:rgba(255,255,255,.04)}.btn.sm{min-height:34px;padding:6px 12px;font-size:13px}.btn.ico{min-width:42px;padding:0}.btn.dang{border-color:rgba(224,108,117,.5);color:#f0a5ab}.btn.on{background:rgba(217,191,133,.16);border-color:var(--gold);color:var(--gold)}
+.ic{width:18px;height:18px;flex:none;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+select,input[type=text],input[type=password],input[type=number],input[type=date],textarea,.mpi{background:rgba(8,12,24,.8);color:var(--tx);border:1px solid var(--line);border-radius:var(--r1);padding:10px 12px;font:14px var(--sans);min-height:42px}
+select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--mu) 50%),linear-gradient(135deg,var(--mu) 50%,transparent 50%);background-position:calc(100% - 18px) 18px,calc(100% - 13px) 18px;background-size:5px 5px;background-repeat:no-repeat;padding-right:32px}
+input:hover,select:hover,textarea:hover{border-color:var(--line2)}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--mu);background:rgba(8,12,24,.7);border:1px solid var(--line);border-radius:99px;padding:3px 10px}
+.card{background:var(--glass);border:1px solid var(--line);border-radius:var(--r3);box-shadow:var(--sh1);backdrop-filter:blur(8px)}
+.h-serif{font-family:var(--serif);letter-spacing:.06em}
+.pfb{background:var(--glass2);border:1px solid var(--line2);border-radius:var(--r3);box-shadow:var(--sh2);backdrop-filter:blur(10px)}
+#op,#an,#ae,#pf,#lg,#nt{background:rgba(4,6,12,.82);backdrop-filter:blur(4px)}
+.srow{background:rgba(8,12,24,.6);border:1px solid var(--line);border-radius:var(--r2)}
+.bub{background:rgba(8,12,24,.7);border:1px solid var(--line);border-radius:var(--r2)}
+#app{position:relative;z-index:1;min-height:100dvh}
+.view{display:none;min-height:100dvh;animation:vin .3s ease both}.view.on{display:block}
+@keyframes vin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+body.noanim *,body.noanim *::before{animation:none!important;transition:none!important}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 20px}
+.chipacc{display:flex;align-items:center;gap:10px;padding:6px 14px 6px 6px;border-radius:99px;background:var(--glass);border:1px solid var(--line);cursor:pointer;transition:border-color var(--t1)}.chipacc:hover{border-color:var(--gold)}
+.chipacc .av{width:38px;height:38px;font-size:18px}.chipacc b{display:block;font-size:14px;line-height:1.2}.chipacc small{color:var(--mu);font-size:11px}
+.iconbtn{position:relative;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--glass);border:1px solid var(--line);color:var(--tx);cursor:pointer;transition:border-color var(--t1),transform var(--t1)}.iconbtn:hover{border-color:var(--gold);transform:translateY(-1px)}
+.badge{position:absolute;top:-3px;right:-3px;min-width:17px;height:17px;border-radius:9px;background:var(--gold);color:#17120a;font:700 10px/17px var(--sans);text-align:center;padding:0 4px}
+.av{width:44px;height:44px;border-radius:50%;overflow:hidden;display:flex;align-items:center;justify-content:center;background:#0b1224;border:2px solid var(--gold);font-size:22px;flex:none}.av img{width:100%;height:100%;object-fit:cover}.av.big{width:96px;height:96px;font-size:48px}
+.menu{display:grid;grid-template-columns:minmax(240px,300px) 1fr minmax(0,300px);gap:24px;padding:0 28px 80px;align-items:start}
+.hero{grid-column:2;text-align:center;padding-top:2vh}
+.logo{font:700 clamp(34px,6vw,64px)/1 var(--serif);letter-spacing:.26em;color:var(--gold);text-shadow:0 0 40px rgba(217,191,133,.25)}
+.logo svg{width:.6em;height:.6em;margin-right:.3em;fill:var(--gold);vertical-align:.02em}
+.tag{color:var(--mu);font-family:var(--serif);letter-spacing:.14em;font-size:17px;margin:10px 0 34px}
+.cta{display:grid;gap:14px;max-width:440px;margin:0 auto}
+.big{display:flex;align-items:center;gap:16px;text-align:left;padding:18px 20px;border-radius:var(--r3);background:var(--glass);border:1px solid var(--line2);cursor:pointer;color:var(--tx);transition:transform var(--t2),border-color var(--t2),background var(--t2)}
+.big:hover{transform:translateY(-2px);border-color:var(--gold);background:var(--glass2)}.big .ic{width:30px;height:30px;color:var(--gold)}.big b{display:block;font:600 18px var(--sans)}.big small{color:var(--mu);font-size:13px}
+.big.pri{background:linear-gradient(135deg,rgba(217,191,133,.22),rgba(217,191,133,.06));border-color:var(--gold)}
+.quick{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:22px}
+.mis{grid-column:1;grid-row:1;padding:16px}.mis h3{margin:0 0 4px;font:600 15px var(--sans);display:flex;justify-content:space-between;align-items:center}.mis .sub{color:var(--mu);font-size:12px;margin-bottom:12px}
+.mi{padding:10px 0;border-top:1px solid var(--line)}.mi b{font:500 13px var(--sans)}.bar{height:5px;border-radius:3px;background:rgba(255,255,255,.08);margin:7px 0;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--gold2),var(--gold));border-radius:3px;transition:width var(--t2)}
+.mi .row2{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--mu)}
+.mis.min .body,.mis.min .sub{display:none}
+.ver{position:fixed;right:14px;bottom:12px;z-index:60;font:600 12px var(--sans);color:var(--gold);background:var(--glass);border:1px solid var(--line);border-radius:99px;padding:6px 12px;letter-spacing:.04em}
+.game{display:grid;grid-template-columns:1fr;justify-items:center;padding:0 20px 28px}
+.gwrap{display:grid;grid-template-columns:auto auto minmax(300px,360px);gap:18px;align-items:start;max-width:1200px;width:100%;justify-content:center}
+#bcol{display:flex;flex-direction:column;gap:8px;width:var(--b)}
+#evb{width:22px;height:var(--b);margin-top:62px;border-radius:11px;overflow:hidden;background:#e8ecf4;border:1px solid var(--line2);position:relative;align-self:start}
+#evb i{position:absolute;left:0;right:0;top:0;background:#14182a;height:50%;transition:height .5s ease}#evb b{position:absolute;left:0;right:0;font:700 9px var(--sans);text-align:center;color:#0b1020;bottom:3px}#evb.neg b{top:3px;bottom:auto;color:#e8ecf4}
+.pcard{display:flex;align-items:center;gap:12px;background:var(--glass);border:1px solid var(--line);border-radius:var(--r2);padding:8px 12px;min-height:54px}
+.pcard.act{border-color:var(--gold);box-shadow:0 0 0 1px rgba(217,191,133,.25)}
+.pcard .av{width:38px;height:38px;font-size:19px}.pi{display:flex;flex-direction:column;line-height:1.25;flex:1;min-width:0}.pi b{font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pi small{color:var(--mu);font-size:12px}
+.clk{margin-left:auto;font:700 18px/1 var(--sans);font-variant-numeric:tabular-nums;background:rgba(5,8,16,.8);border:1px solid var(--line);border-radius:var(--r1);padding:8px 12px;min-width:80px;text-align:center;color:var(--tx)}.clk.run{background:var(--gold);color:#17120a;border-color:var(--gold)}.clk.low{color:var(--bad)}.clk.run.low{background:var(--bad);color:#fff}.clk.up{color:var(--mu);font-weight:600}
+#bw{position:relative;width:var(--b);padding:0;border:8px solid #2a1a0e;border-image:linear-gradient(135deg,#5b3b1f,#2a1a0e 50%,#5b3b1f) 1;border-radius:0;box-shadow:0 0 0 1px var(--line2),var(--sh2)}
+.side{display:flex;flex-direction:column;gap:12px}.side .card{padding:14px}.side h3{margin:0 0 10px;font:600 14px var(--sans)}
+.ctl{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}.ctl .btn{flex-direction:column;gap:5px;min-height:62px;padding:8px 2px;font-size:11px;font-weight:500;color:var(--mu)}.ctl .btn:hover{color:var(--tx)}.ctl .btn .ic{width:21px;height:21px;color:var(--tx)}
+.stat{display:flex;align-items:center;gap:10px}#st{font:600 18px var(--serif);letter-spacing:.04em;color:var(--gold);flex:1}.opn{font-size:12px;color:var(--mu)}.sfs{font-size:11px;color:var(--mu)}
+.mvh{display:grid;grid-template-columns:34px 1fr 1fr;font-size:13px;max-height:230px;overflow:auto}.mvh .hd{position:sticky;top:0;background:#0d1426;color:var(--mu);font-size:11px;letter-spacing:.08em;padding:6px 8px;text-transform:uppercase}.mvh div{padding:5px 8px}.mvh .n{color:var(--mu)}.mvh .cur{color:var(--gold);font-weight:600}
+.tools{display:flex;flex-wrap:wrap;gap:8px}
+.chat{display:flex;flex-direction:column;gap:8px}.chat .log{height:140px;overflow:auto;font-size:13px;display:flex;flex-direction:column;gap:4px}.chat .me{color:var(--gold)}.chat .row{display:flex;gap:6px}.chat input{flex:1}
+.mus{display:grid;gap:4px;max-height:260px;overflow:auto}.mus .it{display:flex;justify-content:space-between;align-items:center;padding:8px 10px;border-radius:var(--r1);cursor:pointer;font-size:13px}.mus .it:hover{background:rgba(255,255,255,.05)}.mus .it.on{background:rgba(217,191,133,.14);color:var(--gold)}.mus .g{font-size:11px;color:var(--mu);letter-spacing:.1em;text-transform:uppercase;margin:8px 4px 2px}
+.sheet{max-width:1100px;margin:0 auto;padding:0 20px 40px}
+.pgrid{display:grid;grid-template-columns:200px 1fr 300px;gap:18px;align-items:start}.rail{display:flex;flex-direction:column;gap:6px;padding:10px}.rail .btn{justify-content:flex-start;border-color:transparent;background:transparent}.rail .btn.on{background:rgba(217,191,133,.12);border-color:var(--line2);color:var(--gold)}
+.panel{padding:20px}.panel h3{margin:14px 0 10px;font:600 16px var(--sans)}.panel h3:first-child{margin-top:0}
+.hd2{display:flex;gap:18px;align-items:center;margin-bottom:18px}.big-elo{font:700 30px var(--sans);color:var(--gold)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:12px 0}.kpi{padding:12px;border-radius:var(--r2);background:rgba(8,12,24,.6);border:1px solid var(--line)}.kpi small{color:var(--mu);font-size:11px;letter-spacing:.06em;text-transform:uppercase}.kpi b{display:block;font:600 20px var(--sans);margin-top:4px}
+.photo{min-height:360px;border-radius:var(--r3);background:linear-gradient(160deg,rgba(95,127,184,.15),rgba(217,191,133,.08));border:1px dashed var(--line2);display:grid;place-items:center;overflow:hidden;position:relative;text-align:center;color:var(--mu);font-size:13px;padding:14px}.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}.tcard{padding:12px;border-radius:var(--r2);border:1px solid var(--line);background:rgba(8,12,24,.6);cursor:pointer;transition:border-color var(--t1)}.tcard:hover{border-color:var(--gold)}.tcard.on{border-color:var(--gold);background:rgba(217,191,133,.1)}.tcard.lock{opacity:.5}.tcard small{display:block;color:var(--mu);font-size:11px;margin-top:3px}
+.skin{display:flex;align-items:center;gap:4px}.skin svg{width:44px;height:44px}.tb{display:inline-block;width:34px;height:34px;border-radius:6px;background:conic-gradient(var(--a) 25%,var(--b2) 0 50%,var(--a) 0 75%,var(--b2) 0);margin-right:8px;vertical-align:middle}
+.sgrid{display:grid;grid-template-columns:200px 1fr;gap:18px}.row3{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-top:1px solid var(--line)}.row3 small{display:block;color:var(--mu);font-size:12px}
+.sw{position:relative;width:46px;height:26px;border-radius:13px;background:rgba(255,255,255,.12);cursor:pointer;flex:none;transition:background var(--t1)}.sw::after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:transform var(--t1)}.sw.on{background:var(--gold)}.sw.on::after{transform:translateX(20px);background:#17120a}
+input[type=range]{accent-color:var(--gold);min-height:auto;padding:0}
+.auth{max-width:440px;margin:6vh auto 0;padding:28px}.auth .logo{font-size:30px;text-align:center;margin-bottom:6px}.auth .tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:14px 0}.field{display:grid;gap:6px;margin:12px 0;font-size:13px;color:var(--mu)}.field input{width:100%}.err{color:var(--bad);font-size:13px;min-height:18px}.terms{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:var(--mu);margin:12px 0}
+.room{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:18px;max-width:1000px;margin:0 auto}.code{font:700 34px var(--sans);letter-spacing:.3em;text-align:center;padding:14px;border-radius:var(--r2);background:rgba(8,12,24,.7);border:1px dashed var(--line2);color:var(--gold)}
+.pvw{aspect-ratio:1;max-width:420px;border-radius:var(--r2);overflow:hidden;display:grid;grid-template:repeat(8,1fr)/repeat(8,1fr);border:6px solid #2a1a0e}
+.mail{display:grid;gap:8px;max-height:60vh;overflow:auto}.mm{padding:12px 14px;border-radius:var(--r2);border:1px solid var(--line);background:rgba(8,12,24,.55);cursor:pointer;position:relative}.mm.un{border-color:var(--gold)}.mm.un::before{content:"";position:absolute;left:6px;top:14px;width:6px;height:6px;border-radius:50%;background:var(--gold)}.mm b{display:block;margin-left:8px}.mm small{color:var(--mu);margin-left:8px}.mm p{margin:8px 0 0 8px;font-size:13px;color:var(--tx)}
+.levels{display:grid;gap:8px}.lvc{display:flex;align-items:center;gap:12px;padding:12px;border-radius:var(--r2);border:1px solid var(--line);cursor:pointer;background:rgba(8,12,24,.55);transition:border-color var(--t1)}.lvc:hover{border-color:var(--line2)}.lvc.on{border-color:var(--gold);background:rgba(217,191,133,.1)}.lvc b{font-size:15px}.lvc small{color:var(--mu);display:block;font-size:12px}.lvc .e{margin-left:auto;font:600 13px var(--sans);color:var(--gold)}
+.seg{display:flex;gap:6px;flex-wrap:wrap}
+#tp{top:8px}.toast{z-index:120}
+body:not([data-view=game]) #rb{display:none}
+.pgrid>*,.room>*,.sgrid>*,.menu>*,.gwrap>*{min-width:0}.sheet{overflow-x:clip}.code{font-size:clamp(20px,7vw,34px);letter-spacing:.2em}.rail{max-width:100%}.tgrid{grid-template-columns:repeat(auto-fill,minmax(min(190px,100%),1fr))}.kpis{grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr))}
+@media (max-width:1060px){.menu{grid-template-columns:1fr}.hero,.mis{grid-column:1;grid-row:auto}.side{width:100%;max-width:var(--b);margin:0 auto}#evb{display:none}.pgrid,.room,.sgrid{grid-template-columns:1fr}.rail{flex-direction:row;overflow:auto}.photo{min-height:200px}.game{padding:0 10px 90px}.gwrap{display:flex;flex-direction:column;align-items:center}#bcol{--b:min(96vw,calc(100dvh - 300px))}body[data-view=game] .ver{display:none}.ctlcard{position:sticky;bottom:8px;z-index:30}}
+@media (max-width:560px){.top{padding:10px 12px}.big{padding:14px}.logo{letter-spacing:.14em}.ctl .btn{min-height:56px}.chipacc small{display:none}}
+
 </style></head><body>
+<div id="sky"></div><div id="app"><section class="view" id="v_menu"></section><section class="view" id="v_game"></section><section class="view" id="v_profile"></section><section class="view" id="v_settings"></section><section class="view" id="v_online"></section><section class="view" id="v_auth"></section></div>
+<div id="legacy">
 <header><h1><svg viewBox="0 0 24 24"><path fill="#D6B56D" d="M12 0c.9 7 4 10.1 12 12-8 1.9-11.1 5-12 12-.9-7-4-10.1-12-12 8-1.9 11.1-5 12-12z"/></svg>CELESTIAL CHESS</h1><p>Created by Celes Argoron</p></header>
 <main>
 <div id="bcol"><div class="pcard" id="ct"></div><div id="bw"><div id="bd"></div><div id="pm" hidden></div><div id="ov" hidden></div></div><div class="pcard" id="cb"></div></div>
@@ -153,7 +248,7 @@ aside .row>.bt{white-space:nowrap;padding:8px 4px;font-size:13px;min-width:0}
 </aside></main>
 <div id="lb"><h2>CELESTIAL CHESS</h2><p>Created by Celes Argoron</p><button class="gold" data-m="ai">Chơi với máy</button><div class="row"><select id="l2"></select><select id="c2"></select></div><button class="gold" data-m="pvp">Hai người chơi</button><button class="gold" id="lfr">Chơi với bạn bè (online)</button><button class="bt" id="lsv">Ván đã lưu</button><div id="sl" hidden></div><button class="bt" id="lmu">♪ Nhạc: Tắt</button></div>
 <div id="an" hidden></div>
-<div id="ver">BETA 5.7</div>
+
 <div id="pf" hidden></div>
 <div id="nt" hidden><h2>Chơi với bạn bè</h2><div id="nm">Chọn cách kết nối</div>
 <div class="row"><button class="gold" id="nc">Tạo phòng</button><input id="nr" placeholder="Mã phòng" maxlength="8"><button class="gold" id="nj">Vào phòng</button></div>
@@ -163,6 +258,8 @@ aside .row>.bt{white-space:nowrap;padding:8px 4px;font-size:13px;min-width:0}
 <textarea id="nx" placeholder="Dán mã nhận được vào đây"></textarea>
 <button class="bt" id="m3">3. Người tạo mã mời: dán mã trả lời rồi bấm đây</button></details>
 <button class="bt" id="nb2">Quay lại</button></div>
+</div>
+<div id="ver"></div>
 <script>
 const $=id=>document.getElementById(id),G=['','♟\uFE0E','♞\uFE0E','♝\uFE0E','♜\uFE0E','♛\uFE0E','♚\uFE0E'],PN='PNBRQK',VAL=[0,100,320,330,500,900,0];
 const ND=[[1,2],[2,1],[-1,2],[-2,1],[1,-2],[2,-1],[-1,-2],[-2,-1]];
@@ -496,7 +593,7 @@ function copyPgn(){if(!names.length){$('st').textContent='Chưa có nước đi 
  $('mu').parentNode.insertAdjacentElement('afterend',mkSel(names2,P.style||0,'msel',setSty));
  const hb=el('button','bt','Gợi ý'),pb=el('button','bt','Sao chép PGN'),r=el('div','row');hb.onclick=hint;pb.onclick=copyPgn;r.append(hb,pb);$('bsv').parentNode.insertAdjacentElement('afterend',r);
  r.insertAdjacentElement('afterend',mkSel(th,P.thm||0,'tsel',setThm));
- $('lb').querySelector('p').textContent='Created by Celes Argoron · Phiên bản BETA 5.7';setThm(P.thm||0)}
+ $('lb').querySelector('p').textContent='Created by Celes Argoron · Phiên bản vr 1.0.2026 - beta 1.0';setThm(P.thm||0)}
 const _un=undo;undo=function(){_un();saveCur()};
 // ---- v8 (BETA 4.1): always-visible Elo, rank titles, captured pieces, achievements ----
 const RK=[[0,'Tân binh'],[400,'Đồng'],[800,'Bạc'],[1200,'Vàng'],[1600,'Bạch kim'],[2000,'Kim cương'],[2400,'Đại kiện tướng']],rank=e=>RK.filter(r=>e>=r[0]).pop()[1],START=[0,8,2,2,2,1],MV=[0,1,3,3,5,9];
@@ -1085,6 +1182,255 @@ function tNext(){clearTimeout(tT);if(!TQ.length){tShow=false;tpEl.hidden=true;re
 {const b=[...document.querySelectorAll('aside button')].find(x=>x.textContent.includes('Mũi tên'));if(b){b.textContent='✏';b.title='Vẽ mũi tên (hoặc chuột phải kéo trên bàn cờ)'}}
 function confetti(){const cs=['#D6B56D','#f7e3ae','#7affb2','#6bb4ff','#c79bff','#ff7a7a'];for(let i=0;i<46;i++){const d=el('div','cf');d.style.left=Math.random()*100+'vw';d.style.background=cs[i%cs.length];d.style.animationDelay=Math.random()*.6+'s';d.style.animationDuration=2.2+Math.random()*1.4+'s';document.body.appendChild(d);setTimeout(()=>d.remove(),4200)}[523,659,784,1047,1319].forEach((f,i)=>snd(f,.3,'sine',.12,i*.12))}
 const _rr7=recordResult;recordResult=function(st){const w=P.w;_rr7(st);if(P.w>w)setTimeout(confetti,600)};
+// ---- v24 (vr 1.0.2026 - beta 1.0): new interface layer (views, design system, skins, mailbox) ----
+const VERSION='vr 1.0.2026 - beta 1.0';
+const H=html=>{const t=document.createElement('template');t.innerHTML=html.trim();return t.content.firstChild};
+const ICON={back:'<path d="M15 5l-7 7 7 7"/>',gear:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/>',mail:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>',bot:'<rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 4v4M9 13h.01M15 13h.01M9 16.5h6"/>',globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>',save:'<path d="M4 6a2 2 0 0 1 2-2h4l2 2h6a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/>',puzzle:'<path d="M10 4a2 2 0 1 1 4 0v2h4v4h-2a2 2 0 1 0 0 4h2v4h-4v-2a2 2 0 1 0-4 0v2H6v-4H4a2 2 0 1 1 0-4h2V6h4z"/>',book:'<path d="M5 4h10a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h10"/>',cap:'<path d="M3 9l9-5 9 5-9 5z"/><path d="M7 11v5c3 2 7 2 10 0v-5"/>',users:'<circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0"/><circle cx="17" cy="9" r="2.5"/><path d="M17 14a5 5 0 0 1 5 5"/>',user:'<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>',bulb:'<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10c1 1 1 2 1 3h6c0-1 0-2 1-3a6 6 0 0 0-4-10z"/>',undo:'<path d="M9 14L4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/>',flip:'<path d="M17 3l4 4-4 4"/><path d="M3 11V9a2 2 0 0 1 2-2h16"/><path d="M7 21l-4-4 4-4"/><path d="M21 13v2a2 2 0 0 1-2 2H3"/>',flag:'<path d="M5 21V4"/><path d="M5 4h12l-2 4 2 4H5"/>',draw:'<circle cx="12" cy="12" r="9"/><path d="M8 12h8"/>',music:'<path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/>',chart:'<path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/>',palette:'<circle cx="12" cy="12" r="9"/><circle cx="8" cy="10" r="1"/><circle cx="12" cy="7" r="1"/><circle cx="16" cy="10" r="1"/>',trophy:'<path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H4v1a4 4 0 0 0 4 4M16 6h4v1a4 4 0 0 1-4 4M12 13v4M8 20h8"/>',pen:'<path d="M4 20l4-1L19 8l-3-3L5 16z"/>',disk:'<path d="M5 3h11l3 3v15H5z"/><path d="M8 3v5h7V3M8 21v-7h8v7"/>',chat:'<path d="M4 5h16v11H9l-5 4z"/>',copy:'<rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h8"/>',logout:'<path d="M9 4H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h4M16 8l4 4-4 4M20 12H9"/>',search:'<circle cx="11" cy="11" r="6"/><path d="M20 20l-4-4"/>',x:'<path d="M6 6l12 12M18 6L6 18"/>',bolt:'<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>',clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',star:'<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/>',eye:'<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',swords:'<path d="M5 19L19 5M14 5h5v5M5 5l14 14"/>',news:'<path d="M4 5h13v14H6a2 2 0 0 1-2-2z"/><path d="M17 8h3v9a2 2 0 0 1-2 2M8 9h5M8 13h5"/>'};
+const ic=n=>'<svg class="ic" viewBox="0 0 24 24">'+(ICON[n]||'')+'</svg>';
+const btn=(icon,text,fn,cls)=>{const b=document.createElement('button');b.className='btn '+(cls||'');b.innerHTML=(icon?ic(icon):'')+(text?'<span></span>':'');if(text)b.lastChild.textContent=text;if(fn)b.onclick=fn;return b};
+const iconBtn=(icon,fn,badge,title)=>{const b=H('<button class="iconbtn" type="button">'+ic(icon)+'</button>');b.onclick=fn;if(title)b.title=title;if(badge){b.appendChild(el('span','badge',String(badge)))}return b};
+const sw=(on,fn)=>{const s=el('div','sw'+(on?' on':''));s.setAttribute('role','switch');s.tabIndex=0;const f=()=>{const n=!s.classList.contains('on');s.classList.toggle('on',n);fn(n)};s.onclick=f;s.onkeydown=e=>{if(e.key==' '||e.key=='Enter'){e.preventDefault();f()}};return s};
+const rowSet=(title,sub,ctl)=>{const r=el('div','row3'),l=el('div');l.append(el('b','',title));if(sub)l.append(el('small','',sub));r.append(l,ctl);return r};
+const fmtDur=s=>{s=Math.round(s||0);const h=s/3600|0,m=(s%3600)/60|0;return h?h+' giờ '+m+' phút':m+' phút'};
+// ---- skins (piece sets) and board themes ----
+const SKINS=[{id:'royal',n:'Ngà & Mun',w:['#fbf6ea','#2e2013','#d8c9a8','#ffffff'],b:['#3a363f','#0c0b0e','#1d1b21','#7b7585']},
+ {id:'gold',n:'Vàng Champagne',w:['#f1dba5','#4a3512','#c9ab6c','#fff6d6'],b:['#2b3a63','#0a1224','#18233f','#7f93c4'],how:'Quà trong Hòm thư'},
+ {id:'marble',n:'Đá Cẩm Thạch',w:['#eef1f6','#3a4457','#c3cad8','#ffffff'],b:['#3b3f4a','#0b0c10','#23262e','#8a90a0'],tit:'dom',how:'Danh hiệu DOMINION'},
+ {id:'jade',n:'Ngọc Bích',w:['#d9f2e3','#1f4a38','#a9d9c0','#f2fff7'],b:['#27493d','#08140f','#16302a','#6fb59b'],tit:'aet',how:'Danh hiệu AETERNUM'},
+ {id:'rose',n:'Hồng Ngọc',w:['#fbe3ea','#5a2236','#e9b9c7','#ffffff'],b:['#4a2748','#150a15','#2d1830','#a97aa6'],tit:'cet',how:'Danh hiệu CROWN OF ETERNITY'}];
+const skinOwned=s=>ACT.admin===true||s.id=='royal'||(P.skins||[]).includes(s.id)||(!!s.tit&&(P.tt||[]).includes(s.tit));
+const curSkin=()=>{const s=SKINS.find(x=>x.id==P.skin);return s&&skinOwned(s)?s:SKINS[0]};
+function pieceSvg(t,w,sk){const k=sk||curSkin(),c=w?k.w:k.b,F=c[0],S=c[1],Hh=c[3],sw=3.2;
+ const base='<rect x="22" y="82" width="56" height="9" rx="4.5"/><rect x="28" y="76" width="44" height="8" rx="4"/>';let g='';
+ if(t==1)g='<g transform="translate(50 82) scale(1.14) translate(-50 -82)">'+base+'<path d="M34 77 C35 66 41 61 43 55 L57 55 C59 61 65 66 66 77 Z"/><ellipse cx="50" cy="53" rx="14" ry="5.5"/><circle cx="50" cy="39" r="12.5"/></g>';
+ else if(t==4)g=base+'<path d="M32 77 L35 44 L65 44 L68 77 Z"/><path d="M28 44 L28 25 L39 25 L39 32 L45 32 L45 25 L55 25 L55 32 L61 32 L61 25 L72 25 L72 44 Z"/><path d="M35 52 H65" fill="none" stroke-width="2"/>';
+ else if(t==3)g=base+'<path d="M33 77 C35 68 40 63 43 58 L57 58 C60 63 65 68 67 77 Z"/><rect x="36" y="52" width="28" height="8" rx="4"/><path d="M50 15 C63 25 67 38 62 52 L38 52 C33 38 37 25 50 15 Z"/><circle cx="50" cy="13" r="5"/><path d="M50 27 L57 37" fill="none" stroke-width="3.2" stroke-linecap="round"/>';
+ else if(t==2)g=base+'<path d="M30 77 C29 62 35 54 42 47 C37 46 32 48 28 53 L21 50 C23 41 31 34 37 29 L37 18 L45 24 C53 18 63 19 69 26 C79 35 80 52 75 64 C73 69 73 73 74 77 Z"/><path d="M57 26 C64 34 65 46 60 56" fill="none" stroke-width="2.4" stroke-linecap="round"/><circle cx="47" cy="33" r="2.8" fill="'+S+'" stroke="none"/><circle cx="25" cy="49" r="1.8" fill="'+S+'" stroke="none"/>';
+ else if(t==5)g=base+'<path d="M30 77 L35 48 L65 48 L70 77 Z"/><path d="M32 50 L24 26 L38 40 L44 22 L50 38 L56 22 L62 40 L76 26 L68 50 Z"/><circle cx="24" cy="23" r="4.5"/><circle cx="44" cy="19" r="4.5"/><circle cx="56" cy="19" r="4.5"/><circle cx="76" cy="23" r="4.5"/><rect x="34" y="50" width="32" height="7" rx="3.5"/>';
+ else g=base+'<path d="M31 77 L36 50 L64 50 L69 77 Z"/><path d="M33 52 C30 42 36 34 50 32 C64 34 70 42 67 52 Z"/><rect x="35" y="52" width="30" height="7" rx="3.5"/><path d="M46 8 H54 V15 H61 V22 H54 V29 H46 V22 H39 V15 H46 Z"/>';
+ const hl='<path d="M38 62 C37 56 41 50 46 47" fill="none" stroke="'+Hh+'" stroke-width="3" stroke-linecap="round" opacity=".55"/>';
+ return '<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><g fill="'+F+'" stroke="'+S+'" stroke-width="'+sw+'" stroke-linejoin="round" stroke-linecap="round">'+g+'</g>'+(t==2||t==1?'':hl)+'</svg>'}
+THM.push(['Obsidian','#c9c2b4','#3d3a44'],['Xanh ngọc','#d7ece4','#4c8f7a'],['Hồng nhạt','#f3dfe5','#b57a8d'],['Tím thiên hà','#d9d4ee','#6f5aa8']);
+// ---- mailbox (real inbox stored per account) ----
+const unread=()=>(P.mail||[]).filter(m=>!m.read).length;
+function mailAdd(title,body,gift){P.mail=P.mail||[];P.mail.unshift({id:Date.now()+Math.random(),title,body,t:Date.now(),read:false,gift:gift||null,claimed:false});if(P.mail.length>60)P.mail.length=60;sv();if(CUR=='menu')buildMenu()}
+function mailGift(m){if(!m.gift||m.claimed)return;if(m.gift.skin){P.skins=P.skins||[];if(!P.skins.includes(m.gift.skin))P.skins.push(m.gift.skin)}if(m.gift.elo)P.elo+=m.gift.elo;m.claimed=true;sv();refresh();toast('Đã nhận quà!')}
+function mailOpen(){const m=opEl;m.hidden=false;m.innerHTML='';const box=el('div','pfb');box.style.cssText='width:min(94vw,560px);padding:20px;align-items:stretch;text-align:left';
+ const hd=el('div');hd.style.cssText='display:flex;justify-content:space-between;align-items:center';hd.append(el('h2','','Hòm thư'),btn('x','',()=>{m.hidden=true;if(CUR=='menu')buildMenu()},'ghost ico sm'));
+ const list=el('div','mail');const mm=P.mail||[];if(!mm.length)list.appendChild(el('p','','Chưa có thư nào.'));
+ mm.forEach(x=>{const c=el('div','mm'+(x.read?'':' un'));c.append(el('b','',x.title),el('small','',new Date(x.t).toLocaleString('vi-VN')));const p=el('p','',x.body);p.hidden=true;c.appendChild(p);
+  const act=el('div');act.style.cssText='display:flex;gap:8px;margin:8px 0 0 8px';act.hidden=true;if(x.gift){const g=btn('star',x.claimed?'Đã nhận quà':'Nhận quà',e=>{e.stopPropagation();mailGift(x);mailOpen()},x.claimed?'sm':'pri sm');g.disabled=x.claimed;act.appendChild(g)}
+  act.appendChild(btn('x','Xóa',e=>{e.stopPropagation();P.mail=P.mail.filter(y=>y!==x);sv();mailOpen()},'sm ghost'));c.appendChild(act);
+  c.onclick=()=>{const open=p.hidden;p.hidden=!open;act.hidden=!open;if(open&&!x.read){x.read=true;sv();c.classList.remove('un')}};list.appendChild(c)});
+ box.append(hd,list);m.appendChild(box)}
+// ---- router ----
+const VIEWS=['menu','game','profile','settings','online','auth'];let CUR='';
+function hookHidden(node,fn){Object.defineProperty(node,'hidden',{configurable:true,get:()=>!!node.__h,set:v=>{node.__h=!!v;fn(!!v)}})}
+function go(v,arg){if(!VIEWS.includes(v))return;if((v=='settings'||v=='profile')&&CUR&&CUR!='settings'&&CUR!='profile'&&CUR!='auth')PREV=CUR;CUR=v;document.body.dataset.view=v;VIEWS.forEach(n=>$('v_'+n).classList.toggle('on',n==v));
+ if(v=='menu')buildMenu();else if(v=='profile')buildProfile(arg);else if(v=='settings')buildSettings(arg);else if(v=='online')buildOnline();else if(v=='auth')buildAuth(arg);else if(v=='game'){render();evDirty=true}scrollTo(0,0)}
+// ---- main menu ----
+const big=(icon,title,sub,fn,pri)=>{const b=H('<div class="big'+(pri?' pri':'')+'" role="button" tabindex="0">'+ic(icon)+'<div><b></b><small></small></div></div>');b.querySelector('b').textContent=title;b.querySelector('small').textContent=sub;b.onclick=fn;b.onkeydown=e=>{if(e.key=='Enter')fn()};return b};
+function claimMission(x){const d=dayMissions();if(d.cl.includes(x[0]))return;d.cl.push(x[0]);P.elo+=10;if(d.cl.length>=3){P.elo+=20;P.alld=(P.alld||0)+1;toast('Hoàn thành tất cả nhiệm vụ! +20 Elo')}sv();refresh();chkTitles();chkMis();if(CUR=='menu')buildMenu()}
+function missionPanel(){const d=dayMissions(),p=el('div','card mis'+(P.misMin?' min':''));const h=el('h3');h.append(el('span','','Nhiệm vụ hằng ngày'),btn(P.misMin?'eye':'x','',()=>{P.misMin=!P.misMin;sv();buildMenu()},'ghost ico sm'));p.append(h,el('div','sub','Làm mới mỗi ngày · +10 Elo/nhiệm vụ, +20 khi xong cả 3'));
+ const body=el('div','body');MP.filter(x=>d.ids.includes(x[0])).forEach(x=>{const c=Math.min(x[2],x[3](d.b)),dn=d.cl.includes(x[0]),r=el('div','mi');r.append(el('b','',x[1]));const bar=el('div','bar'),i=el('i');i.style.width=(c/x[2]*100)+'%';bar.appendChild(i);const rw=el('div','row2');rw.append(el('span','',c+'/'+x[2]));
+  const b=btn('',dn?'Đã nhận':c>=x[2]?'Nhận +10 Elo':'Đang làm',()=>claimMission(x),c>=x[2]&&!dn?'pri sm':'sm ghost');b.disabled=dn||c<x[2];rw.appendChild(b);r.append(bar,rw);body.appendChild(r)});p.appendChild(body);return p}
+function buildMenu(){const v=$('v_menu');v.innerHTML='';const top=el('div','top'),acc=el('div','chipacc'),av=el('div','av');setAv(av);const w=el('div');w.append(el('b','',(ACT.admin?'👑 ':'')+P.name),el('small','','Elo '+P.elo+' · '+tname()));acc.append(av,w);acc.onclick=()=>go('profile');
+ const r=el('div');r.style.cssText='display:flex;gap:10px';r.append(iconBtn('news',newsOpen,P.newsSeen==VERSION?0:'!','Bản tin cập nhật'),iconBtn('mail',mailOpen,unread(),'Hòm thư'),iconBtn('gear',()=>go('settings'),0,'Cài đặt'));top.append(acc,r);
+ const g=el('div','menu'),hero=el('div','hero');g.appendChild(missionPanel());
+ hero.innerHTML='<div class="logo"><svg viewBox="0 0 24 24"><path d="M12 0c.9 7 4 10.1 12 12-8 1.9-11.1 5-12 12-.9-7-4-10.1-12-12 8-1.9 11.1-5 12-12z"/></svg>CELESTIAL CHESS</div><div class="tag">Created by Celes Argoron</div>';
+ const cta=el('div','cta'),cur=readCur();if(cur)cta.appendChild(big('swords','Tiếp tục ván đang chơi',(cur.mode=='ai'?'Bot '+LVN[cur.lvl]:'Hai người')+' · '+cur.mvs.length+' nước',()=>{loadGame(cur);go('game')},1));
+ cta.append(big('bot','Chơi với Bot','Chọn cấp độ, màu quân và đồng hồ',botSetup,!cur),big('globe','Chơi Online','Tạo phòng, vào phòng hoặc tìm trận',()=>go('online')),big('save','Ván đã lưu','Xem lại, chơi tiếp, phân tích',savedOpen));hero.appendChild(cta);
+ const q=el('div','quick');[['users','Hai người chơi',startPvp],['puzzle','Câu đố',pzList],['book','Khai cuộc',opList],['cap','Hướng dẫn',()=>npcOpen(0)]].forEach(([i,t,f])=>q.appendChild(btn(i,t,f,'ghost sm')));hero.appendChild(q);g.appendChild(hero);v.append(top,g);
+ if(P.mday!=dayKey(new Date())){P.mday=dayKey(new Date());sv();mailAdd('Nhiệm vụ hằng ngày đã làm mới','Hôm nay bạn có 3 nhiệm vụ mới. Hoàn thành để nhận Elo thưởng.')}}
+function startPvp(){$('mode').value='pvp';newGame();go('game')}
+function botSetup(){const m=opEl;m.hidden=false;m.innerHTML='';let lv=+(P.lvl||3),col=P.col||'1',tc=P.tc||0;const box=el('div','pfb');box.style.cssText='width:min(94vw,520px);padding:22px;align-items:stretch;text-align:left;max-height:92vh;overflow:auto';
+ const D=['Mới bắt đầu, hay mắc lỗi','Đi cẩn thận hơn một chút','Cân bằng, dành cho người đang học','Chơi chắc, ít khi sai lầm','Mạnh nhất, ít tha lỗi'];
+ box.append(el('h2','','Chơi với Bot'));const ls=el('div','levels');
+ const draw=()=>{ls.innerHTML='';LVN.forEach((n,i)=>{const c=el('div','lvc'+(i==lv?' on':''));const e=el('div');e.append(el('b','',n),el('small','',D[i]));c.append(e,el('span','e','Elo '+BOTELO[i]));c.onclick=()=>{lv=i;draw()};ls.appendChild(c)})};draw();
+ const seg=(items,cur,fn)=>{const s=el('div','seg');items.forEach(([k,t])=>{const b=btn('',t,()=>{fn(k);[...s.children].forEach((x,j)=>x.classList.toggle('on',String(items[j][0])==String(k)))},String(k)==String(cur)?'sm on':'sm');s.appendChild(b)});return s};
+ box.append(ls,el('small','','Elo hiển thị là điểm trong game, không phải xếp hạng quốc tế.'),el('h3','','Màu quân'),seg([['1','Trắng'],['-1','Đen'],['r','Ngẫu nhiên']],col,k=>col=k),el('h3','','Đồng hồ'),seg(TCS.map((t,i)=>[i,t[0]]),tc,k=>tc=k));
+ const go2=btn('swords','Bắt đầu',()=>{P.lvl=String(lv);P.col=col;P.tc=tc;sv();m.hidden=true;$('mode').value='ai';$('lvl').value=String(lv);$('col').value=col=='r'?(Math.random()<.5?'1':'-1'):col;newGame();go('game')},'pri');
+ const f=el('div');f.style.cssText='display:flex;gap:10px;justify-content:flex-end;margin-top:16px';f.append(btn('','Hủy',()=>{m.hidden=true},'ghost'),go2);box.appendChild(f);m.appendChild(box)}
+function savedOpen(){const m=opEl;m.hidden=false;m.innerHTML='';const box=el('div','pfb');box.style.cssText='width:min(94vw,600px);padding:22px;align-items:stretch;text-align:left;max-height:90vh;overflow:auto';
+ const hd=el('div');hd.style.cssText='display:flex;justify-content:space-between;align-items:center';hd.append(el('h2','','Ván đã lưu'),btn('x','',()=>{m.hidden=true},'ghost ico sm'));box.appendChild(hd);const a=rd();
+ if(!a.length)box.appendChild(el('p','','Chưa có ván nào. Ván sẽ tự động lưu khi kết thúc.'));
+ a.forEach((g,i)=>{const r=el('div','srow');r.style.cssText='display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:12px;margin-top:8px';const who=g.mode=='ai'?'Bot '+LVN[g.lvl]:g.net?'Người chơi online':'Hai người chơi';
+  const s=el('span','',new Date(g.t).toLocaleDateString('vi-VN')+' – đánh với '+who);s.style.cssText='flex:1 1 100%;font-weight:600';const s2=el('span','',g.mvs.length+' nước · '+resTxt(g)+(g.dp!=null?' ('+(g.dp>=0?'+':'')+g.dp+' Elo)':''));s2.style.cssText='flex:1 1 100%;color:var(--mu);font-size:13px;margin-top:-4px';
+  r.append(s,s2,btn('eye',g.res?'Xem lại':'Chơi tiếp',()=>{m.hidden=true;loadGame(g);go('game')},'sm'),btn('search','Phân tích',()=>analyze(g.mvs),'sm'),btn('x','Xóa',()=>{a.splice(i,1);wr(a);savedOpen()},'sm ghost'));box.appendChild(r)});m.appendChild(box)}
+
+// ---- game view (board stays the centre of attention) ----
+const USED=[0,0],CHAT=[];let evDirty=false,evBusy=false,lastEvN=-1,ptDirty=0;
+const fmtUp=ms=>{const s=Math.floor(ms/1000);return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')};
+function clkDraw(){document.querySelectorAll('.clk').forEach(k=>{const c=+k.dataset.c;if(!(c==1||c==-1))return;const i=(c+1)>>1;if(CLK.on){const t=CLK.t[i];k.textContent=fmt(t);k.classList.remove('up');k.classList.toggle('run',CLK.run&&!over&&CLK.side==i);k.classList.toggle('low',t<10000)}else{k.textContent=fmtUp(USED[i]);k.classList.add('up');k.classList.remove('run','low')}})}
+function fillCard(e,o){e.innerHTML='';const a=el('div','av');setAv(a,o);const i=el('div','pi'),s=o.s||'',mt=s.match(/^«(.+?)»\s*/),sm=el('small');
+ if(mt){const t=TTL.find(x=>x[1]==mt[1]);sm.append(el('span','ttag tt'+(t?tierOf(t[0]):0),mt[1]),el('span','',' '+s.slice(mt[0].length)))}else sm.textContent=s;
+ i.append(el('b','',o.n),sm);e.append(a,i);const k=el('span','clk');k.dataset.c=String(o.ck==null?'':o.ck);e.appendChild(k);e.classList.toggle('act',!!o.act);clkDraw()}
+function drawMoves(){const m=$('mvh');if(!m)return;m.innerHTML='';m.append(el('div','hd','#'),el('div','hd','Trắng'),el('div','hd','Đen'));const n=names.length,cur=(over&&REV)?REV.k-1:n-1;
+ for(let i=0;i<n;i+=2){m.appendChild(el('div','n',String(i/2+1)));for(let j=i;j<i+2;j++){const d=el('div',j==cur?'cur':'',names[j]||'');if(names[j]&&over){d.style.cursor='pointer';d.onclick=()=>revGo(j+1)}m.appendChild(d)}}m.scrollTop=m.scrollHeight}
+function evShow(w,v){const b=$('evb');if(!b)return;const pct=Math.max(2,Math.min(98,wp(w)));b.firstChild.style.height=(100-pct)+'%';b.lastChild.textContent=Math.abs(v)>20000?'M':(Math.abs(w)/100).toFixed(1);b.classList.toggle('neg',w<0)}
+function evTick(){if(!evDirty||evBusy||busy||CUR!='game'||P.evb===false||REV)return;evDirty=false;evBusy=true;setTimeout(()=>{try{const v=sscore(140)[0];evShow(S==1?v:-v,v)}catch(e){}finally{evBusy=false}},20)}
+setInterval(evTick,350);
+const _rn6=render;render=function(a){_rn6(P.anim===false?0:a);drawMoves();if(mvs.length!=lastEvN){lastEvN=mvs.length;evDirty=true;if(!mvs.length)evShow(0,0)}const c=$('chatc');if(c)c.hidden=mode!='net';const e=$('evb');if(e)e.style.display=P.evb===false?'none':''};
+const _ng7=newGame;newGame=function(){USED[0]=USED[1]=0;_ng7.apply(this,arguments)};
+const _lg5=loadGame;loadGame=function(g){USED[0]=USED[1]=0;_lg5(g)};
+let lastT=Date.now();setInterval(()=>{const now=Date.now(),d=now-lastT;lastT=now;if(CUR=='game'&&!over&&mvs.length>0&&document.visibilityState=='visible'){if(!CLK.on)USED[(S+1)>>1]+=d;P.pt=(P.pt||0)+d/1000;if(++ptDirty>100){ptDirty=0;sv()}}},250);
+// chat (friend play)
+function chatRender(){document.querySelectorAll('.chatlog').forEach(l=>{l.innerHTML='';CHAT.forEach(x=>{const d=el('div',x.me?'me':'');d.textContent=(x.me?'Bạn: ':((OPP&&OPP.name)||'Đối thủ')+': ')+x.t;l.appendChild(d)});l.scrollTop=l.scrollHeight})}
+function chatAdd(me,t){CHAT.push({me,t});if(CHAT.length>80)CHAT.shift();chatRender()}
+function chatSend(t){t=String(t||'').trim().slice(0,200);if(!t||!NC)return;netSend({t:'chat',m:t});chatAdd(true,t)}
+function chatCard(){const c=el('div','card chat');c.id='chatc';c.append(el('h3','','Trò chuyện'),el('div','log chatlog'));const r=el('div','row'),i=el('input');i.type='text';i.placeholder='Nhập tin nhắn…';i.maxLength=200;const send=()=>{chatSend(i.value);i.value=''};i.onkeydown=e=>{if(e.key=='Enter')send()};r.append(i,btn('chat','',send,'ico'));
+ const q=el('div','tools');['GG','Chúc may mắn!','Đi nhanh nào'].forEach(t=>q.appendChild(btn('',t,()=>chatSend(t),'sm ghost')));c.append(r,q);return c}
+const _on4=onNet;onNet=function(d){if(d&&d.t=='chat'){if(typeof d.m=='string')chatAdd(false,d.m.slice(0,200));return}_on4(d)};
+const _nc3=netClose;netClose=function(){CHAT.length=0;chatRender();_nc3()};
+// music panel inside the game screen
+function musicPanel(){const p=el('div','card');p.id='musp';p.hidden=true;return p}
+function fillMusic(){const p=$('musp');if(!p)return;p.innerHTML='';const h=el('h3','','Âm nhạc');h.style.cssText='display:flex;justify-content:space-between;align-items:center';h.append(sw(mus,()=>$('mu').click()));p.appendChild(h);
+ const list=el('div','mus');let g='';STY.forEach((s,i)=>{if(s.g!=g){g=s.g;list.appendChild(el('div','g',g))}const it=el('div','it'+(P.style==i?' on':''));it.append(el('span','',s.n));it.onclick=()=>{setSty(i);if(!mus)$('mu').click();fillMusic()};list.appendChild(it)});
+ const rnd=el('div','it'+(P.style==-1?' on':''));rnd.append(el('span','','Ngẫu nhiên'));rnd.onclick=()=>{setSty(-1);if(!mus)$('mu').click();fillMusic()};list.prepend(rnd);
+ const vol=el('input');vol.type='range';vol.min=0;vol.max=1;vol.step=.05;vol.value=P.mv==null?1:P.mv;vol.oninput=()=>{P.mv=+vol.value;sv()};const vr=el('div','row3');vr.append(el('b','','Âm lượng nhạc'),vol);p.append(list,vr)}
+function toggleMusicPanel(){const p=$('musp');p.hidden=!p.hidden;if(!p.hidden)fillMusic()}
+function leaveGame(){if(mode=='net'&&NC&&!over){const m=opEl;m.hidden=false;m.innerHTML='';const box=el('div','pfb');box.style.cssText='padding:22px;width:min(92vw,420px);text-align:left';box.append(el('h2','','Rời ván online?'),el('p','','Bạn sẽ ngắt kết nối khỏi đối thủ và ván đang chơi sẽ kết thúc.'));const f=el('div');f.style.cssText='display:flex;gap:10px;justify-content:flex-end';f.append(btn('','Ở lại',()=>{m.hidden=true},'ghost'),btn('','Rời đi',()=>{m.hidden=true;$('blb').click()},'pri'));box.appendChild(f);m.appendChild(box);return}$('blb').click()}
+function buildGame(){const v=$('v_game');v.innerHTML='';const top=el('div','top'),l=el('div');l.style.cssText='display:flex;align-items:center;gap:12px';l.append(iconBtn('back',leaveGame,0,'Về Menu'));const t=el('div','h-serif','CELESTIAL CHESS');t.style.cssText='font-size:18px;color:var(--gold);letter-spacing:.2em';l.appendChild(t);
+ const r=el('div');r.style.cssText='display:flex;gap:10px';r.append(iconBtn('mail',mailOpen,unread(),'Hòm thư'),iconBtn('gear',()=>go('settings'),0,'Cài đặt'));top.append(l,r);
+ const g=el('div','game'),w=el('div','gwrap'),evb=el('div');evb.id='evb';evb.innerHTML='<i></i><b>0.0</b>';evb.title='Đánh giá thế cờ (ước lượng bằng bộ máy nội bộ)';
+ const side=el('div','side'),ctlc=el('div','card ctlcard'),ctl=el('div','ctl');
+ [['bulb','Gợi ý',()=>hint()],['undo','Đi lại',()=>$('un').click()],['flip','Lật bàn',()=>$('fp').click()],['flag','Đầu hàng',()=>$('nrs').click()],['draw','Hòa cờ',()=>$('ndr').click()]].forEach(([i,tx,f])=>ctl.appendChild(btn(i,tx,f,'ghost')));ctlc.appendChild(ctl);
+ const stc=el('div','card'),sr=el('div','stat');sr.append($('st'));stc.append(sr,opn,sfs);
+ const mc=el('div','card');mc.append(el('h3','','Lịch sử nước đi'));const mv=el('div','mvh');mv.id='mvh';mc.appendChild(mv);
+ const tools=el('div','card'),tl=el('div','tools');let dwb;dwb=btn('pen','Mũi tên',()=>{DRAW=!DRAW;bdEl.style.touchAction=DRAW?'none':'';dwb.classList.toggle('on',DRAW);toast(DRAW?'Kéo trên bàn cờ để vẽ mũi tên':'Đã tắt chế độ vẽ')},'sm ghost');
+ [btn('swords','Ván mới',()=>$('nw').click(),'sm ghost'),btn('search','Phân tích',()=>$('ban').click(),'sm ghost'),btn('disk','Lưu ván',()=>$('bsv').click(),'sm ghost'),btn('copy','PGN',()=>copyPgn(),'sm ghost'),dwb,btn('music','Nhạc',toggleMusicPanel,'sm ghost')].forEach(b=>tl.appendChild(b));tools.appendChild(tl);
+ side.append(ctlc,stc,mc,tools,musicPanel(),chatCard());w.append(evb,$('bcol'),side);g.appendChild(w);v.append(top,g);$('chatc').hidden=mode!='net'}
+
+// ---- update news (BẢN TIN CẬP NHẬT) ----
+// RULE FOR EVERY FUTURE UPDATE: add a new object at the TOP of CHANGELOG and set VERSION above. Status: 'd' = done, 'p' = partly done / not verified end-to-end, 't' = not started.
+const ROADMAP=[['Đăng nhập bằng Google / Microsoft (cần OAuth thật: Client ID và máy chủ)','t'],['Premove (đi trước nước của đối thủ)','t'],['Bot có tính cách riêng (tên, avatar, phong cách)','t'],['Nhập PGN / FEN và bàn soạn thế cờ','t'],['Chess960 và các biến thể','t'],['Xác nhận Stockfish tải được trên máy chủ thật và đo lại sức mạnh bot','p']];
+const CHANGELOG=[
+{v:'vr 1.0.2026 - beta 1.0',items:[['Giao diện mới dựng lại theo bản thiết kế PowerPoint: Menu, Hồ sơ, Chơi với Bot, Chơi Online, Đăng nhập, Đăng ký','d'],['Hệ thống thiết kế thống nhất: màu, chữ, nút, biểu tượng, bố cục co giãn theo màn hình','d'],['Hòm thư thật: thư hệ thống, quà tặng, đánh dấu đã đọc, xóa','d'],['Cài đặt: Đồ họa, Âm thanh, Nhạc, Ngôn ngữ, Tài khoản, Trò chơi','d'],['Hồ sơ: ảnh đại diện, ảnh nền, danh hiệu, thống kê, biểu đồ Elo, thành tựu, Skin','d'],['Skin quân cờ (5 bộ) và 8 bộ màu bàn cờ','d'],['Thanh đánh giá thế cờ (ước lượng bằng bộ máy nội bộ)','d'],['Thời gian chơi cho cả hai bên (đếm xuôi khi không dùng đồng hồ)','d'],['Lịch sử nước đi hai cột Trắng/Đen, bấm vào nước để xem lại sau ván','d'],['Phòng online: tạo phòng, mã phòng, vào phòng, trò chuyện','d'],['Tìm trận nhanh (dùng máy chủ ghép phòng công cộng, mới thử bằng mô phỏng)','p'],['Đăng ký có ngày sinh và điều khoản sử dụng','d'],['Bản tin cập nhật trong game kèm tiến độ hoàn thành','d'],['Đổi nhãn phiên bản thành vr 1.0.2026 - beta 1.0','d']]},
+{v:'BETA 5.7',items:[['Gỡ chức năng cầm quân kéo thả, quay lại kiểu bấm để đi','d'],['Bộ quân cờ vector tự thiết kế','d'],['Tích hợp Stockfish (tự tải; không tải được thì dùng bot nội bộ)','p'],['Pháo giấy khi thắng, banner danh hiệu gọn, sửa cửa sổ hồ sơ hiện nhầm lúc mới vào','d']]},
+{v:'BETA 5.6',items:[['Chơi online: thử 3 nguồn tải PeerJS, thông báo lỗi rõ, nút kiểm tra kết nối','d'],['Ván mới khi chơi online chỉ bắt đầu sau khi ván kết thúc (admin ngoại lệ)','d'],['Bot Hard hướng dẫn admin khi chơi online (nước đi, mũi tên, đánh giá)','d']]},
+{v:'BETA 5.5',items:[['30 phong cách nhạc nền chia nhóm, có chế độ ngẫu nhiên và thanh âm lượng','d'],['Thêm trống, bass và âm thanh thiên nhiên (mưa, gió, sóng)','d']]},
+{v:'BETA 5.4',items:[['Đồng hồ cờ: Bullet, Blitz, Rapid, có cộng giờ','d'],['Puzzle Rush: 3 phút, 5 phút, sinh tồn 3 lỗi','d'],['Hiện tên khai cuộc, cài đặt âm thanh hiệu ứng, tự phong Hậu, tọa độ','d'],['Biểu đồ Elo trong hồ sơ','d'],['Kéo thả quân cờ (đã gỡ ở BETA 5.7)','d']]},
+{v:'BETA 5.3',items:[['Elo bot hiển thị thấp hơn (chỉ đổi số hiển thị, không đổi sức mạnh)','d'],['Xóa chức năng thêm nhạc cá nhân','d'],['Câu đố do bot tự tạo, kiểm tra chính xác bằng vét cạn','d'],['Danh hiệu có 6 bậc hiếm, càng hiếm càng nổi bật','d'],['admin killer: thắng người đang mang danh hiệu Quản trị viên','d']]},
+{v:'BETA 5.2',items:[['Elo bot cố định, thắng hay thua đều không làm bot đổi điểm','d'],['Nâng cấp bot: độ linh hoạt quân, cắt tỉa, sách khai cuộc 15 dòng (chưa đo được khác biệt)','p'],['33 danh hiệu đặc biệt và thông báo mở danh hiệu','d'],['Tùy chọn khóa Elo người chơi','d']]},
+{v:'BETA 5.1',items:[['Nút hồ sơ ở góc trên bên trái','d'],['Đăng nhập nhập tên và mật khẩu, đặc quyền admin (bot nhường, công cụ admin)','d'],['Giọng NPC hướng dẫn tiếng Anh','d'],['Mũi tên kiểu chess.com, ngôn ngữ Việt/Anh, bộ gõ Telex/VNI','d'],['Kiểm tra mã hóa UTF-8','d']]},
+{v:'BETA 5.0',items:[['Giải đố, nhiệm vụ hằng ngày, thầy hướng dẫn NPC','d'],['Nhiều tài khoản, xuất/nhập mã tài khoản, tài khoản admin','d'],['Màn hình hết ván không chặn, xem lại từng nước, nút Ván mới ở góc','d']]},
+{v:'BETA 4.8',items:[['Nút Hòa cờ và Bỏ cuộc ở mọi chế độ; bot cân nhắc lời xin hòa','d']]},
+{v:'BETA 4.7',items:[['Hiện hồ sơ đối thủ (tên, avatar, Elo, danh hiệu) khi chơi với bạn bè','d']]},
+{v:'BETA 4.6',items:[['Trình phát nhạc cá nhân (đã gỡ ở BETA 5.3)','d']]},
+{v:'BETA 4.5',items:[['Hướng dẫn khai cuộc 15 dòng kèm chế độ luyện tập','d'],['Hệ thống danh hiệu đầu tiên và chỉnh sửa avatar','d']]},
+{v:'BETA 4.4',items:[['Khôi phục giao diện cũ, nhãn phiên bản ở góc dưới bên phải','d']]},
+{v:'BETA 4.3',items:[['Giao diện PC/PE (đã gỡ ở BETA 4.4)','d']]},
+{v:'BETA 4.2',items:[['Tự động lưu ván khi kết thúc, danh sách ván đã lưu có kết quả','d']]},
+{v:'BETA 4.1',items:[['Hiển thị Elo luôn nhìn thấy, danh hiệu theo Elo, quân đã ăn, thành tựu','d']]},
+{v:'BETA 4.0',items:[['Sửa lỗi chọn quân ở sảnh','d'],['6 phong cách nhạc, nút Gợi ý, 4 bộ màu bàn cờ, sao chép PGN','d']]}];
+const verPct=x=>{const n=x.items.length;return n?Math.round(x.items.reduce((a,i)=>a+(i[1]=='d'?1:i[1]=='p'?.5:0),0)/n*100):0};
+const STI={d:'✔',p:'◐',t:'○'},STN={d:'Hoàn thành',p:'Một phần',t:'Chưa làm'};
+function newsOpen(){P.newsSeen=VERSION;sv();const m=opEl;m.hidden=false;m.innerHTML='';const box=el('div','pfb');box.style.cssText='width:min(96vw,640px);padding:22px;align-items:stretch;text-align:left;max-height:92vh;overflow:auto';
+ const hd=el('div');hd.style.cssText='display:flex;justify-content:space-between;align-items:center';hd.append(el('h2','','Bản tin cập nhật'),btn('x','',()=>{m.hidden=true;if(CUR=='menu')buildMenu()},'ghost ico sm'));box.appendChild(hd);
+ box.appendChild(el('p','','Phiên bản hiện tại: '+VERSION+'. Mỗi lần cập nhật sẽ được ghi thêm ở đây, kèm tiến độ hoàn thành.'));
+ const item=(t,s)=>{const r=el('div','row3');r.style.padding='6px 0';const a=el('span','',STI[s]+'  '+t);a.style.color=s=='d'?'var(--tx)':s=='p'?'var(--gold)':'var(--mu)';r.append(a,el('small',s=='d'?'':'',STN[s]));return r};
+ const bar=p=>{const b=el('div','bar'),i=el('i');i.style.width=p+'%';b.appendChild(i);return b};
+ const rm=el('div','card');rm.style.cssText='padding:14px;margin:10px 0';rm.append(el('b','','Kế hoạch tiếp theo'));ROADMAP.forEach(([t,s])=>rm.appendChild(item(t,s)));box.appendChild(rm);
+ CHANGELOG.forEach((x,i)=>{const d=document.createElement('details');d.open=i==0;d.style.cssText='margin:8px 0;border:1px solid var(--line);border-radius:12px;padding:10px 14px;background:rgba(8,12,24,.5)';const s=document.createElement('summary');s.style.cssText='cursor:pointer;display:flex;justify-content:space-between;gap:10px;font-weight:600';s.append(el('span','',x.v+(i==0?'  · mới nhất':'')),el('span','',verPct(x)+'%'));d.append(s,bar(verPct(x)));x.items.forEach(([t,st])=>d.appendChild(item(t,st)));box.appendChild(d)});m.appendChild(box)}
+// ---- profile ----
+let PTAB='info';
+const kpi=(l,v)=>{const k=el('div','kpi');k.append(el('small','',l),el('b','',String(v)));return k};
+function eloChartSvg(){const h=(P.eh||[]).slice();if(h.length<2){h.unshift(P.elo);if(h.length<2)h.push(P.elo)}const mn=Math.min(...h),mx=Math.max(...h),sp=Math.max(1,mx-mn),pts=h.map((q,i)=>(i*300/(h.length-1)).toFixed(1)+','+(58-(q-mn)*50/sp).toFixed(1)).join(' ');
+ const s=document.createElementNS(NS,'svg');s.setAttribute('viewBox','0 0 300 64');s.setAttribute('class','rch');s.style.cssText='width:100%;height:110px;background:rgba(8,12,24,.6);border-radius:12px;border:1px solid var(--line)';s.innerHTML='<polyline fill="none" stroke="#d9bf85" stroke-width="2" stroke-linejoin="round" points="'+pts+'"/>';return[s,mn,mx]}
+function skinCard(s,sel){const c=el('div','tcard'+(s==sel?' on':'')+(skinOwned(s)?'':' lock')),pv=el('div','skin');pv.innerHTML=pieceSvg(6,true,s)+pieceSvg(2,false,s)+pieceSvg(5,true,s);c.append(pv,el('b','',s.n),el('small','',skinOwned(s)?(s==sel?'Đang dùng':'Bấm để dùng'):'Khóa · '+(s.how||'')));return c}
+function pSkinsInto(m){m.appendChild(el('h3','','Skin quân cờ'));const g=el('div','tgrid');SKINS.forEach(s=>{const c=skinCard(s,curSkin());c.onclick=()=>{if(!skinOwned(s)){toast('Chưa mở khóa: '+(s.how||''));return}P.skin=s.id;sv();render();CUR=='profile'?buildProfile(PTAB):buildSettings(STAB)};g.appendChild(c)});m.appendChild(g);
+ m.appendChild(el('h3','','Màu bàn cờ'));const g2=el('div','tgrid');THM.forEach((t,i)=>{const c=el('div','tcard'+((P.thm||0)==i?' on':'')),sp=el('span','tb');sp.style.setProperty('--a',t[1]);sp.style.setProperty('--b2',t[2]);c.append(sp,el('b','',t[0]));c.onclick=()=>{setThm(i);CUR=='profile'?buildProfile(PTAB):buildSettings(STAB)};g2.appendChild(c)});m.appendChild(g2)}
+function photoPanel(){const ph=el('div','photo');if(P.banner){const i=new Image();i.src=P.banner;ph.appendChild(i)}else ph.appendChild(el('div','','Ảnh có thể thêm vào đây'));const fi=el('input');fi.type='file';fi.accept='image/*';fi.hidden=true;
+ fi.onchange=()=>{const f=fi.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const c=document.createElement('canvas');c.width=520;c.height=640;const x=c.getContext('2d'),s=Math.max(520/im.width,640/im.height);x.drawImage(im,(520-im.width*s)/2,(640-im.height*s)/2,im.width*s,im.height*s);P.banner=c.toDataURL('image/jpeg',.8);sv();buildProfile(PTAB)};im.src=r.result};r.readAsDataURL(f)};
+ const row=el('div');row.style.cssText='position:absolute;left:12px;right:12px;bottom:12px;display:flex;gap:8px;justify-content:center';row.append(btn('pen',P.banner?'Đổi ảnh':'Thêm ảnh',()=>fi.click(),'sm'));if(P.banner)row.append(btn('x','Xóa',()=>{P.banner='';sv();buildProfile(PTAB)},'sm ghost'));ph.append(fi,row);return ph}
+function buildProfile(tab){PTAB=tab||PTAB||'info';const v=$('v_profile');v.innerHTML='';const top=el('div','top'),l=el('div');l.style.cssText='display:flex;align-items:center;gap:12px';const t=el('div','h-serif','HỒ SƠ');t.style.cssText='font-size:20px;letter-spacing:.2em;color:var(--gold)';l.append(iconBtn('back',()=>go('menu'),0,'Quay lại'),t);top.append(l,iconBtn('gear',()=>go('settings')));
+ const sh=el('div','sheet'),grid=el('div','pgrid'),rail=el('div','card rail');[['info','user','Hồ sơ'],['titles','trophy','Danh hiệu'],['stats','chart','Thống kê'],['skins','palette','Skin'],['ach','star','Thành tựu']].forEach(([k,i,tx])=>rail.appendChild(btn(i,tx,()=>buildProfile(k),PTAB==k?'on':'')));
+ const m=el('div','card panel');
+ if(PTAB=='info'){const hd=el('div','hd2'),av=el('div','av big');setAv(av);hd.appendChild(av);const q=el('div'),nm=el('input');nm.type='text';nm.maxLength=16;nm.value=P.name;nm.style.cssText='font:600 24px var(--serif);min-height:48px';nm.oninput=()=>{P.name=nm.value.trim()||'Người chơi';sv();refresh()};q.appendChild(nm);
+  const mt=el('div');mt.style.cssText='display:flex;gap:10px;align-items:center;margin-top:10px;flex-wrap:wrap';mt.append(el('span','big-elo','Elo '+P.elo),el('span','chip',rank(P.elo)),el('span','ttag tt'+tierOf(P.title||'new'),tname()));q.appendChild(mt);hd.appendChild(q);m.appendChild(hd);
+  m.appendChild(el('h3','','Ảnh đại diện'));const ag=el('div','seg');AVS.forEach(a=>ag.appendChild(btn('',a,()=>{P.av=a;P.img='';sv();refresh();buildProfile('info')},'sm ico')));const fi=el('input');fi.type='file';fi.accept='image/*';fi.hidden=true;fi.onchange=()=>{if(fi.files[0])avEdit(fi.files[0])};ag.append(btn('pen','Tải ảnh và căn chỉnh',()=>fi.click(),'sm'),fi);m.appendChild(ag);
+  const g=P.w+P.d+P.l,k=el('div','kpis');k.append(kpi('Số ván',g),kpi('Thắng',P.w),kpi('Chuỗi thắng tốt nhất',P.bws||0),kpi('Chuỗi ngày chơi',dispDays()),kpi('Thời gian chơi',fmtDur(P.pt)));m.appendChild(k)}
+ else if(PTAB=='titles'){m.appendChild(el('h3','','Danh hiệu ('+(P.tt||[]).length+'/'+TTL.length+')'));const g=el('div','tgrid');[...TTL].sort((a,b)=>((P.tt||[]).includes(b[0])-(P.tt||[]).includes(a[0]))||tierOf(b[0])-tierOf(a[0])).forEach(tt=>{const own=(P.tt||[]).includes(tt[0]),c=el('div','tcard'+(P.title==tt[0]?' on':'')+(own?'':' lock')),n=el('span','ttag tt'+tierOf(tt[0]),tt[1]);c.append(n,el('small','',TIERN[tierOf(tt[0])]+' · '+tt[2]),el('small','',own?(P.title==tt[0]?'Đang đeo':'Bấm để đeo'):'Chưa mở khóa'));
+   c.onclick=()=>{if(!own)return;P.title=tt[0];sv();refresh();buildProfile('titles')};g.appendChild(c)});m.appendChild(g)}
+ else if(PTAB=='stats'){const g=P.w+P.d+P.l,k=el('div','kpis');k.append(kpi('Elo',P.elo),kpi('Tổng số ván',g),kpi('Thắng / Hòa / Thua',P.w+' / '+P.d+' / '+P.l),kpi('Tỉ lệ thắng',g?Math.round(P.w/g*100)+'%':'—'),kpi('Chuỗi thắng tốt nhất',P.bws||0),kpi('Chuỗi ngày chơi',dispDays()+' (kỷ lục '+(P.bd||0)+')'),kpi('Thời gian chơi',fmtDur(P.pt)),kpi('Câu đố đã giải',P.pzc||0),kpi('Puzzle Rush (3p / 5p / sinh tồn)',((P.rush||{})['180']||0)+' / '+((P.rush||{})['300']||0)+' / '+((P.rush||{})['0']||0)),kpi('Khai cuộc đã luyện',opd().length+'/'+OP.length));m.appendChild(k);
+  m.appendChild(el('h3','','Lịch sử Elo'));const[s,mn,mx]=eloChartSvg();m.append(s,el('small','','Thấp nhất '+mn+' · Cao nhất '+mx+' · tối đa 60 ván gần nhất'));
+  const bw=el('div');bw.style.cssText='display:flex;height:10px;border-radius:5px;overflow:hidden;margin-top:14px;background:rgba(255,255,255,.08)';[[P.w,'#6fcf97'],[P.d,'#8d9bb8'],[P.l,'#e06c75']].forEach(([n,c])=>{const i=el('i');i.style.cssText='display:block;height:100%;width:'+(g?n/g*100:0)+'%;background:'+c;bw.appendChild(i)});m.append(el('h3','','Thắng · Hòa · Thua'),bw)}
+ else if(PTAB=='skins')pSkinsInto(m);
+ else{m.appendChild(el('h3','','Thành tựu'));ACH.forEach(a=>{const d=P.ach&&P.ach.includes(a[0]);m.appendChild(rowSet(a[1],d?'Đã đạt':'Chưa đạt',el('span',d?'chip':'chip',d?'✔':'○')))});const tc=[0,0,0,0,0,0];(P.tt||[]).forEach(i=>tc[tierOf(i)]++);m.appendChild(el('h3','','Danh hiệu theo độ hiếm'));TIERN.forEach((n,i)=>m.appendChild(rowSet(n,'',el('span','ttag tt'+i,String(tc[i])))))}
+ grid.append(rail,m,photoPanel());sh.appendChild(grid);v.append(top,sh)}
+// ---- settings ----
+let STAB='gfx';
+function buildSettings(tab){STAB=tab||STAB||'gfx';const v=$('v_settings');v.innerHTML='';const top=el('div','top'),l=el('div');l.style.cssText='display:flex;align-items:center;gap:12px';const t=el('div','h-serif','CÀI ĐẶT');t.style.cssText='font-size:20px;letter-spacing:.2em;color:var(--gold)';l.append(iconBtn('back',()=>go(PREV||'menu'),0,'Quay lại'),t);top.appendChild(l);
+ const sh=el('div','sheet'),g=el('div','sgrid'),rail=el('div','card rail');[['gfx','palette','Đồ họa'],['snd','music','Âm thanh'],['mus','music','Nhạc'],['lang','globe','Ngôn ngữ'],['acc','user','Tài khoản'],['game','swords','Trò chơi'],['about','star','Giới thiệu']].forEach(([k,i,tx])=>rail.appendChild(btn(i,tx,()=>buildSettings(k),STAB==k?'on':'')));const m=el('div','card panel');
+ const seg=(items,cur,fn)=>{const s=el('div','seg');items.forEach(([k,tx])=>{const b=btn('',tx,()=>{fn(k);[...s.children].forEach((x,j)=>x.classList.toggle('on',String(items[j][0])==String(k)))},String(k)==String(cur)?'sm on':'sm');s.appendChild(b)});return s};
+ if(STAB=='gfx'){m.appendChild(el('h3','','Đồ họa'));pSkinsInto(m);m.append(rowSet('Hiệu ứng chuyển động','Tắt để máy yếu chạy mượt hơn',sw(P.anim!==false,n=>{P.anim=n;sv();document.body.classList.toggle('noanim',!n)})),rowSet('Hiện tọa độ trên bàn cờ','',sw(P.nc!==true,n=>{P.nc=!n;sv();bdEl.classList.toggle('nocoord',!n)})))}
+ else if(STAB=='snd'){m.appendChild(el('h3','','Âm thanh'));const r=el('input');r.type='range';r.min=0;r.max=1;r.step=.05;r.value=P.sv==null?1:P.sv;r.oninput=()=>{P.sv=+r.value;sv()};r.onchange=()=>snd(660,.2,'triangle',.12);m.append(rowSet('Âm thanh hiệu ứng','Tiếng đi quân, chiếu, hết ván',sw(P.sfx!==false,n=>{P.sfx=n;sv()})),rowSet('Âm lượng hiệu ứng','',r))}
+ else if(STAB=='mus'){m.appendChild(el('h3','','Nhạc nền'));m.appendChild(rowSet('Bật nhạc nền','Nhạc tự tạo, đổi theo thế cờ',sw(mus,()=>$('mu').click())));const list=el('div','mus');let gp='';const pick=i=>{setSty(i);if(!mus)$('mu').click();buildSettings('mus')};const rnd=el('div','it'+(P.style==-1?' on':''));rnd.append(el('span','','Ngẫu nhiên'));rnd.onclick=()=>pick(-1);list.appendChild(rnd);
+  STY.forEach((s,i)=>{if(s.g!=gp){gp=s.g;list.appendChild(el('div','g',gp))}const it=el('div','it'+(P.style==i?' on':''));it.append(el('span','',s.n));it.onclick=()=>pick(i);list.appendChild(it)});const vol=el('input');vol.type='range';vol.min=0;vol.max=1;vol.step=.05;vol.value=P.mv==null?1:P.mv;vol.oninput=()=>{P.mv=+vol.value;sv()};m.append(rowSet('Âm lượng nhạc','',vol),list)}
+ else if(STAB=='lang'){m.appendChild(el('h3','','Ngôn ngữ'));m.append(rowSet('Ngôn ngữ giao diện','Bản tiếng Anh dịch các nhãn chính',seg([['vi','Tiếng Việt'],['en','English']],P.lang||'vi',k=>setLang(k))),rowSet('Bộ gõ trong game','Để Tắt nếu đã dùng Unikey',seg([['off','Tắt'],['telex','Telex'],['vni','VNI']],P.ime||'off',k=>{P.ime=k;sv()})))}
+ else if(STAB=='acc')settingsAccount(m);
+ else if(STAB=='game'){m.appendChild(el('h3','','Trò chơi'));m.append(rowSet('Thanh đánh giá thế cờ','Ước lượng bằng bộ máy nội bộ',sw(P.evb!==false,n=>{P.evb=n;sv();render()})),rowSet('Tự phong Hậu','Bỏ qua hộp chọn quân khi phong cấp',sw(!!P.aq,n=>{P.aq=n;sv()})),rowSet('Đồng hồ mặc định','',seg(TCS.map((x,i)=>[i,x[0]]),P.tc||0,k=>{P.tc=+k;sv()})),rowSet('Khóa Elo của bạn','Thắng/thua bot không đổi Elo',sw(!!P.elock,n=>{P.elock=n;sv()})));
+  if(ACT.admin)m.append(rowSet('Bot nhường admin','Chỉ có tác dụng khi đăng nhập admin',sw(P.lw!==false,n=>{P.lw=n;sv()})),rowSet('Bot Hard tự gợi ý khi chơi online','Chỉ admin',sw(!!P.ah,n=>{P.ah=n;sv()})))}
+ else{m.appendChild(el('h3','','Giới thiệu'));m.append(rowSet('Celestial Chess',VERSION,btn('news','Bản tin cập nhật',newsOpen,'sm')),rowSet('Tác giả','Celes Argoron',el('span')))}
+ g.append(rail,m);sh.appendChild(g);v.append(top,sh)}
+function settingsAccount(m){m.appendChild(el('h3','','Tài khoản'));m.appendChild(rowSet('Tên đăng nhập',ACT.name+(ACT.admin?' · ADMIN':''),el('span')));if(P.dob)m.appendChild(rowSet('Ngày sinh',P.dob,el('span')));
+ const msg=el('div','err');const o=el('input'),n=el('input');o.type=n.type='password';o.placeholder='Mật khẩu hiện tại';n.placeholder='Mật khẩu mới (tối thiểu 4 ký tự)';
+ const cp=btn('','Đổi mật khẩu',async()=>{const t=accs()[ACT.name];if(!t||ACT.name==ADMIN){msg.textContent='Không đổi được mật khẩu cho tài khoản này';return}if(t.ph&&await hp(ACT.name,o.value)!=t.ph){msg.textContent='Mật khẩu hiện tại không đúng';return}if(n.value.length<4){msg.textContent='Mật khẩu mới quá ngắn';return}const a=accs();a[ACT.name].ph=await hp(ACT.name,n.value);saveAccs(a);msg.style.color='var(--ok)';msg.textContent='Đã đổi mật khẩu';o.value=n.value=''},'sm');
+ const f=el('div');f.style.cssText='display:grid;gap:8px;margin:10px 0';f.append(o,n,cp,msg);m.append(el('h3','','Đổi mật khẩu'),f);
+ const out=el('textarea'),inn=el('textarea'),msg2=el('div','err');out.readOnly=true;out.placeholder='Mã tài khoản';inn.placeholder='Dán mã tài khoản để nhập';out.style.cssText=inn.style.cssText='width:100%;height:70px';
+ m.append(el('h3','','Chuyển tài khoản sang thiết bị khác'),el('small','','Xuất mã ở máy này, nhập mã ở máy kia. Mã gồm hồ sơ, Elo, tiến độ và các ván đã lưu.'),btn('copy','Xuất mã',()=>{out.value=exportCode();try{navigator.clipboard.writeText(out.value)}catch(e){}},'sm'),out,inn,btn('save','Nhập mã',()=>{const r=importCode(inn.value);msg2.style.color=r?'var(--bad)':'var(--ok)';msg2.textContent=r||'Đã nhập thành công';if(!r)go('menu')},'sm'),msg2);
+ const dz=el('div');dz.style.cssText='display:flex;gap:10px;margin-top:20px;flex-wrap:wrap';dz.append(btn('logout','Đăng xuất',doLogout,'sm'),btn('x','Xóa tài khoản này',delAccount,'sm dang'));m.appendChild(dz)}
+function doLogout(){snapAcc();try{localStorage.removeItem(AC)}catch(e){}ACT.name='';ACT.admin=false;go('auth','in')}
+function delAccount(){const m=opEl;m.hidden=false;m.innerHTML='';const b=el('div','pfb');b.style.cssText='padding:22px;width:min(92vw,420px);text-align:left';b.append(el('h2','','Xóa tài khoản?'),el('p','','Toàn bộ hồ sơ, Elo và ván đã lưu của "'+ACT.name+'" sẽ bị xóa khỏi thiết bị này. Không thể hoàn tác.'));const f=el('div');f.style.cssText='display:flex;gap:10px;justify-content:flex-end';f.append(btn('','Hủy',()=>{m.hidden=true},'ghost'),btn('x','Xóa',()=>{const a=accs();if(ACT.name!=ADMIN)delete a[ACT.name];saveAccs(a);m.hidden=true;try{localStorage.removeItem(AC)}catch(e){}ACT.name='';ACT.admin=false;go('auth','in')},'dang'));b.appendChild(f);m.appendChild(b)}
+// ---- online ----
+let ROOM='',MM=null,PREV='menu';
+const setRoomCode=c=>{const e=$('roomcode');if(e)e.textContent=c||'– – – – –'};
+function mkRoom(){loadPeer(()=>{netClose();isHost=true;const code=Math.random().toString(36).slice(2,7).toUpperCase();ROOM=code;peer=new Peer('celestial-'+code);peer.on('open',()=>{nmsg('Phòng đã sẵn sàng. Gửi mã cho bạn bè và chờ họ vào.');setRoomCode(code)});peer.on('connection',attach);peer.on('disconnected',()=>{try{peer.reconnect()}catch(e){}});peer.on('error',e=>nmsg(peerMsg(e)))})}
+function quickMatch(){loadPeer(()=>{netClose();MM={slot:0};nmsg('Đang tìm đối thủ…');mmTry()})}
+function mmTry(){if(!MM)return;const slot=MM.slot;if(slot>=6){nmsg('Chưa có đối thủ đang chờ. Hãy thử lại sau hoặc tạo phòng.');MM=null;return}
+ const p=new Peer('celestial-mm-'+slot);peer=p;p.on('open',()=>{isHost=true;nmsg('Đang chờ đối thủ…');setTimeout(()=>{if(MM&&!NC&&peer===p){try{p.destroy()}catch(e){}MM.slot++;mmTry()}},8000)});
+ p.on('connection',c=>{if(NC){try{c.close()}catch(e){}return}MM=null;attach(c)});
+ p.on('error',e=>{if(e.type=='unavailable-id'){try{p.destroy()}catch(x){}const q=new Peer();peer=q;q.on('open',()=>{isHost=false;attach(q.connect('celestial-mm-'+slot,{reliable:true}));setTimeout(()=>{if(MM&&!NC&&peer===q){try{q.destroy()}catch(x){}MM.slot++;mmTry()}},6000)});q.on('error',()=>{if(MM){MM.slot++;mmTry()}})}else nmsg(peerMsg(e))})}
+const _op7=opened;opened=function(){MM=null;_op7()};
+function buildOnline(){const v=$('v_online');const lg0=$('legacy'),n0=$('nm'),d0=v.querySelector('details');if(n0)lg0.appendChild(n0);if(d0)lg0.appendChild(d0);v.innerHTML='';const top=el('div','top'),l=el('div');l.style.cssText='display:flex;align-items:center;gap:12px';const t=el('div','h-serif','CHƠI ONLINE');t.style.cssText='font-size:20px;letter-spacing:.2em;color:var(--gold)';l.append(iconBtn('back',()=>{MM=null;netClose();go('menu')},0,'Quay lại'),t);top.appendChild(l);
+ const room=el('div','room'),L=el('div','card panel'),opp=el('div','pcard'),av1=el('div','av');av1.textContent='?';const pi=el('div','pi');pi.append(el('b','','Chờ đối thủ…'),el('small','','Chưa có ai trong phòng'));opp.append(av1,pi);const pv=el('div','pvw');pv.style.setProperty('--b','min(78vw,380px)');pv.style.margin='12px auto';mini(pv,fenSt('rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1'),{});
+ const me=el('div','pcard'),av2=el('div','av');setAv(av2);const p2=el('div','pi');p2.append(el('b','',P.name),el('small','','Bạn · Elo '+P.elo));me.append(av2,p2);L.append(opp,pv,me);
+ const R=el('div');R.style.cssText='display:grid;gap:14px';
+ const c1=el('div','card panel');c1.append(el('h3','','Tạo phòng'),btn('globe','Tạo phòng mới',mkRoom,'pri'));const code=el('div','code','– – – – –');code.id='roomcode';code.style.marginTop='12px';c1.append(code,btn('copy','Sao chép mã',()=>{const c=ROOM;if(c)try{navigator.clipboard.writeText(c);toast('Đã sao chép mã phòng')}catch(e){}},'sm ghost'));if(ROOM)setTimeout(()=>setRoomCode(ROOM),0);
+ const c2=el('div','card panel'),inp=el('input');inp.type='text';inp.placeholder='Nhập mã để vào';inp.maxLength=8;inp.style.cssText='width:100%;text-transform:uppercase;margin-bottom:10px;letter-spacing:.2em;text-align:center';inp.onkeydown=e=>{if(e.key=='Enter')go2()};const go2=()=>{$('nr').value=inp.value;joinRoom()};c2.append(el('h3','','Vào phòng'),inp,btn('users','Vào phòng',go2,'pri'));
+ const c3=el('div','card panel'),sg=el('div','seg');TCS.forEach((x,i)=>sg.appendChild(btn('',x[0],()=>{P.tc=i;sv();[...sg.children].forEach((b,j)=>b.classList.toggle('on',j==i))},(P.tc||0)==i?'sm on':'sm')));c3.append(el('h3','','Thời gian'),el('small','','Áp dụng cho phòng bạn tạo.'),sg);
+ const c4=el('div','card panel');c4.append(el('h3','','Tìm trận nhanh'),el('small','','Ghép với người khác đang tìm trận (thử nghiệm).'),btn('search','Tìm đối thủ',quickMatch,'sm'),btn('x','Hủy',()=>{MM=null;netClose();nmsg('Đã hủy tìm trận.')},'sm ghost'));
+ const c5=el('div','card panel');c5.append(el('h3','','Trạng thái kết nối'));const nm=$('nm');nm.style.cssText='display:block;min-height:36px;font-size:13px;color:var(--tx);margin:6px 0 10px';c5.append(nm,btn('search','Kiểm tra kết nối',netDiag,'sm ghost'));const dt=document.querySelector('#nt details');if(dt){dt.style.cssText='margin-top:10px;color:var(--mu)';c5.appendChild(dt)}
+ R.append(c1,c2,c3,c4,c5);room.append(L,R);const sh=el('div','sheet');sh.appendChild(room);v.append(top,sh)}
+// ---- authentication (login / register) ----
+const TERMS=['Dữ liệu hồ sơ, Elo và ván đã lưu được lưu ngay trên thiết bị của bạn. Game không gửi chúng lên máy chủ nào.','Khi chơi online với bạn bè, tên, avatar, Elo và danh hiệu của bạn được gửi trực tiếp cho đối thủ để hiển thị.','Hãy chơi công bằng: không dùng phần mềm hỗ trợ trong ván online.','Elo trong game là điểm riêng của Celestial Chess, không phải xếp hạng quốc tế.','Bạn tự chịu trách nhiệm giữ mật khẩu. Mật khẩu chỉ lưu dạng băm trên thiết bị này.','Xóa dữ liệu trình duyệt sẽ xóa tài khoản trên thiết bị, hãy dùng chức năng xuất mã để sao lưu.'];
+function buildAuth(tab){tab=tab||'in';const v=$('v_auth');v.innerHTML='';const c=el('div','card auth');c.innerHTML='<div class="logo">CELESTIAL CHESS</div>';const tg=el('div','tag','Created by Celes Argoron');tg.style.cssText='text-align:center;margin:0';c.appendChild(tg);
+ const tabs=el('div','tabs');tabs.append(btn('','Đăng nhập',()=>buildAuth('in'),tab=='in'?'pri':'ghost'),btn('','Đăng ký',()=>buildAuth('reg'),tab=='reg'?'pri':'ghost'));c.appendChild(tabs);const err=el('div','err');
+ const fld=(lab,type,ph,ac)=>{const f=el('label','field');f.append(el('span','',lab));const i=el('input');i.type=type;i.placeholder=ph||'';if(ac)i.autocomplete=ac;f.appendChild(i);c.appendChild(f);return i};
+ const guest=btn('user','Chơi khách (không cần tài khoản)',async()=>{const r=await register('Khách '+(Math.random()*9000+1000|0),'',200);if(r){err.textContent=r;return}go('menu')},'ghost sm');guest.style.cssText='width:100%;margin-top:12px';
+ if(tab=='in'){const nm=fld('Tên tài khoản','text','Tên tài khoản','username'),pw=fld('Mật khẩu','password','Mật khẩu','current-password');if(ACT.name)nm.value=ACT.name;const dl=el('datalist');dl.id='accl2';Object.keys(accs()).forEach(n=>{const o=el('option');o.value=n;dl.appendChild(o)});nm.setAttribute('list','accl2');c.appendChild(dl);
+  const go1=async()=>{err.textContent='';const r=await login(nm.value,pw.value);if(r){err.textContent=r;return}go('menu')};nm.onkeydown=pw.onkeydown=e=>{if(e.key=='Enter')go1()};const b=btn('','Đăng nhập',go1,'pri');b.style.width='100%';c.append(err,b,guest)}
+ else{const nm=fld('Tên tài khoản (3–16 ký tự)','text','Tên tài khoản','username'),pw=fld('Mật khẩu (tối thiểu 4 ký tự)','password','Mật khẩu','new-password'),dob=fld('Ngày/tháng/năm sinh','date','','bday');nm.maxLength=16;dob.max=new Date().toISOString().slice(0,10);dob.min='1900-01-01';
+  const lab=el('label','field'),ev=el('b','','200'),rg=el('input');lab.append(el('span','','Elo khởi điểm: '));lab.firstChild.appendChild(ev);rg.type='range';rg.min=0;rg.max=500;rg.step=10;rg.value=200;rg.oninput=()=>ev.textContent=rg.value;lab.appendChild(rg);c.appendChild(lab);
+  const tm=el('div','terms'),cb=el('input');cb.type='checkbox';cb.id='agree';cb.style.cssText='min-height:auto;margin-top:3px';const tl=el('span');tl.append(document.createTextNode('Tôi đồng ý với tất cả '),(()=>{const a=el('a','','điều khoản sử dụng');a.href='#';a.style.color='var(--gold)';a.onclick=e=>{e.preventDefault();tb.hidden=!tb.hidden};return a})());tm.append(cb,tl);
+  const tb=el('div','bub');tb.hidden=true;tb.style.cssText='padding:12px;font-size:12px;color:var(--mu);max-height:150px;overflow:auto';const ul=el('ul');ul.style.cssText='margin:0;padding-left:16px';TERMS.forEach(x=>ul.appendChild(el('li','',x)));tb.appendChild(ul);c.append(tm,tb);
+  const go1=async()=>{err.textContent='';const n=nm.value.trim();if(pw.value.length<4){err.textContent='Mật khẩu tối thiểu 4 ký tự';return}if(!dob.value||isNaN(Date.parse(dob.value))||dob.value>new Date().toISOString().slice(0,10)){err.textContent='Hãy nhập ngày sinh hợp lệ';return}if(!cb.checked){err.textContent='Bạn cần đồng ý với điều khoản';return}
+   const r=await register(n,pw.value,+rg.value);if(r){err.textContent=r;return}P.dob=dob.value;P.terms=1;sv();mailAdd('Chào mừng đến Celestial Chess','Cảm ơn bạn đã tạo tài khoản. Đây là món quà đầu tay: skin quân cờ Vàng Champagne.',{skin:'gold'});go('menu')};
+  const b=btn('','Đăng ký',go1,'pri');b.style.width='100%';c.append(err,b,guest)}
+ v.appendChild(c)}
+// ---- start-up ----
+// extra English labels for the new screens
+Object.assign(EN,{'Chơi với Bot':'Play vs Bot','Chơi Online':'Play Online','Hòm thư':'Mailbox','Cài đặt':'Settings','Bản tin cập nhật':'Update news','Thống kê':'Statistics','Thành tựu':'Achievements','Đồ họa':'Graphics','Âm thanh':'Sound','Trò chơi':'Game','Giới thiệu':'About','Bắt đầu':'Start','Ngẫu nhiên':'Random','Đồng hồ':'Clock','Màu quân':'Side','Tạo phòng mới':'Create room','Vào phòng':'Join room','Tìm đối thủ':'Find opponent','Tìm trận nhanh':'Quick match','Trạng thái kết nối':'Connection status','Trò chuyện':'Chat','Lịch sử nước đi':'Move history','Nhận quà':'Claim gift','Đăng xuất':'Log out','Xóa tài khoản này':'Delete this account','Đổi mật khẩu':'Change password','Chơi khách (không cần tài khoản)':'Play as guest','Thanh đánh giá thế cờ':'Evaluation bar','Hiệu ứng chuyển động':'Animations','Âm lượng nhạc':'Music volume','Âm thanh hiệu ứng':'Sound effects','Bật nhạc nền':'Music on','Ngày/tháng/năm sinh':'Date of birth','Tên tài khoản':'Account name','Tự phong Hậu':'Auto-queen','Skin quân cờ':'Piece skins','Màu bàn cờ':'Board colours','Kế hoạch tiếp theo':'Coming next','Hai người chơi':'Two players','Ảnh đại diện':'Avatar','Số ván':'Games','Thời gian chơi':'Play time','Lịch sử Elo':'Elo history','Tổng số ván':'Total games','Tỉ lệ thắng':'Win rate','Đang làm':'In progress','Đã nhận':'Claimed','Ở lại':'Stay','Rời đi':'Leave','Xóa':'Delete','Hủy':'Cancel','Xem lại':'Review','Phân tích':'Analyze'});
+KEYS.length=0;KEYS.push(...Object.keys(EN).sort((a,b)=>b.length-a.length));
+document.body.appendChild($('an'));lgEl.hidden=true;
+{const vb=$('ver');vb.className='ver';vb.textContent=VERSION+' · bản tin';vb.style.pointerEvents='auto';vb.style.cursor='pointer';vb.onclick=newsOpen}
+const _op8=openPf;openPf=function(){go('profile')};lgOpen=function(tab){go('auth',tab||'in')};
+$('mu').addEventListener('click',()=>setTimeout(()=>{const p=$('musp');if(p&&!p.hidden)fillMusic()},0));
+buildGame();
+hookHidden($('lb'),v=>{if(v){if(CUR!='game')go('game')}else go('menu')});hookHidden($('nt'),v=>{if(!v&&CUR!='online')go('online')});
+document.body.classList.toggle('noanim',P.anim===false);
+if(ACT.name&&P.ver!=VERSION){P.ver=VERSION;sv();mailAdd('Chào mừng đến '+VERSION,'Giao diện mới đã sẵn sàng: Menu, Hồ sơ, Cài đặt, Hòm thư, phòng Online và Bản tin cập nhật. Mở Bản tin (góc dưới bên phải) để xem chi tiết các thay đổi.')}
+go(ACT.name?'menu':'auth','reg');
 $('nw').onclick=newGame;$('un').onclick=undo;$('fp').onclick=()=>{flip=!flip;render()};
 ['mode','lvl','col'].forEach(id=>$(id).onchange=newGame);
 newGame();
