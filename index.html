@@ -2,7 +2,7 @@
 <html lang="vi"><head><meta charset="UTF-8">
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Celestial Chess vr 1.0.2026 - beta 1.7</title>
+<title>Celestial Chess vr 1.0.2026 - beta 1.8</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&display=swap">
 <style>
 :root{--bg:#101522;--pn:#182036;--gold:#D6B56D;--tx:#f2efe8;--mu:#9aa3b5;--b:min(94vw,max(300px,calc(100dvh - 270px)),620px);color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -112,12 +112,16 @@ aside details{width:100%;color:var(--tx)}aside summary{cursor:pointer;padding:8p
 #tp .tk{font:700 15px system-ui,sans-serif;letter-spacing:.18em;color:var(--mu)}#tp .tn{font:700 clamp(28px,7vw,44px) "Cormorant Garamond","Times New Roman",Georgia,serif;color:var(--gold);margin:8px 0;text-shadow:0 0 22px rgba(214,181,109,.6)}#tp .td{font-size:16px;color:var(--tx)}
 .ttag{font-weight:700;border-radius:6px}.tt0{color:#9aa3b5}.tt1{color:#6fd08c}.tt2{color:#6bb4ff;text-shadow:0 0 6px rgba(90,160,255,.55)}.tt3{color:#c79bff;text-shadow:0 0 8px rgba(181,123,255,.75)}
 .tt4{background:linear-gradient(90deg,#fff3c4,#D6B56D,#fff3c4);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 5px rgba(214,181,109,.85))}
-.tt5{background:linear-gradient(90deg,#ff7a7a,#ffd36b,#7affb2,#6bb4ff,#c79bff,#ff7a7a);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:rbt 4s linear infinite;filter:drop-shadow(0 0 8px rgba(255,255,255,.55))}
+.tt5{background:linear-gradient(90deg,#ffffff,#bfe6ff,#ffffff,#e9dcff,#ffffff);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:rbt 5s linear infinite;filter:drop-shadow(0 0 8px rgba(190,230,255,.6))}
+.tt6{color:#ff4d5e;text-shadow:0 0 12px rgba(255,60,80,.75)}
+.tt7{background:linear-gradient(90deg,#ff7a7a,#ffd36b,#7affb2,#6bb4ff,#c79bff,#ff7a7a);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:rbt 4s linear infinite;filter:drop-shadow(0 0 8px rgba(255,255,255,.55))}
 @keyframes rbt{to{background-position:300% 0}}@keyframes rbb{to{background-position:0 0,300% 0}}.hpw .ttag{font-size:11px}
-#tp .tn.tt0{color:#9aa3b5;text-shadow:none}#tp .tn.tt1{color:#6fd08c;text-shadow:0 0 14px rgba(111,208,140,.6)}#tp .tn.tt2{color:#6bb4ff;text-shadow:0 0 18px rgba(90,160,255,.7)}#tp .tn.tt3{color:#c79bff;text-shadow:0 0 22px rgba(181,123,255,.85)}#tp .tn.tt4,#tp .tn.tt5{color:transparent;text-shadow:none}
+#tp .tn.tt0{color:#9aa3b5;text-shadow:none}#tp .tn.tt1{color:#6fd08c;text-shadow:0 0 14px rgba(111,208,140,.6)}#tp .tn.tt2{color:#6bb4ff;text-shadow:0 0 18px rgba(90,160,255,.7)}#tp .tn.tt3{color:#c79bff;text-shadow:0 0 22px rgba(181,123,255,.85)}#tp .tn.tt4,#tp .tn.tt5,#tp .tn.tt7{color:transparent;text-shadow:none}
 #tp .trr{margin-top:6px;font:700 12px system-ui,sans-serif;letter-spacing:.3em;color:var(--mu)}
 #tp.tp0{border-color:#9aa3b5;box-shadow:0 0 20px rgba(154,163,181,.3)}#tp.tp1{border-color:#6fd08c;box-shadow:0 0 30px rgba(111,208,140,.4)}#tp.tp2{border-color:#5aa9ff;box-shadow:0 0 40px rgba(90,160,255,.55)}#tp.tp3{border-color:#b57bff;box-shadow:0 0 55px rgba(181,123,255,.7)}#tp.tp4{border-color:#D6B56D;box-shadow:0 0 70px rgba(214,181,109,.85),0 0 0 4px rgba(214,181,109,.25)}
-#tp.tp5{border:2px solid transparent;background:linear-gradient(160deg,#1a2340,#0f1526) padding-box,linear-gradient(90deg,#ff7a7a,#ffd36b,#7affb2,#6bb4ff,#c79bff,#ff7a7a) border-box;background-size:auto,300% 100%;box-shadow:0 0 90px rgba(199,155,255,.8);animation:tpin .5s cubic-bezier(.2,1.4,.4,1),rbb 4s linear infinite}
+#tp.tp5{border-color:#bfe6ff;box-shadow:0 0 70px rgba(190,230,255,.6)}
+#tp.tp6{border-color:#ff4d5e;box-shadow:0 0 60px rgba(255,60,80,.75)}
+#tp.tp7{border:2px solid transparent;background:linear-gradient(160deg,#1a2340,#0f1526) padding-box,linear-gradient(90deg,#ff7a7a,#ffd36b,#7affb2,#6bb4ff,#c79bff,#ff7a7a) border-box;background-size:auto,300% 100%;box-shadow:0 0 90px rgba(199,155,255,.8);animation:tpin .5s cubic-bezier(.2,1.4,.4,1),rbb 4s linear infinite}
 .ttl .bt.tb1{border-color:#6fd08c;color:#bff0cd}.ttl .bt.tb2{border-color:#5aa9ff;color:#bcdcff;box-shadow:0 0 8px rgba(90,160,255,.35)}.ttl .bt.tb3{border-color:#b57bff;color:#e2ccff;box-shadow:0 0 12px rgba(181,123,255,.55)}
 .ttl .bt.tb4{border-color:#D6B56D;color:#ffe9a8;background:linear-gradient(135deg,#2a2210,#0f1526);box-shadow:0 0 16px rgba(214,181,109,.65)}
 .ttl .bt.tb5{border:1px solid transparent;color:#fff;background:linear-gradient(#0f1526,#0f1526) padding-box,linear-gradient(90deg,#ff7a7a,#ffd36b,#7affb2,#6bb4ff,#c79bff,#ff7a7a) border-box;background-size:auto,300% 100%;animation:rbb 4s linear infinite;box-shadow:0 0 18px rgba(199,155,255,.6)}
@@ -233,7 +237,7 @@ body:not([data-view=game]) #rb{display:none}
 body.lite .card,body.lite .pfb,body.lite #op,body.lite #an,body.lite #ae,body.lite #pf,body.lite #lg,body.lite #nt{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
 body.lite .card,body.lite .pfb{background:#121a2e}
 body.lite .card,body.lite .pfb,body.lite #bd,body.lite .hero,body.lite .mis{box-shadow:none!important}
-body.lite .pc svg,body.lite .tt4,body.lite .tt5,body.lite #lb h2{filter:none!important}
+body.lite .pc svg,body.lite .tt4,body.lite .tt5,body.lite .tt7,body.lite #lb h2{filter:none!important}
 body.lite .fp,body.lite #sky::before{display:none}
 body.lite #evb i{transition:none}
 
@@ -245,6 +249,13 @@ body.lite #evb i{transition:none}
 
 body.ny #sky{background:radial-gradient(900px 520px at 50% 108%,rgba(255,196,110,.24),transparent 62%),radial-gradient(800px 520px at 12% -6%,rgba(110,140,255,.26),transparent 60%),radial-gradient(700px 500px at 92% 8%,rgba(255,120,170,.15),transparent 60%),linear-gradient(180deg,#050a1f,#0a0f2b 55%,#170b24)}
 body.ny #sky::after{content:"2027";position:absolute;left:50%;top:8%;transform:translateX(-50%);font:700 min(38vw,280px)/1 Georgia,serif;letter-spacing:.06em;color:transparent;-webkit-text-stroke:1px rgba(217,191,133,.14);white-space:nowrap}
+
+.av.frm-fr1{box-shadow:0 0 0 2px #ff4d5e,0 0 0 4px #ffd27a,0 0 12px rgba(255,77,94,.7)}
+.av.frm-fr2{box-shadow:0 0 0 2px #d9bf85,0 0 0 4px #1c2450,0 0 0 5px #f7ecd0,0 0 14px rgba(217,191,133,.7)}
+.av.frm-fr3{box-shadow:0 0 0 2px #f0c36a,0 0 0 4px #3b1d66,0 0 16px rgba(197,155,224,.9);animation:frg 2s ease-in-out infinite alternate}
+.av.frm-fr4{box-shadow:0 0 0 2px #eaf6ff,0 0 0 4px #5aa9ff,0 0 18px rgba(141,195,234,.95)}
+@keyframes frg{to{box-shadow:0 0 0 2px #fff4d6,0 0 0 4px #7a3fc0,0 0 26px rgba(255,214,120,.95)}}
+.mail .mm p{white-space:pre-line}
 </style></head><body>
 <div id="sky"></div><div id="app"><section class="view" id="v_menu"></section><section class="view" id="v_game"></section><section class="view" id="v_profile"></section><section class="view" id="v_settings"></section><section class="view" id="v_online"></section><section class="view" id="v_auth"></section></div>
 <div id="legacy">
@@ -426,7 +437,7 @@ const _book0=book;book=function(ms){const n=names.length;if(n>12)return 0;const 
  for(const l of bookLines()){if(l.length>n&&cur.every((x,i)=>x==l[i])){const m=ms.find(x=>sanOf(x)==l[n]);if(m)c.push(m)}}
  return c.length?c[Math.random()*c.length|0]:(n<2?_book0(ms):0)};
 // rarity tiers (defined early: used by the profile chip and the unlock popup)
-const TIER={new:0,cpl:0,w1:0,van:0,reg:0,op3:0,ws3:1,d3:1,b2:1,an5:1,dr3:1,npc:1,pz5:1,sac:1,noc:1,asc:1,d7:2,b3:2,ws7:2,long:2,fast:2,e1200:2,op15:2,mis:2,dom:2,kf:2,ecl:2,shm:2,agam:2,pz13:2,obs:2,b4:3,ak:4,eth:3,aet:3,void:3,thr:3,chr:3,ic:3,cz:3,egam:3,nex:3,sov:4,inv:4,astr:4,cet:4,eok:4,lk:4,imp:4,lm:5,cdom:5,cos:5,sg:5,adm:5},TIERN=['COMMON','UNCOMMON','RARE','EPIC','LEGENDARY','MYTHIC'],tierOf=id=>TIER[id]??0;
+const TIER={new:0,cpl:0,w1:0,van:0,reg:0,op3:0,ws3:1,d3:1,b2:1,an5:1,dr3:1,npc:1,pz5:1,sac:1,noc:1,asc:1,d7:2,b3:2,ws7:2,long:2,fast:2,e1200:2,op15:2,mis:2,dom:2,kf:2,ecl:2,shm:2,agam:2,pz13:2,obs:2,b4:3,ak:4,eth:3,aet:3,void:3,thr:3,chr:3,ic:3,cz:3,egam:3,nex:3,sov:4,inv:4,astr:4,cet:4,eok:4,lk:4,imp:4,lm:5,cdom:5,cos:5,sg:5,adm:7},TIERN=['COMMON','UNCOMMON','RARE','EPIC','LEGENDARY','MYTHIC','CRIMSON','RAINBOW'],tierOf=id=>TIER[id]??0;
 // ==== ENGINE-UPGRADE-END ====
 let ac;function snd(f,d=.09,ty='triangle',v=.12,at=0){try{ac=ac||new AudioContext();const o=ac.createOscillator(),g=ac.createGain(),t0=ac.currentTime+at;o.type=ty;o.frequency.value=f;g.gain.setValueAtTime(v,t0);g.gain.exponentialRampToValueAtTime(.001,t0+d);o.connect(g);g.connect(ac.destination);o.start(t0);o.stop(t0+d)}catch(e){}}
 const MSG={mate:'',stale:'Hòa — hết nước đi',fifty:'Hòa — luật 50 nước',rep:'Hòa — lặp thế cờ 3 lần',insuf:'Hòa — không đủ lực chiếu hết'};
@@ -610,7 +621,7 @@ function copyPgn(){if(!names.length){$('st').textContent='Chưa có nước đi 
  $('mu').parentNode.insertAdjacentElement('afterend',mkSel(names2,P.style||0,'msel',setSty));
  const hb=el('button','bt','Gợi ý'),pb=el('button','bt','Sao chép PGN'),r=el('div','row');hb.onclick=hint;pb.onclick=copyPgn;r.append(hb,pb);$('bsv').parentNode.insertAdjacentElement('afterend',r);
  r.insertAdjacentElement('afterend',mkSel(th,P.thm||0,'tsel',setThm));
- $('lb').querySelector('p').textContent='Created by Celes Argoron · Phiên bản vr 1.0.2026 - beta 1.7';setThm(P.thm||0)}
+ $('lb').querySelector('p').textContent='Created by Celes Argoron · Phiên bản vr 1.0.2026 - beta 1.8';setThm(P.thm||0)}
 const _un=undo;undo=function(){_un();saveCur()};
 // ---- v8 (BETA 4.1): always-visible Elo, rank titles, captured pieces, achievements ----
 const RK=[[0,'Tân binh'],[400,'Đồng'],[800,'Bạc'],[1200,'Vàng'],[1600,'Bạch kim'],[2000,'Kim cương'],[2400,'Đại kiện tướng']],rank=e=>RK.filter(r=>e>=r[0]).pop()[1],START=[0,8,2,2,2,1],MV=[0,1,3,3,5,9];
@@ -859,7 +870,7 @@ document.addEventListener('keydown',e=>{if(rbEl.hidden||!over)return;const c=REV
 function fillHp(){const b=$('hpf');if(!b)return;b.innerHTML='';const a=el('div','av');setAv(a);const w=el('div','hpw');w.append(el('b','',(ACT.admin?'👑 ':'')+P.name),el('small','','Elo '+P.elo));b.append(a,w)}
 const _rf3=refresh;refresh=function(){_rf3();fillHp()};fillHp();
 // admin perks (only while logged in as admin; they never touch normal Elo, titles or saves)
-TTL.push(['adm','Quản trị viên','Chỉ dành cho admin',()=>ACT.admin]);
+TTL.push(['adm','Quản trị viên','Danh hiệu cầu vồng duy nhất, chỉ dành cho quản trị viên',()=>ACT.admin]);
 function letWin(){const L=lg();if(!L.length)return null;const sc=L.map(m=>{const u=mk(m);const end=lg().length==0,v=ev();un(u);return{m,v,end}}),ok=sc.filter(x=>!x.end),arr=(ok.length?ok:sc).sort((a,b)=>b.v-a.v).slice(0,3);return arr[Math.random()*arr.length|0].m}
 const _best=best;best=function(){if(ACT.admin&&P.lw!==false&&mode=='ai'&&S!=me){const m=letWin();if(m)return m}return _best()};
 const _co5=cardOf;cardOf=function(c){const o=_co5(c);if(ACT.admin&&mode!='pvp'&&c==me)o.n='👑 '+o.n;return o};
@@ -983,7 +994,7 @@ const SPT=[
 ['asc','ASCENDANT','Đạt Elo 800',()=>P.elo>=800],
 ['cpl','Celestial Player','Là người chơi Celestial Chess',()=>(P.mvc||0)>=1]];
 TTL.push(...SPT);
-TTL.push(['sg','SG','Super God: sở hữu mọi danh hiệu khác',()=>TTL.every(t=>t[0]=='adm'||t[0]=='sg'||(P.tt||[]).includes(t[0]))]);
+TTL.push(['sg','SG','Super God: sở hữu mọi danh hiệu khác',()=>TTL.every(t=>t[0]=='adm'||t[0]=='sg'||/^(nr\d+|ny\d)$/.test(t[0])||(P.tt||[]).includes(t[0]))]);
 // count checkmate wins
 const _rr4=recordResult;recordResult=function(st){const w=P.w;_rr4(st);if(P.w>w&&st=='mate')P.mates=(P.mates||0)+1;sv();chkTitles()};
 // optional lock: wins/losses/draws vs bots do not change the player's Elo (bot ratings are always fixed)
@@ -1201,7 +1212,7 @@ function tNext(){clearTimeout(tT);if(!TQ.length){tShow=false;tpEl.hidden=true;re
 function confetti(){const cs=['#D6B56D','#f7e3ae','#7affb2','#6bb4ff','#c79bff','#ff7a7a'];for(let i=0;i<46;i++){const d=el('div','cf');d.style.left=Math.random()*100+'vw';d.style.background=cs[i%cs.length];d.style.animationDelay=Math.random()*.6+'s';d.style.animationDuration=2.2+Math.random()*1.4+'s';document.body.appendChild(d);setTimeout(()=>d.remove(),4200)}[523,659,784,1047,1319].forEach((f,i)=>snd(f,.3,'sine',.12,i*.12))}
 const _rr7=recordResult;recordResult=function(st){const w=P.w;_rr7(st);if(P.w>w)setTimeout(confetti,600)};
 // ---- v24 (vr 1.0.2026 - beta 1.0): new interface layer (views, design system, skins, mailbox) ----
-const VERSION='vr 1.0.2026 - beta 1.7';
+const VERSION='vr 1.0.2026 - beta 1.8';
 const H=html=>{const t=document.createElement('template');t.innerHTML=html.trim();return t.content.firstChild};
 const ICON={back:'<path d="M15 5l-7 7 7 7"/>',gear:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/>',mail:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>',bot:'<rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 4v4M9 13h.01M15 13h.01M9 16.5h6"/>',globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>',save:'<path d="M4 6a2 2 0 0 1 2-2h4l2 2h6a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/>',puzzle:'<path d="M10 4a2 2 0 1 1 4 0v2h4v4h-2a2 2 0 1 0 0 4h2v4h-4v-2a2 2 0 1 0-4 0v2H6v-4H4a2 2 0 1 1 0-4h2V6h4z"/>',book:'<path d="M5 4h10a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h10"/>',cap:'<path d="M3 9l9-5 9 5-9 5z"/><path d="M7 11v5c3 2 7 2 10 0v-5"/>',users:'<circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0"/><circle cx="17" cy="9" r="2.5"/><path d="M17 14a5 5 0 0 1 5 5"/>',user:'<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>',bulb:'<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10c1 1 1 2 1 3h6c0-1 0-2 1-3a6 6 0 0 0-4-10z"/>',undo:'<path d="M9 14L4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/>',flip:'<path d="M17 3l4 4-4 4"/><path d="M3 11V9a2 2 0 0 1 2-2h16"/><path d="M7 21l-4-4 4-4"/><path d="M21 13v2a2 2 0 0 1-2 2H3"/>',flag:'<path d="M5 21V4"/><path d="M5 4h12l-2 4 2 4H5"/>',draw:'<circle cx="12" cy="12" r="9"/><path d="M8 12h8"/>',music:'<path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/>',chart:'<path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/>',palette:'<circle cx="12" cy="12" r="9"/><circle cx="8" cy="10" r="1"/><circle cx="12" cy="7" r="1"/><circle cx="16" cy="10" r="1"/>',trophy:'<path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H4v1a4 4 0 0 0 4 4M16 6h4v1a4 4 0 0 1-4 4M12 13v4M8 20h8"/>',pen:'<path d="M4 20l4-1L19 8l-3-3L5 16z"/>',disk:'<path d="M5 3h11l3 3v15H5z"/><path d="M8 3v5h7V3M8 21v-7h8v7"/>',chat:'<path d="M4 5h16v11H9l-5 4z"/>',copy:'<rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h8"/>',logout:'<path d="M9 4H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h4M16 8l4 4-4 4M20 12H9"/>',search:'<circle cx="11" cy="11" r="6"/><path d="M20 20l-4-4"/>',x:'<path d="M6 6l12 12M18 6L6 18"/>',bolt:'<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>',clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',star:'<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/>',eye:'<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',swords:'<path d="M5 19L19 5M14 5h5v5M5 5l14 14"/>',news:'<path d="M4 5h13v14H6a2 2 0 0 1-2-2z"/><path d="M17 8h3v9a2 2 0 0 1-2 2M8 9h5M8 13h5"/>'};
 const ic=n=>'<svg class="ic" viewBox="0 0 24 24">'+(ICON[n]||'')+'</svg>';
@@ -1323,12 +1334,13 @@ function buildGame(){const v=$('v_game');v.innerHTML='';const top=el('div','top'
 // RULE FOR EVERY FUTURE UPDATE: add a new object at the TOP of CHANGELOG and set VERSION above. Status: 'd' = done, 'p' = partly done / not verified end-to-end, 't' = not started.
 const ROADMAP=[['Tự động gửi báo cáo tới admin (cần máy chủ)','t'],['Mở rộng bộ lọc trò chuyện (thêm ngôn ngữ, học từ báo cáo)','d'],['Đăng nhập bằng Google / Microsoft (cần OAuth thật: Client ID và máy chủ)','t'],['Premove (đi trước nước của đối thủ)','d'],['Bot có tính cách riêng (tên, avatar, phong cách)','d'],['Nhập PGN / FEN và bàn soạn thế cờ','d'],['Chess960 và các biến thể (cần viết lại luật nhập thành của bộ máy)','t'],['Xác nhận Stockfish tải được trên máy chủ thật và đo lại sức mạnh bot','p']];
 const CHANGELOG=[
-{v:'vr 1.0.2026 - beta 1.7',items:[['Sự kiện Năm Mới 2027 theo phong cách phương Tây: nền trời đêm, ánh vàng champagne, chữ 2027 mờ và pháo hoa (tắt ở chế độ tiết kiệm và khi đang chơi)','d'],['7 nhiệm vụ và 5 mốc quà: +7 Elo, danh hiệu Người Đón Năm Mới, bộ quân Champagne 2027, bộ quân Pháo Hoa Nửa Đêm (+10 Elo), danh hiệu Quả Cầu Pha Lê 2027, bộ quân Quả Cầu Pha Lê, +27 Elo và huy hiệu','d'],['Sự kiện và nền đặc biệt tự tắt sau ngày 07/01/2027','d']]},
+{v:'vr 1.0.2026 - beta 1.8',items:[['15 danh hiệu đỏ độc quyền của sự kiện Năm Mới 2027 (mốc nhiệm vụ, số ngày đăng nhập, số ván, số ván thắng); 2 danh hiệu sự kiện trước cũng đổi sang màu đỏ','d'],['4 khung avatar sự kiện mở theo mốc 2, 3, 5, 7; chọn trong Cài đặt hoặc bảng sự kiện','d'],['Danh hiệu Quản trị viên là danh hiệu cầu vồng duy nhất; các danh hiệu Mythic khác chuyển sang màu ngọc trai bạc','d'],['Danh hiệu sự kiện không tính vào điều kiện của danh hiệu SG','d'],['Nhiệm vụ hằng ngày của sự kiện: 7 ngày, khóa và mở lần lượt mỗi ngày (+5 Elo mỗi ngày, +20 Elo khi đủ 7 ngày)','d'],['Thư chúc mừng năm mới 2027 từ Founder & Developer gửi vào Hòm thư','d']]},
+ {v:'vr 1.0.2026 - beta 1.7',items:[['Sự kiện Năm Mới 2027 theo phong cách phương Tây: nền trời đêm, ánh vàng champagne, chữ 2027 mờ và pháo hoa (tắt ở chế độ tiết kiệm và khi đang chơi)','d'],['7 nhiệm vụ và 5 mốc quà: +7 Elo, danh hiệu Người Đón Năm Mới, bộ quân Champagne 2027, bộ quân Pháo Hoa Nửa Đêm (+10 Elo), danh hiệu Quả Cầu Pha Lê 2027, bộ quân Quả Cầu Pha Lê, +27 Elo và huy hiệu','d'],['Sự kiện và nền đặc biệt tự tắt sau ngày 07/01/2027','d']]},
  {v:'vr 1.0.2026 - beta 1.6',items:[['Sự kiện Xuân Đinh Mùi 2027 (01/01 đến 07/01/2027): 5 nhiệm vụ, banner ở menu, thư chúc mừng, bộ quân riêng của sự kiện (mốc 3/5) và huy hiệu Tân Xuân 2027 (5/5)','d'],['Sự kiện tính theo ngày trên thiết bị của bạn và tự tắt sau ngày 07/01/2027','d']]},
  {v:'vr 1.0.2026 - beta 1.5',items:[['Stockfish 10 được gói sẵn trong file: Hard và Expert luôn dùng bộ máy mạnh, không cần mạng hay CDN (file nặng thêm khoảng 2 MB)','d'],['Stockfish dùng bộ nhớ băm 32 MB','d'],['Chưa đo: chưa có số liệu so sánh với bot của chess.com nên không thể khẳng định thắng được bot cụ thể nào','t']]},
  {v:'vr 1.0.2026 - beta 1.4',items:[['Bot Hard: Stockfish nghĩ 2,5 giây (Expert 5 giây) và không còn bị rút ngắn ở chế độ tiết kiệm; bộ máy nội bộ Hard nghĩ tối đa 6 giây và không dừng sớm ở độ sâu 12','d'],['Sửa lỗi: Stockfish giờ hiểu thế cờ bắt đầu từ FEN (trước đó chỉ đọc từ thế chuẩn)','d'],['Đã đo: bộ máy nội bộ không yếu đi so với beta 1.0 (mã giống hệt, chạy trong worker không thua bản chạy thường)','d'],['Chưa đo được sức mạnh thật của Hard trên điện thoại của bạn: phụ thuộc Stockfish có tải được không (xem dòng trạng thái dưới bàn cờ)','p']]},
  {v:'vr 1.0.2026 - beta 1.3',items:[['Đi trước (premove): chạm quân và ô đến khi chưa tới lượt, nước đi tự thực hiện nếu còn hợp lệ (Bot và Online)','d'],['Bot có tính cách: Hiệp sĩ Lửa, Pháp sư Thành trì, Đại sư Cổ điển, Tia chớp. Khác nhau ở tên, avatar, lời thoại và khai cuộc ưa thích; không đổi sức mạnh','d'],['Nhập PGN / FEN (có chú thích, biến thể, ký hiệu 0-0), xuất PGN kèm FEN, chép FEN thế cờ hiện tại','d'],['Bàn soạn thế cờ: tự xếp quân, kiểm tra thế hợp lệ, chơi với bot hoặc 2 người. Ván từ thế tự soạn không tính Elo','d'],['Bộ lọc chat: thêm từ thô tục tiếng Tây Ban Nha, Pháp, Đức, Indonesia, Ba Lan, Nga; admin thêm/xóa từ và chọn từ gợi ý lấy từ báo cáo','d'],['Chess960, gửi báo cáo tự động, đăng nhập Google/Microsoft: chưa làm (xem Lộ trình)','t']]},
- {v:'vr 1.0.2026 - beta 1.7',items:[['Bot Hard và Expert mạnh hơn nhiều: chạy Stockfish mức mạnh nhất khi tải được; Elo hiển thị vẫn giữ thấp (Hard 1200, Expert 1400)','d'],['Chế độ Hiệu năng (Tự động / Cao / Tiết kiệm): bỏ hiệu ứng mờ, bóng, chuyển động nặng; thanh đánh giá thế cờ tắt mặc định ở chế độ tiết kiệm','d'],['Giảm giật khi đi nước đầu tiên (tạo âm thanh sớm), ghi bộ nhớ gộp lại, vẽ lịch sử nước đi từng phần, quân cờ vẽ sẵn không qua bộ quan sát','d'],['Chưa kiểm chứng: sức mạnh thật của Hard/Expert phụ thuộc Stockfish có tải được và tốc độ máy','p']]},
+ {v:'vr 1.0.2026 - beta 1.8',items:[['Bot Hard và Expert mạnh hơn nhiều: chạy Stockfish mức mạnh nhất khi tải được; Elo hiển thị vẫn giữ thấp (Hard 1200, Expert 1400)','d'],['Chế độ Hiệu năng (Tự động / Cao / Tiết kiệm): bỏ hiệu ứng mờ, bóng, chuyển động nặng; thanh đánh giá thế cờ tắt mặc định ở chế độ tiết kiệm','d'],['Giảm giật khi đi nước đầu tiên (tạo âm thanh sớm), ghi bộ nhớ gộp lại, vẽ lịch sử nước đi từng phần, quân cờ vẽ sẵn không qua bộ quan sát','d'],['Chưa kiểm chứng: sức mạnh thật của Hard/Expert phụ thuộc Stockfish có tải được và tốc độ máy','p']]},
  {v:'vr 1.0.2026 - beta 1.1',items:[['Menu Admin: công cụ, hộp báo cáo, quản lý tài khoản (khôi phục và mở rộng)','d'],['Admin được ghi nhớ đăng nhập, không phải đăng nhập lại mỗi lần mở web','d'],['Quy tắc ứng xử khi chơi online và bộ lọc trò chuyện (chặn nội dung nặng, che từ thô tục, giới hạn tốc độ, tạm khóa)','d'],['Báo cáo người chơi trong ván online (không áp dụng với admin), kèm mã báo cáo để gửi cho admin','d'],['Admin nhập mã báo cáo, xem ván và xem chỉ số nghi vấn (chỉ là dấu hiệu tham khảo)','p'],['Bot suy nghĩ ở luồng riêng: web vẫn thao tác được khi bot đang tính','d']]},
 {v:'vr 1.0.2026 - beta 1.0',items:[['Giao diện mới dựng lại theo bản thiết kế PowerPoint: Menu, Hồ sơ, Chơi với Bot, Chơi Online, Đăng nhập, Đăng ký','d'],['Hệ thống thiết kế thống nhất: màu, chữ, nút, biểu tượng, bố cục co giãn theo màn hình','d'],['Hòm thư thật: thư hệ thống, quà tặng, đánh dấu đã đọc, xóa','d'],['Cài đặt: Đồ họa, Âm thanh, Nhạc, Ngôn ngữ, Tài khoản, Trò chơi','d'],['Hồ sơ: ảnh đại diện, ảnh nền, danh hiệu, thống kê, biểu đồ Elo, thành tựu, Skin','d'],['Skin quân cờ (5 bộ) và 8 bộ màu bàn cờ','d'],['Thanh đánh giá thế cờ (ước lượng bằng bộ máy nội bộ)','d'],['Thời gian chơi cho cả hai bên (đếm xuôi khi không dùng đồng hồ)','d'],['Lịch sử nước đi hai cột Trắng/Đen, bấm vào nước để xem lại sau ván','d'],['Phòng online: tạo phòng, mã phòng, vào phòng, trò chuyện','d'],['Tìm trận nhanh (dùng máy chủ ghép phòng công cộng, mới thử bằng mô phỏng)','p'],['Đăng ký có ngày sinh và điều khoản sử dụng','d'],['Bản tin cập nhật trong game kèm tiến độ hoàn thành','d'],['Đổi nhãn phiên bản thành vr 1.0.2026 - beta 1.0','d']]},
 {v:'BETA 5.7',items:[['Gỡ chức năng cầm quân kéo thả, quay lại kiểu bấm để đi','d'],['Bộ quân cờ vector tự thiết kế','d'],['Tích hợp Stockfish (tự tải; không tải được thì dùng bot nội bộ)','p'],['Pháo giấy khi thắng, banner danh hiệu gọn, sửa cửa sổ hồ sơ hiện nhầm lúc mới vào','d']]},
@@ -1394,7 +1406,7 @@ function buildSettings(tab){STAB=tab||STAB||'gfx';const v=$('v_settings');v.inne
   STY.forEach((s,i)=>{if(s.g!=gp){gp=s.g;list.appendChild(el('div','g',gp))}const it=el('div','it'+(P.style==i?' on':''));it.append(el('span','',s.n));it.onclick=()=>pick(i);list.appendChild(it)});const vol=el('input');vol.type='range';vol.min=0;vol.max=1;vol.step=.05;vol.value=P.mv==null?1:P.mv;vol.oninput=()=>{P.mv=+vol.value;sv()};m.append(rowSet('Âm lượng nhạc','',vol),list)}
  else if(STAB=='lang'){m.appendChild(el('h3','','Ngôn ngữ'));m.append(rowSet('Ngôn ngữ giao diện','Bản tiếng Anh dịch các nhãn chính',seg([['vi','Tiếng Việt'],['en','English']],P.lang||'vi',k=>setLang(k))),rowSet('Bộ gõ trong game','Để Tắt nếu đã dùng Unikey',seg([['off','Tắt'],['telex','Telex'],['vni','VNI']],P.ime||'off',k=>{P.ime=k;sv()})))}
  else if(STAB=='acc')settingsAccount(m);
- else if(STAB=='game'){m.appendChild(el('h3','','Trò chơi'));m.append(rowSet('Đi trước (premove)','Chạm quân và ô đến khi chưa tới lượt; bot hoặc đối thủ đi xong sẽ tự đi',sw(P.pm!==false,n=>{P.pm=n;sv();if(!n)pmClear()})),rowSet('Nhập PGN / FEN','Dán ván cờ hoặc thế cờ để chơi tiếp, xem lại, phân tích',btn('','Mở',importOpen,'sm')),rowSet('Soạn thế cờ','Tự xếp quân rồi chơi với bot hoặc 2 người',btn('','Mở',editorOpen,'sm')),rowSet('Thanh đánh giá thế cờ','Ước lượng bằng bộ máy nội bộ',sw(!evOff(),n=>{P.evb=n;sv();render()})),rowSet('Tự phong Hậu','Bỏ qua hộp chọn quân khi phong cấp',sw(!!P.aq,n=>{P.aq=n;sv()})),rowSet('Đồng hồ mặc định','',seg(TCS.map((x,i)=>[i,x[0]]),P.tc||0,k=>{P.tc=+k;sv()})),rowSet('Khóa Elo của bạn','Thắng/thua bot không đổi Elo',sw(!!P.elock,n=>{P.elock=n;sv()})));
+ else if(STAB=='game'){m.appendChild(el('h3','','Trò chơi'));m.append(rowSet('Khung avatar','Khung độc quyền từ sự kiện Năm Mới 2027',frameSel()),rowSet('Đi trước (premove)','Chạm quân và ô đến khi chưa tới lượt; bot hoặc đối thủ đi xong sẽ tự đi',sw(P.pm!==false,n=>{P.pm=n;sv();if(!n)pmClear()})),rowSet('Nhập PGN / FEN','Dán ván cờ hoặc thế cờ để chơi tiếp, xem lại, phân tích',btn('','Mở',importOpen,'sm')),rowSet('Soạn thế cờ','Tự xếp quân rồi chơi với bot hoặc 2 người',btn('','Mở',editorOpen,'sm')),rowSet('Thanh đánh giá thế cờ','Ước lượng bằng bộ máy nội bộ',sw(!evOff(),n=>{P.evb=n;sv();render()})),rowSet('Tự phong Hậu','Bỏ qua hộp chọn quân khi phong cấp',sw(!!P.aq,n=>{P.aq=n;sv()})),rowSet('Đồng hồ mặc định','',seg(TCS.map((x,i)=>[i,x[0]]),P.tc||0,k=>{P.tc=+k;sv()})),rowSet('Khóa Elo của bạn','Thắng/thua bot không đổi Elo',sw(!!P.elock,n=>{P.elock=n;sv()})));
   if(ACT.admin)m.append(rowSet('Bot nhường admin','Chỉ có tác dụng khi đăng nhập admin',sw(P.lw!==false,n=>{P.lw=n;sv()})),rowSet('Bot Hard tự gợi ý khi chơi online','Chỉ admin',sw(!!P.ah,n=>{P.ah=n;sv()})))}
  else if(STAB=='admin'&&ACT.admin){m.appendChild(el('h3','','Menu Admin'));m.append(rowSet('Công cụ, báo cáo và quản lý tài khoản','',btn('shield','Mở Menu Admin',()=>adminOpen(),'pri sm')))}else{m.appendChild(el('h3','','Giới thiệu'));m.append(rowSet('Celestial Chess',VERSION,btn('news','Bản tin cập nhật',newsOpen,'sm')),rowSet('Tác giả','Celes Argoron',el('span')))}
  g.append(rail,m);sh.appendChild(g);v.append(top,sh)}
@@ -1548,7 +1560,7 @@ if(ACT.admin&&CUR=='menu')buildMenu();
 $('nw').onclick=()=>newGame();$('un').onclick=undo;$('fp').onclick=()=>{flip=!flip;render()};
 ['mode','lvl','col'].forEach(id=>$(id).onchange=()=>newGame());
 
-// ---- v26 (vr 1.0.2026 - beta 1.7): performance mode, lighter work per move, Hard bot 2800 ----
+// ---- v26 (vr 1.0.2026 - beta 1.8): performance mode, lighter work per move, Hard bot 2800 ----
 function isLite(){return document.body.classList.contains('lite')}
 function weakDevice(){try{return matchMedia('(pointer:coarse)').matches||(navigator.hardwareConcurrency||8)<=4||(navigator.deviceMemory||8)<=4}catch(e){return false}}
 function applyPerf(){const m=P.perf||'auto',on=m=='lite'||(m=='auto'&&weakDevice());document.body.classList.toggle('lite',on);document.body.classList.toggle('noanim',on||P.anim===false)}
@@ -1577,7 +1589,7 @@ function drawMoves(){const m=$('mvh');if(!m)return;const n=names.length;
 // lite: no confetti, no noise-buffer music effects
 {const _cf=confetti;confetti=function(){if(!isLite())_cf()};const _nz=nz;nz=function(){if(!isLite())_nz.apply(this,arguments)}}
 
-// ---- v27 (vr 1.0.2026 - beta 1.7): premove, bot personalities, PGN/FEN import, position editor, wider chat filter ----
+// ---- v27 (vr 1.0.2026 - beta 1.8): premove, bot personalities, PGN/FEN import, position editor, wider chat filter ----
 let GF=null,INITFEN=null,CP={id:0};
 function fixCR(){if(B[60]!=6)CR&=~3;if(B[63]!=4)CR&=~1;if(B[56]!=4)CR&=~2;if(B[4]!=-6)CR&=~12;if(B[7]!=-4)CR&=~4;if(B[0]!=-4)CR&=~8}
 {const _i=init;init=function(){_i();if(INITFEN){const f=INITFEN;INITFEN=null;setFEN(f);fixCR()}}}
@@ -1664,30 +1676,33 @@ function fltTab(b){b.appendChild(el('p','','Bộ lọc có sẵn: tiếng Việt
 // game screen shortcuts
 {const tl=document.querySelector('#v_game .tools');if(tl){tl.appendChild(btn('disk','Nhập PGN/FEN',importOpen,'sm ghost'));tl.appendChild(btn('palette','Soạn thế cờ',editorOpen,'sm ghost'))}}
 
-// ---- v28 (vr 1.0.2026 - beta 1.7): New Year 2027 event, Western style ----
+// ---- v28 (vr 1.0.2026 - beta 1.8): New Year 2027 event, Western style ----
 SKINS.push({id:'ny27',n:'Champagne 2027',w:['#f7ecd0','#4a3a14','#d9bf85','#fffaf0'],b:['#1c2450','#070a1c','#141b3e','#8f9dd6'],how:'Sự kiện Năm Mới 2027 (mốc 3)'},{id:'ny27b',n:'Pháo Hoa Nửa Đêm',w:['#fff4d6','#3a1c5c','#f0c36a','#ffffff'],b:['#3b1d66','#0c0420','#26123f','#c59be0'],how:'Sự kiện Năm Mới 2027 (mốc 5)'},{id:'ny27c',n:'Quả Cầu Pha Lê',w:['#eaf6ff','#1d4568','#a9d4f0','#ffffff'],b:['#274b73','#08141f','#183048','#8dc3ea'],how:'Sự kiện Năm Mới 2027 (mốc 7)'});
 TTL.push(['ny1','Người Đón Năm Mới','Hoàn thành 2 nhiệm vụ sự kiện Năm Mới 2027',()=>!!(P.ev27&&(P.ev27.claimed2||[]).includes('r2'))],['ny2','Quả Cầu Pha Lê 2027','Hoàn thành cả 7 nhiệm vụ sự kiện Năm Mới 2027',()=>!!(P.ev27&&(P.ev27.claimed2||[]).includes('r7'))]);
-try{TIER.ny1=2;TIER.ny2=4}catch(e){}
+try{TIER.ny1=6;TIER.ny2=6}catch(e){}
 const EVR={s:new Date(2027,0,1).getTime(),e:new Date(2027,0,8).getTime()};
 const evActive=()=>{const n=Date.now();return n>=EVR.s&&n<EVR.e};
 function ev27(){const e=P.ev27=P.ev27||{days:[],g:0,w:0,mv0:P.mvc||0,an0:P.an||0,claimed:[]};e.claimed2=e.claimed2||[];return e}
 const EVM=[['Đếm ngược giao thừa','Đăng nhập trong 3 ngày khác nhau',()=>Math.min(3,ev27().days.length),3],['Khởi động năm mới','Hoàn thành 3 ván cờ (mọi chế độ)',()=>Math.min(3,ev27().g),3],['Mở hàng thắng lợi','Thắng 1 ván với bot',()=>Math.min(1,ev27().w),1],['Hai mươi bảy nước','Đi tổng cộng 27 nước trong các ván',()=>Math.max(0,Math.min(27,(P.mvc||0)-ev27().mv0)),27],['Nhìn xa trông rộng','Phân tích 1 ván cờ',()=>Math.max(0,Math.min(1,(P.an||0)-ev27().an0)),1],['Vua của đêm pháo hoa','Thắng 3 ván với bot',()=>Math.min(3,ev27().w),3],['Bảy ngày rực rỡ','Hoàn thành 7 ván cờ',()=>Math.min(7,ev27().g),7]];
-const EVL=[['r1',1,'🎁 Mốc 1: +7 Elo','Quà khởi động: +7 Elo.',{elo:7}],['r2',2,'🎖️ Mốc 2: danh hiệu "Người Đón Năm Mới"','Bạn nhận danh hiệu "Người Đón Năm Mới".',null],['r3',3,'🥂 Mốc 3: bộ quân "Champagne 2027"','Bộ quân Champagne 2027, chỉ có trong sự kiện.',{skin:'ny27'}],['r5',5,'🎆 Mốc 5: bộ quân "Pháo Hoa Nửa Đêm" và +10 Elo','Bộ quân Pháo Hoa Nửa Đêm và +10 Elo.',{skin:'ny27b',elo:10}],['r7',7,'🏆 Mốc 7: danh hiệu "Quả Cầu Pha Lê 2027", bộ quân "Quả Cầu Pha Lê", +27 Elo, huy hiệu','Danh hiệu "Quả Cầu Pha Lê 2027", bộ quân Quả Cầu Pha Lê, +27 Elo và huy hiệu Năm Mới 2027.',{skin:'ny27c',elo:27}]];
+const EVL=[['r1',1,'🎁 Mốc 1: +7 Elo','Quà khởi động: +7 Elo.',{elo:7}],['r2',2,'🎖️ Mốc 2: danh hiệu đỏ "Người Đón Năm Mới" và khung avatar "Đỏ Giao Thừa"','Bạn nhận danh hiệu "Người Đón Năm Mới" và khung avatar "Đỏ Giao Thừa" (chọn khung trong Cài đặt hoặc bảng sự kiện).',null],['r3',3,'🥂 Mốc 3: bộ quân "Champagne 2027" và khung avatar "Champagne"','Bộ quân Champagne 2027 và khung avatar Champagne, chỉ có trong sự kiện.',{skin:'ny27'}],['r5',5,'🎆 Mốc 5: bộ quân "Pháo Hoa Nửa Đêm", khung "Pháo Hoa" và +10 Elo','Bộ quân Pháo Hoa Nửa Đêm, khung avatar Pháo Hoa và +10 Elo.',{skin:'ny27b',elo:10}],['r7',7,'🏆 Mốc 7: danh hiệu "Quả Cầu Pha Lê 2027", bộ quân và khung "Pha Lê", +27 Elo, huy hiệu','Danh hiệu "Quả Cầu Pha Lê 2027", bộ quân và khung avatar Quả Cầu Pha Lê, +27 Elo và huy hiệu Năm Mới 2027.',{skin:'ny27c',elo:27}]];
 const evDone=()=>EVM.filter(m=>m[2]()>=m[3]).length;
-function evReward(){if(!evActive())return;const e=ev27(),n=evDone();
- if(!e.welcome){e.welcome=1;mailAdd('🎆 Chào năm mới 2027!','Happy New Year 2027! Celestial Chess chúc bạn một năm mới thật nhiều nước đi đẹp và ván thắng. Sự kiện "Chào Năm Mới 2027" diễn ra từ 01/01 đến 07/01/2027 với 7 nhiệm vụ và 5 mốc quà.',null)}
+function evReward(){if(!evActive())return;evDailyCheck();const e=ev27(),n=evDone();
+ if(!e.letter){e.letter=1;mailAdd('♟️ CHÚC MỪNG NĂM MỚI 2027!','Một năm mới đã đến, mở ra một hành trình mới với nhiều mục tiêu và thử thách phía trước.\n\nTôi muốn gửi lời cảm ơn đến tất cả những ai đã ghé thăm, trải nghiệm và đồng hành cùng nền tảng cờ vua này.\n\nĐây là một dự án được xây dựng từ ý tưởng và sự nỗ lực của một cá nhân. Dù vẫn còn nhiều điều cần cải thiện, tôi luôn mong muốn mang đến một trải nghiệm tốt hơn qua từng bản cập nhật.\n\nTrong năm 2027, hy vọng chúng ta sẽ có thêm nhiều ván cờ đáng nhớ, những trải nghiệm thú vị và những bước tiến mới.\n\nCảm ơn vì đã trở thành một phần trong hành trình này!\n\nNghĩ xa hơn – Đi nước cờ tốt hơn – Chinh phục giới hạn mới.\n\nFounder & Developer',null)}
  EVL.forEach(([id,k,t,msg,gift])=>{if(n>=k&&!e.claimed2.includes(id)){e.claimed2.push(id);if(id=='r7'){e.badge=1;try{confetti()}catch(x){}}
   mailAdd('🎁 Quà sự kiện: mốc '+k+'/7',msg,(gift&&gift.skin&&(P.skins||[]).includes(gift.skin))?{elo:gift.elo||0}:gift)}});
  sv();try{chkTitles()}catch(x){}}
 function evTouch(){if(!evActive())return;const e=ev27(),d=dayKey(new Date());if(!e.days.includes(d))e.days.push(d);evReward()}
-{const _fs=finishSave;finishSave=function(){const was=FS.done;_fs.apply(this,arguments);if(!was&&FS.done&&evActive()){ev27().g++;evReward()}}}
-{const _r=recordResult;recordResult=function(st){const w=P.w;_r(st);if(P.w>w&&evActive()){ev27().w++;evReward()}}}
+{const _fs=finishSave;finishSave=function(){const was=FS.done;_fs.apply(this,arguments);if(!was&&FS.done&&evActive()){ev27().g++;evDD(evDay()).g++;evReward()}}}
+{const _r=recordResult;recordResult=function(st){const w=P.w;_r(st);if(P.w>w&&evActive()){ev27().w++;{const x=evDD(evDay());x.w++;if(mode=='ai'&&lvl>=3)x.wh++}evReward()}}}
 function evOpen(){evTouch();const b=openBox(460);boxHead(b,'🎆 Chào Năm Mới 2027');const n=evDone();
- b.appendChild(el('p','','Đếm ngược kết thúc: 2027 bắt đầu! Từ 01/01 đến hết 07/01/2027, hoàn thành nhiệm vụ để mở khóa 5 mốc quà: Elo, danh hiệu, ba bộ quân riêng và huy hiệu. Tiến độ tính từ lúc bạn mở sự kiện lần đầu.'));
+ evSync();b.appendChild(el('p','','Đếm ngược kết thúc: 2027 bắt đầu! Từ 01/01 đến hết 07/01/2027, hoàn thành nhiệm vụ để mở khóa 5 mốc quà: Elo, danh hiệu, ba bộ quân riêng và huy hiệu. Tiến độ tính từ lúc bạn mở sự kiện lần đầu.'));
  const bar=el('div');bar.style.cssText='height:10px;border-radius:6px;background:rgba(255,255,255,.12);overflow:hidden;margin:8px 0';const fl=el('div');fl.style.cssText='height:100%;width:'+Math.round(n/7*100)+'%;background:linear-gradient(90deg,#d9bf85,#7ad0ff,#b69cff)';bar.appendChild(fl);b.append(bar,el('small','','Đã hoàn thành '+n+'/7 nhiệm vụ'));
- EVM.forEach(m=>{const v=m[2](),ok=v>=m[3],r=el('div');r.style.cssText='display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.08)';const l=el('div');l.append(el('b','',(ok?'✅ ':'⬜ ')+m[0]),el('br'),el('small','',m[1]));r.append(l,el('span','',v+'/'+m[3]));b.appendChild(r)});
+ evDailyUI(b);b.appendChild(el('h3','','Nhiệm vụ toàn sự kiện'));EVM.forEach(m=>{const v=m[2](),ok=v>=m[3],r=el('div');r.style.cssText='display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.08)';const l=el('div');l.append(el('b','',(ok?'✅ ':'⬜ ')+m[0]),el('br'),el('small','',m[1]));r.append(l,el('span','',v+'/'+m[3]));b.appendChild(r)});
  b.appendChild(el('h3','','Phần thưởng'));EVL.forEach(x=>b.appendChild(el('div','',(ev27().claimed2.includes(x[0])?'✅ ':'⬜ ')+x[2])));
- b.appendChild(el('small','','Quà nhận trong Hòm thư (bộ quân và Elo phải bấm nhận).'));
+ b.appendChild(el('small','','Quà nhận trong Hòm thư (bộ quân và Elo phải bấm nhận). Khung avatar và danh hiệu tự mở khi đạt mốc.'));
+ b.append(el('h3','','Khung avatar sự kiện'),frameSel());
+ const nr=TTL.filter(t=>/^nr\d+$/.test(t[0]));b.appendChild(el('h3','','Danh hiệu đỏ độc quyền ('+nr.filter(t=>(P.tt||[]).includes(t[0])).length+'/15)'));
+ nr.forEach(t=>{const o=(P.tt||[]).includes(t[0]),r=el('div','');r.style.cssText='font-size:13px;padding:3px 0';const n=el('span','ttag tt6',t[1]);r.append(o?'✅ ':'⬜ ',n,el('small','',' · '+t[2]));b.appendChild(r)});
  if(ev27().badge)b.appendChild(el('p','','🏆 Bạn đang sở hữu huy hiệu Năm Mới 2027. Happy New Year!'));
  const r2=el('div');r2.style.cssText='display:flex;gap:8px;margin-top:10px;flex-wrap:wrap';r2.append(btn('mail','Mở Hòm thư',()=>{opEl.hidden=true;mailOpen()},'sm'),btn('swords','Chơi với Bot',()=>{opEl.hidden=true;botSetup()},'sm ghost'));b.appendChild(r2);if(!isLite()&&!ev27().seen){ev27().seen=1;sv();try{confetti()}catch(x){}}}
 function evBanner(){if(!evActive())return;const v=$('v_menu');if(!v||v.querySelector('.evb'))return;const left=Math.max(1,Math.ceil((EVR.e-Date.now())/864e5)),n=evDone(),d=el('div','evb');
@@ -1704,5 +1719,26 @@ function nyBg(){const on=evActive();document.body.classList.toggle('ny',on);cons
 {const _bm=buildMenu;buildMenu=function(){_bm.apply(this,arguments);evTouch();evBanner();nyBg()}}
 {const _ap=applyPerf;applyPerf=function(){_ap();nyBg()}}
 nyBg();if(CUR=='menu')buildMenu();
+
+// ---- v29 (vr 1.0.2026 - beta 1.8): 15 crimson event titles, event avatar frames ----
+{const m=()=>P.ev27?evDone():0,d=()=>P.ev27?(P.ev27.days||[]).length:0,g=()=>P.ev27?P.ev27.g||0:0,w=()=>P.ev27?P.ev27.w||0:0,D=' trong sự kiện Năm Mới 2027';
+ [['Pháo Đầu Năm','Hoàn thành 1 nhiệm vụ'+D,()=>m()>=1],['Lộc Đầu Xuân','Hoàn thành 2 nhiệm vụ'+D,()=>m()>=2],['Khai Xuân Đại Cát','Hoàn thành 3 nhiệm vụ'+D,()=>m()>=3],['Tài Lộc Vô Biên','Hoàn thành 4 nhiệm vụ'+D,()=>m()>=4],['Hồng Phúc Đầy Nhà','Hoàn thành 5 nhiệm vụ'+D,()=>m()>=5],['Vạn Sự Như Ý','Hoàn thành 6 nhiệm vụ'+D,()=>m()>=6],['Đại Phúc 2027','Hoàn thành cả 7 nhiệm vụ'+D,()=>m()>=7],['Ba Đêm Rực Lửa','Đăng nhập 3 ngày'+D,()=>d()>=3],['Năm Đêm Bất Tận','Đăng nhập 5 ngày'+D,()=>d()>=5],['Tuần Lễ Hồng Phúc','Đăng nhập 7 ngày'+D,()=>d()>=7],['Lửa Đỏ Tân Niên','Hoàn thành 7 ván cờ'+D,()=>g()>=7],['Hỏa Tinh Bất Diệt','Hoàn thành 15 ván cờ'+D,()=>g()>=15],['Huyền Thoại Đỏ 2027','Hoàn thành 27 ván cờ'+D,()=>g()>=27],['Vương Miện Đỏ','Thắng 5 ván với bot'+D,()=>w()>=5],['Đế Vương Hồng Ngọc','Thắng 10 ván với bot'+D,()=>w()>=10]].forEach((t,i)=>{TTL.push(['nr'+(i+1),t[0],t[1],t[2]]);TIER['nr'+(i+1)]=6})}
+
+// ---- daily event missions: 7 days, one unlocks per day ----
+const evDay=()=>{const n=new Date();return Math.floor((new Date(n.getFullYear(),n.getMonth(),n.getDate())-new Date(2027,0,1))/864e5)+1};
+function evDD(d){const e=ev27();e.dd=e.dd||{};return e.dd[d]=e.dd[d]||{g:0,w:0,wh:0,mv:0,an:0,mb:P.mvc||0,ab:P.an||0,done:0}}
+function evSync(){if(!evActive())return;const x=evDD(evDay());x.mv=Math.max(x.mv,(P.mvc||0)-x.mb);x.an=Math.max(x.an,(P.an||0)-x.ab)}
+const EVD=[['Thắng 1 ván với bot',x=>[x.w,1]],['Hoàn thành 2 ván cờ',x=>[x.g,2]],['Đi 20 nước trong các ván',x=>[x.mv,20]],['Phân tích 1 ván cờ',x=>[x.an,1]],['Thắng 2 ván với bot',x=>[x.w,2]],['Hoàn thành 3 ván cờ',x=>[x.g,3]],['Thắng 1 ván với bot Hard hoặc Expert',x=>[x.wh,1]]];
+function evDailyCheck(){if(!evActive())return;evSync();const d=evDay(),x=evDD(d),f=EVD[d-1];if(!f||x.done)return;const[v,t]=f[1](x);if(v>=t){x.done=1;mailAdd('📅 Nhiệm vụ ngày '+d+' hoàn thành','Bạn đã hoàn thành "'+f[0]+'" của ngày '+d+'. Nhận +5 Elo.',{elo:5});const e=ev27();if(!e.dailyAll&&[1,2,3,4,5,6,7].every(k=>e.dd[k]&&e.dd[k].done)){e.dailyAll=1;mailAdd('🏅 Đủ 7 nhiệm vụ hằng ngày','Bạn đã hoàn thành cả 7 nhiệm vụ hằng ngày của sự kiện Năm Mới 2027. Nhận thêm +20 Elo. Chúc mừng!',{elo:20})}}}
+function evDailyUI(b){const today=evDay();b.appendChild(el('h3','','Nhiệm vụ hằng ngày (mở mỗi ngày một nhiệm vụ)'));
+ EVD.forEach((f,i)=>{const d=i+1,x=evDD(d),r=el('div');r.style.cssText='display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.08)'+(d==today?';background:rgba(217,191,133,.1)':'');const l=el('div'),dt='0'+d+'/01/2027';
+  if(d>today){l.append(el('b','','🔒 Ngày '+d+' · chưa mở'),el('br'),el('small','','Mở vào '+dt));r.append(l,el('span','','🔒'))}
+  else{const[v,t]=f[1](x);const st=x.done?'✅':d==today?'▶':'❌';l.append(el('b','',st+' Ngày '+d+(d==today?' · HÔM NAY':'')),el('br'),el('small','',f[0]+(x.done||d==today?'':' · đã bỏ lỡ')));r.append(l,el('span','',x.done?'Xong':d==today?Math.min(v,t)+'/'+t:'—'))}
+  b.appendChild(r)});b.appendChild(el('small','','Mỗi nhiệm vụ xong nhận +5 Elo (trong Hòm thư); đủ cả 7 ngày nhận thêm +20 Elo. Nhiệm vụ chỉ tính tiến độ trong đúng ngày của nó.'))}
+const FRM=[['fr1','Đỏ Giao Thừa','r2'],['fr2','Champagne','r3'],['fr3','Pháo Hoa','r5'],['fr4','Quả Cầu Pha Lê','r7']];
+const frOwned=f=>ACT.admin===true||!!(P.ev27&&(P.ev27.claimed2||[]).includes(f[2]));
+function frameSel(){const sl=document.createElement('select');const o0=document.createElement('option');o0.value='';o0.textContent='Không dùng khung';sl.appendChild(o0);FRM.forEach(f=>{const o=document.createElement('option');o.value=f[0];o.disabled=!frOwned(f);o.textContent=f[1]+(frOwned(f)?'':' (chưa mở)');sl.appendChild(o)});sl.value=(FRM.find(f=>f[0]==P.frame&&frOwned(f))||[''])[0];sl.onchange=()=>{P.frame=sl.value;sv();refresh();if(CUR=='menu')buildMenu()};return sl}
+{const _sa=setAv;setAv=function(e,p){_sa(e,p);const self=!p||(p.n===P.name&&p.img===P.img);[...e.classList].forEach(c=>{if(c.startsWith('frm-'))e.classList.remove(c)});const f=FRM.find(x=>x[0]==P.frame&&frOwned(x));if(self&&f)e.classList.add('frm-'+f[0])}}
+fillHp();try{refresh();if(CUR=='menu')buildMenu()}catch(e){}
 newGame();
 </script></body></html>
